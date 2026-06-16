@@ -1,0 +1,3357 @@
+{
+  "apiUrl": "https://codex-deploy-live-20260511.vercel.app/api/pricing",
+  "baselineSummary": {
+    "issueCounts": {},
+    "meanElapsedMs": 7244,
+    "total": 50,
+    "withIssues": 0
+  },
+  "baseline": [
+    {
+      "dashboard": {
+        "cleanComparableCount": 3,
+        "confidence": "Medium",
+        "elapsedMs": 8626,
+        "lowestCoreAsk": 239800,
+        "medianDepreciation": 38280,
+        "status": 200,
+        "topCoreIds": [
+          "1502678",
+          "1495745",
+          "1464249"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Land Rover",
+        "model": "Range Rover Sport",
+        "year": 2020
+      },
+      "subject": {
+        "aid": 1502678,
+        "carModel": "Land Rover Range Rover Sport Mild Hybrid 3.0A",
+        "difficulty": 11,
+        "make": "Land Rover",
+        "queryModel": "Range Rover Sport",
+        "summaryModel": "Range",
+        "year": 2020
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1502678",
+          "depreciation": 38280,
+          "link": "https://www.sgcarmart.com/used-cars/info/land-rover-range-rover-sport-1502678/?dl=2239",
+          "price": 239800,
+          "registrationDate": "26-Nov-2020"
+        },
+        "poolCount": 3,
+        "sample": [
+          {
+            "aid": "1502678",
+            "depreciation": 38280,
+            "price": 239800,
+            "registrationDate": "26-Nov-2020"
+          },
+          {
+            "aid": "1495745",
+            "depreciation": 39130,
+            "price": 212800,
+            "registrationDate": "04-Feb-2020"
+          },
+          {
+            "aid": "1464249",
+            "depreciation": 39310,
+            "price": 235000,
+            "registrationDate": "22-Jul-2020"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 4,
+        "confidence": "Medium",
+        "elapsedMs": 7841,
+        "lowestCoreAsk": 187600,
+        "medianDepreciation": 32130,
+        "status": 200,
+        "topCoreIds": [
+          "1370114",
+          "1496781",
+          "1492208"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Mercedes-Benz",
+        "model": "E53",
+        "year": 2020
+      },
+      "subject": {
+        "aid": 1496781,
+        "carModel": "Mercedes-Benz E-Class E53 Coupe Mild Hybrid AMG 4MATIC Premium Plus",
+        "difficulty": 9,
+        "make": "Mercedes-Benz",
+        "queryModel": "E53",
+        "summaryModel": "E53",
+        "year": 2020
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1370114",
+          "depreciation": 32130,
+          "link": "https://www.sgcarmart.com/used-cars/info/mercedes-benz-e-class-e53-mild-1370114/?dl=3175&utm_content=SLeligible",
+          "price": 187600,
+          "registrationDate": "16-Jan-2020"
+        },
+        "poolCount": 7,
+        "sample": [
+          {
+            "aid": "1370114",
+            "depreciation": 32130,
+            "price": 187600,
+            "registrationDate": "16-Jan-2020"
+          },
+          {
+            "aid": "1496781",
+            "depreciation": 32640,
+            "price": 198800,
+            "registrationDate": "06-Mar-2020"
+          },
+          {
+            "aid": "1492208",
+            "depreciation": 34110,
+            "price": 185000,
+            "registrationDate": "25-Oct-2019"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Medium",
+        "elapsedMs": 5828,
+        "lowestCoreAsk": 188888,
+        "medianDepreciation": 25510,
+        "status": 200,
+        "topCoreIds": [
+          "1502212",
+          "1489781",
+          "1484164"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Mercedes-Benz",
+        "model": "GLC300",
+        "year": 2022
+      },
+      "subject": {
+        "aid": 1484164,
+        "carModel": "Mercedes-Benz GLC-Class GLC300 Mild Hybrid 4MATIC",
+        "difficulty": 8,
+        "make": "Mercedes-Benz",
+        "queryModel": "GLC300",
+        "summaryModel": "GLC300",
+        "year": 2022
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1502212",
+          "depreciation": 25510,
+          "link": "https://www.sgcarmart.com/used-cars/info/mercedes-benz-glc-class-glc300-mild-1502212/?dl=4705",
+          "price": 188888,
+          "registrationDate": "28-Jun-2022"
+        },
+        "poolCount": 9,
+        "sample": [
+          {
+            "aid": "1502212",
+            "depreciation": 25510,
+            "price": 188888,
+            "registrationDate": "28-Jun-2022"
+          },
+          {
+            "aid": "1489781",
+            "depreciation": 26700,
+            "price": 195800,
+            "registrationDate": "29-Jun-2022"
+          },
+          {
+            "aid": "1484164",
+            "depreciation": 26860,
+            "price": 195555,
+            "registrationDate": "15-Jun-2022"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 3,
+        "confidence": "Low",
+        "elapsedMs": 6399,
+        "lowestCoreAsk": 218000,
+        "medianDepreciation": 19860,
+        "status": 200,
+        "topCoreIds": [
+          "1495998",
+          "1450916",
+          "1485009"
+        ]
+      },
+      "issues": [],
+      "notes": [
+        "visible_floor_missing_from_core"
+      ],
+      "query": {
+        "make": "Mercedes-Benz",
+        "model": "GLC43",
+        "year": 2017
+      },
+      "subject": {
+        "aid": 1495998,
+        "carModel": "Mercedes-Benz GLC-Class GLC43 AMG 4MATIC (New 10-yr COE)",
+        "difficulty": 8,
+        "make": "Mercedes-Benz",
+        "queryModel": "GLC43",
+        "summaryModel": "GLC43",
+        "year": 2017
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1500727",
+          "depreciation": 19860,
+          "link": "https://www.sgcarmart.com/used-cars/info/mercedes-benz-glc-class-glc43-amg-1500727/?dl=4254&utm_content=SLeligible",
+          "price": 198800,
+          "registrationDate": "17-Jan-2017"
+        },
+        "poolCount": 6,
+        "sample": [
+          {
+            "aid": "1500727",
+            "depreciation": 19860,
+            "price": 198800,
+            "registrationDate": "17-Jan-2017"
+          },
+          {
+            "aid": "1495998",
+            "depreciation": 21780,
+            "price": 218000,
+            "registrationDate": "15-Mar-2017"
+          },
+          {
+            "aid": "1450916",
+            "depreciation": 26060,
+            "price": 82777,
+            "registrationDate": "16-Oct-2017"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 4,
+        "confidence": "Medium",
+        "elapsedMs": 5953,
+        "lowestCoreAsk": 393800,
+        "medianDepreciation": 40870,
+        "status": 200,
+        "topCoreIds": [
+          "1455447",
+          "1502686",
+          "1463865"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "BMW",
+        "model": "X6",
+        "year": 2024
+      },
+      "subject": {
+        "aid": 1502686,
+        "carModel": "BMW X6 Mild Hybrid xDrive40i M-Sport",
+        "difficulty": 7,
+        "make": "BMW",
+        "queryModel": "X6",
+        "summaryModel": "X6",
+        "year": 2024
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1455447",
+          "depreciation": 40870,
+          "link": "https://www.sgcarmart.com/used-cars/info/bmw-x6-mild-hybrid-1455447/?dl=3043&utm_content=SLeligible",
+          "price": 393800,
+          "registrationDate": "17-Jul-2024"
+        },
+        "poolCount": 4,
+        "sample": [
+          {
+            "aid": "1455447",
+            "depreciation": 40870,
+            "price": 393800,
+            "registrationDate": "17-Jul-2024"
+          },
+          {
+            "aid": "1502686",
+            "depreciation": 41610,
+            "price": 399800,
+            "registrationDate": "17-Jul-2024"
+          },
+          {
+            "aid": "1463865",
+            "depreciation": 41730,
+            "price": 393800,
+            "registrationDate": "17-May-2024"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Low",
+        "elapsedMs": 7658,
+        "lowestCoreAsk": 178800,
+        "medianDepreciation": 34130,
+        "status": 200,
+        "topCoreIds": [
+          "1497915",
+          "1480500",
+          "1430436"
+        ]
+      },
+      "issues": [],
+      "notes": [
+        "visible_floor_missing_from_core"
+      ],
+      "query": {
+        "make": "Porsche",
+        "model": "Macan",
+        "year": 2020
+      },
+      "subject": {
+        "aid": 1489402,
+        "carModel": "Porsche Macan S 3.0A PDK",
+        "difficulty": 7,
+        "make": "Porsche",
+        "queryModel": "Macan",
+        "summaryModel": "Macan",
+        "year": 2020
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1496971",
+          "depreciation": 34130,
+          "link": "https://www.sgcarmart.com/used-cars/info/porsche-macan-20a-pdk-1496971/?dl=4659",
+          "price": 169999,
+          "registrationDate": "30-Jan-2020"
+        },
+        "poolCount": 8,
+        "sample": [
+          {
+            "aid": "1496971",
+            "depreciation": 34130,
+            "price": 169999,
+            "registrationDate": "30-Jan-2020"
+          },
+          {
+            "aid": "1497915",
+            "depreciation": 36040,
+            "price": 178800,
+            "registrationDate": "28-Feb-2020"
+          },
+          {
+            "aid": "1480500",
+            "depreciation": 36070,
+            "price": 196500,
+            "registrationDate": "29-Jul-2020"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Low",
+        "elapsedMs": 6826,
+        "lowestCoreAsk": 138800,
+        "medianDepreciation": 25230,
+        "status": 200,
+        "topCoreIds": [
+          "1482349",
+          "1494731",
+          "1482346"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Mercedes-Benz",
+        "model": "GLC300",
+        "year": 2020
+      },
+      "subject": {
+        "aid": 1497631,
+        "carModel": "Mercedes-Benz GLC-Class GLC300 Coupe 4MATIC",
+        "difficulty": 7,
+        "make": "Mercedes-Benz",
+        "queryModel": "GLC300",
+        "summaryModel": "GLC300",
+        "year": 2020
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1482349",
+          "depreciation": 25230,
+          "link": "https://www.sgcarmart.com/used-cars/info/mercedes-benz-glc-class-glc300-mild-1482349/?dl=4775&utm_content=SLeligible",
+          "price": 138800,
+          "registrationDate": "14-Sep-2020"
+        },
+        "poolCount": 12,
+        "sample": [
+          {
+            "aid": "1482349",
+            "depreciation": 25230,
+            "price": 138800,
+            "registrationDate": "14-Sep-2020"
+          },
+          {
+            "aid": "1494731",
+            "depreciation": 26660,
+            "price": 145500,
+            "registrationDate": "06-Nov-2020"
+          },
+          {
+            "aid": "1495478",
+            "depreciation": 27690,
+            "price": 166800,
+            "registrationDate": "10-Dec-2020"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 1,
+        "confidence": "Insufficient data",
+        "elapsedMs": 5680,
+        "lowestCoreAsk": 950888,
+        "medianDepreciation": 190970,
+        "status": 200,
+        "topCoreIds": [
+          "1502691"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Rolls-Royce",
+        "model": "Cullinan",
+        "year": 2019
+      },
+      "subject": {
+        "aid": 1502691,
+        "carModel": "Rolls-Royce Cullinan 6.75A",
+        "difficulty": 6,
+        "make": "Rolls-Royce",
+        "queryModel": "Cullinan",
+        "summaryModel": "Cullinan",
+        "year": 2019
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1502691",
+          "depreciation": 190970,
+          "link": "https://www.sgcarmart.com/used-cars/info/rolls-royce-cullinan-675a-1502691/?dl=3003",
+          "price": 950888,
+          "registrationDate": "06-Jun-2019"
+        },
+        "poolCount": 1,
+        "sample": [
+          {
+            "aid": "1502691",
+            "depreciation": 190970,
+            "price": 950888,
+            "registrationDate": "06-Jun-2019"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 4,
+        "confidence": "Medium",
+        "elapsedMs": 7528,
+        "lowestCoreAsk": 91777,
+        "medianDepreciation": 21480,
+        "status": 200,
+        "topCoreIds": [
+          "1496326",
+          "1502666",
+          "1501350"
+        ]
+      },
+      "issues": [],
+      "notes": [
+        "visible_floor_missing_from_core"
+      ],
+      "query": {
+        "make": "Porsche",
+        "model": "Macan",
+        "year": 2017
+      },
+      "subject": {
+        "aid": 1502666,
+        "carModel": "Porsche Macan 2.0A PDK",
+        "difficulty": 6,
+        "make": "Porsche",
+        "queryModel": "Macan",
+        "summaryModel": "Macan",
+        "year": 2017
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1494490",
+          "depreciation": 21480,
+          "link": "https://www.sgcarmart.com/used-cars/info/porsche-macan-20a-pdk-1494490/?dl=1000&utm_content=SLeligible",
+          "price": 215000,
+          "registrationDate": "18-Jan-2017"
+        },
+        "poolCount": 9,
+        "sample": [
+          {
+            "aid": "1494490",
+            "depreciation": 21480,
+            "price": 215000,
+            "registrationDate": "18-Jan-2017"
+          },
+          {
+            "aid": "1356318",
+            "depreciation": 21670,
+            "price": 216888,
+            "registrationDate": "20-Oct-2017"
+          },
+          {
+            "aid": "1496326",
+            "depreciation": 32740,
+            "price": 91777,
+            "registrationDate": "20-Nov-2017"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 3,
+        "confidence": "Medium",
+        "elapsedMs": 7023,
+        "lowestCoreAsk": 273888,
+        "medianDepreciation": 24040,
+        "status": 200,
+        "topCoreIds": [
+          "1495365",
+          "1502162",
+          "1488294"
+        ]
+      },
+      "issues": [],
+      "notes": [
+        "visible_floor_missing_from_core"
+      ],
+      "query": {
+        "make": "BMW",
+        "model": "520i",
+        "year": 2024
+      },
+      "subject": {
+        "aid": 1502673,
+        "carModel": "BMW 5 Series 520i Mild Hybrid M-Sport",
+        "difficulty": 6,
+        "make": "BMW",
+        "queryModel": "520i",
+        "summaryModel": "520i",
+        "year": 2024
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1475490",
+          "depreciation": 24040,
+          "link": "https://www.sgcarmart.com/used-cars/info/bmw-5-series-520i-1475490/?dl=3359&utm_content=SLeligible",
+          "price": 228000,
+          "registrationDate": "29-Jan-2024"
+        },
+        "poolCount": 7,
+        "sample": [
+          {
+            "aid": "1475490",
+            "depreciation": 24040,
+            "price": 228000,
+            "registrationDate": "29-Jan-2024"
+          },
+          {
+            "aid": "1495365",
+            "depreciation": 28100,
+            "price": 273888,
+            "registrationDate": "06-Sep-2024"
+          },
+          {
+            "aid": "1502162",
+            "depreciation": 28320,
+            "price": 259800,
+            "registrationDate": "29-Feb-2024"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Medium",
+        "elapsedMs": 6661,
+        "lowestCoreAsk": 186888,
+        "medianDepreciation": 23260,
+        "status": 200,
+        "topCoreIds": [
+          "1498551",
+          "1481590",
+          "1496054"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "BMW",
+        "model": "i4",
+        "year": 2023
+      },
+      "subject": {
+        "aid": 1501496,
+        "carModel": "BMW i4 Gran Coupe Electric eDrive35",
+        "difficulty": 6,
+        "make": "BMW",
+        "queryModel": "i4",
+        "summaryModel": "i4",
+        "year": 2023
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1498551",
+          "depreciation": 23260,
+          "link": "https://www.sgcarmart.com/used-cars/info/bmw-i4-gran-coupe-1498551/?dl=3570",
+          "price": 186888,
+          "registrationDate": "31-Jul-2023"
+        },
+        "poolCount": 5,
+        "sample": [
+          {
+            "aid": "1498551",
+            "depreciation": 23260,
+            "price": 186888,
+            "registrationDate": "31-Jul-2023"
+          },
+          {
+            "aid": "1481590",
+            "depreciation": 23440,
+            "price": 197888,
+            "registrationDate": "29-Dec-2023"
+          },
+          {
+            "aid": "1496054",
+            "depreciation": 23660,
+            "price": 195800,
+            "registrationDate": "31-Oct-2023"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "High",
+        "elapsedMs": 7790,
+        "lowestCoreAsk": 167800,
+        "medianDepreciation": 19590,
+        "status": 200,
+        "topCoreIds": [
+          "1495451",
+          "1495636",
+          "1502642"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Mazda",
+        "model": "CX-5",
+        "year": 2024
+      },
+      "subject": {
+        "aid": 1502642,
+        "carModel": "Mazda CX-5 Mild Hybrid 2.0A Luxury",
+        "difficulty": 5,
+        "make": "Mazda",
+        "queryModel": "CX-5",
+        "summaryModel": "CX-5",
+        "year": 2024
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1495451",
+          "depreciation": 19590,
+          "link": "https://www.sgcarmart.com/used-cars/info/mazda-cx-5-mild-hybrid-1495451/?dl=2011",
+          "price": 167800,
+          "registrationDate": "03-Jun-2024"
+        },
+        "poolCount": 5,
+        "sample": [
+          {
+            "aid": "1495451",
+            "depreciation": 19590,
+            "price": 167800,
+            "registrationDate": "03-Jun-2024"
+          },
+          {
+            "aid": "1495636",
+            "depreciation": 19840,
+            "price": 171888,
+            "registrationDate": "16-Jul-2024"
+          },
+          {
+            "aid": "1502642",
+            "depreciation": 20140,
+            "price": 169800,
+            "registrationDate": "16-Apr-2024"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Low",
+        "elapsedMs": 7091,
+        "lowestCoreAsk": 65800,
+        "medianDepreciation": 17100,
+        "status": 200,
+        "topCoreIds": [
+          "1493301",
+          "1499431",
+          "1478255"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Volkswagen",
+        "model": "Beetle",
+        "year": 2018
+      },
+      "subject": {
+        "aid": 1502713,
+        "carModel": "Volkswagen Beetle Cabriolet 1.2A TSI",
+        "difficulty": 5,
+        "make": "Volkswagen",
+        "queryModel": "Beetle",
+        "summaryModel": "Beetle",
+        "year": 2018
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1493301",
+          "depreciation": 17100,
+          "link": "https://www.sgcarmart.com/used-cars/info/volkswagen-beetle-cabriolet-12a-1493301/?dl=4869&utm_content=SLeligible",
+          "price": 65800,
+          "registrationDate": "21-Jun-2019"
+        },
+        "poolCount": 9,
+        "sample": [
+          {
+            "aid": "1493301",
+            "depreciation": 17100,
+            "price": 65800,
+            "registrationDate": "21-Jun-2019"
+          },
+          {
+            "aid": "1499431",
+            "depreciation": 17210,
+            "price": 57888,
+            "registrationDate": "26-Feb-2019"
+          },
+          {
+            "aid": "1478255",
+            "depreciation": 17230,
+            "price": 72555,
+            "registrationDate": "31-Oct-2019"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Low",
+        "elapsedMs": 6275,
+        "lowestCoreAsk": 182305,
+        "medianDepreciation": 18330,
+        "status": 200,
+        "topCoreIds": [
+          "1441639",
+          "1502705",
+          "1486023"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Subaru",
+        "model": "Forester",
+        "year": 2025
+      },
+      "subject": {
+        "aid": 1502705,
+        "carModel": "Subaru Forester e-BOXER Mild Hybrid 2.0i-S EyeSight GT Edition Sunroof",
+        "difficulty": 5,
+        "make": "Subaru",
+        "queryModel": "Forester",
+        "summaryModel": "Forester",
+        "year": 2025
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1441639",
+          "depreciation": 18330,
+          "link": "https://www.sgcarmart.com/used-cars/info/subaru-forester-e-boxer-mild-1441639/?dl=3163&utm_content=SLeligible",
+          "price": 182305,
+          "registrationDate": "26-Sep-2025"
+        },
+        "poolCount": 7,
+        "sample": [
+          {
+            "aid": "1441639",
+            "depreciation": 18330,
+            "price": 182305,
+            "registrationDate": "26-Sep-2025"
+          },
+          {
+            "aid": "1502705",
+            "depreciation": 18350,
+            "price": 169800,
+            "registrationDate": "24-Jan-2025"
+          },
+          {
+            "aid": "1486023",
+            "depreciation": 18460,
+            "price": 167888,
+            "registrationDate": "28-Nov-2024"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Low",
+        "elapsedMs": 6105,
+        "lowestCoreAsk": 82800,
+        "medianDepreciation": 15170,
+        "status": 200,
+        "topCoreIds": [
+          "1493602",
+          "1463827",
+          "1478010"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Porsche",
+        "model": "Panamera",
+        "year": 2012
+      },
+      "subject": {
+        "aid": 1499267,
+        "carModel": "Porsche Panamera 3.6A PDK (COE till 11/2032)",
+        "difficulty": 5,
+        "make": "Porsche",
+        "queryModel": "Panamera",
+        "summaryModel": "Panamera",
+        "year": 2012
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1493602",
+          "depreciation": 15170,
+          "link": "https://www.sgcarmart.com/used-cars/info/porsche-panamera-36a-pdk-1493602/?dl=3758&utm_content=SLeligible",
+          "price": 82800,
+          "registrationDate": "02-May-2012"
+        },
+        "poolCount": 6,
+        "sample": [
+          {
+            "aid": "1493602",
+            "depreciation": 15170,
+            "price": 82800,
+            "registrationDate": "02-May-2012"
+          },
+          {
+            "aid": "1463827",
+            "depreciation": 15480,
+            "price": 84488,
+            "registrationDate": "27-Apr-2012"
+          },
+          {
+            "aid": "1478010",
+            "depreciation": 16570,
+            "price": 95900,
+            "registrationDate": "02-Jul-2012"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 2,
+        "confidence": "Low",
+        "elapsedMs": 8089,
+        "lowestCoreAsk": 95800,
+        "medianDepreciation": 16350,
+        "status": 200,
+        "topCoreIds": [
+          "1502680",
+          "1492304"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "SEAT",
+        "model": "Leon",
+        "year": 2021
+      },
+      "subject": {
+        "aid": 1502680,
+        "carModel": "SEAT Leon Mild Hybrid 1.5A TSI FR",
+        "difficulty": 5,
+        "make": "SEAT",
+        "queryModel": "Leon",
+        "summaryModel": "Leon",
+        "year": 2021
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1502680",
+          "depreciation": 16350,
+          "link": "https://www.sgcarmart.com/used-cars/info/seat-leon-mild-hybrid-1502680/?dl=3665",
+          "price": 95800,
+          "registrationDate": "23-Nov-2021"
+        },
+        "poolCount": 3,
+        "sample": [
+          {
+            "aid": "1502680",
+            "depreciation": 16350,
+            "price": 95800,
+            "registrationDate": "23-Nov-2021"
+          },
+          {
+            "aid": "1492304",
+            "depreciation": 16360,
+            "price": 98000,
+            "registrationDate": "27-Dec-2021"
+          },
+          {
+            "aid": "1435757",
+            "depreciation": 25970,
+            "price": 180900,
+            "registrationDate": "21-May-2022"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Medium",
+        "elapsedMs": 6602,
+        "lowestCoreAsk": 115500,
+        "medianDepreciation": 15020,
+        "status": 200,
+        "topCoreIds": [
+          "1502688",
+          "1482450",
+          "1502687"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Mazda",
+        "model": "3",
+        "year": 2023
+      },
+      "subject": {
+        "aid": 1502687,
+        "carModel": "Mazda 3 Mild Hybrid 1.5A Classic",
+        "difficulty": 5,
+        "make": "Mazda",
+        "queryModel": "3",
+        "summaryModel": "3",
+        "year": 2023
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1502688",
+          "depreciation": 15020,
+          "link": "https://www.sgcarmart.com/used-cars/info/mazda-3-mild-hybrid-1502688/?dl=2456",
+          "price": 115500,
+          "registrationDate": "24-Nov-2023"
+        },
+        "poolCount": 8,
+        "sample": [
+          {
+            "aid": "1502688",
+            "depreciation": 15020,
+            "price": 115500,
+            "registrationDate": "24-Nov-2023"
+          },
+          {
+            "aid": "1482450",
+            "depreciation": 15170,
+            "price": 112500,
+            "registrationDate": "16-Aug-2023"
+          },
+          {
+            "aid": "1502687",
+            "depreciation": 15170,
+            "price": 116500,
+            "registrationDate": "21-Nov-2023"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 3,
+        "confidence": "Medium",
+        "elapsedMs": 10778,
+        "lowestCoreAsk": 248888,
+        "medianDepreciation": 46330,
+        "status": 200,
+        "topCoreIds": [
+          "1466429",
+          "1418093",
+          "1502704"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Ferrari",
+        "model": "California",
+        "year": 2011
+      },
+      "subject": {
+        "aid": 1502704,
+        "carModel": "Ferrari California 4.3A (COE till 12/2030)",
+        "difficulty": 4,
+        "make": "Ferrari",
+        "queryModel": "California",
+        "summaryModel": "California",
+        "year": 2011
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1466429",
+          "depreciation": 46330,
+          "link": "https://www.sgcarmart.com/used-cars/info/ferrari-california-43a-coe-1466429/?dl=3175&utm_content=SLeligible",
+          "price": 248888,
+          "registrationDate": "28-Nov-2011"
+        },
+        "poolCount": 3,
+        "sample": [
+          {
+            "aid": "1466429",
+            "depreciation": 46330,
+            "price": 248888,
+            "registrationDate": "28-Nov-2011"
+          },
+          {
+            "aid": "1418093",
+            "depreciation": 47630,
+            "price": 240000,
+            "registrationDate": "27-Jul-2011"
+          },
+          {
+            "aid": "1502704",
+            "depreciation": 54060,
+            "price": 250000,
+            "registrationDate": "08-Jan-2011"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 4,
+        "confidence": "Medium",
+        "elapsedMs": 8853,
+        "lowestCoreAsk": 178800,
+        "medianDepreciation": 32980,
+        "status": 200,
+        "topCoreIds": [
+          "1442311",
+          "1496864",
+          "1456122"
+        ]
+      },
+      "issues": [],
+      "notes": [
+        "visible_floor_missing_from_core"
+      ],
+      "query": {
+        "make": "BMW",
+        "model": "X5",
+        "year": 2019
+      },
+      "subject": {
+        "aid": 1456122,
+        "carModel": "BMW X5 xDrive40i 7-Seater",
+        "difficulty": 4,
+        "make": "BMW",
+        "queryModel": "X5",
+        "summaryModel": "X5",
+        "year": 2019
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1501251",
+          "depreciation": 32980,
+          "link": "https://www.sgcarmart.com/used-cars/info/bmw-x5-xdrive40i-7-seater-1501251/?dl=3573",
+          "price": 169888,
+          "registrationDate": "30-Sep-2019"
+        },
+        "poolCount": 8,
+        "sample": [
+          {
+            "aid": "1501251",
+            "depreciation": 32980,
+            "price": 169888,
+            "registrationDate": "30-Sep-2019"
+          },
+          {
+            "aid": "1442311",
+            "depreciation": 35620,
+            "price": 178800,
+            "registrationDate": "30-Sep-2019"
+          },
+          {
+            "aid": "1496864",
+            "depreciation": 36560,
+            "price": 175800,
+            "registrationDate": "26-Jul-2019"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 1,
+        "confidence": "Insufficient data",
+        "elapsedMs": 5630,
+        "lowestCoreAsk": 339999,
+        "medianDepreciation": 33860,
+        "status": 200,
+        "topCoreIds": [
+          "1502715"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Volvo",
+        "model": "ES90",
+        "year": 2026
+      },
+      "subject": {
+        "aid": 1502715,
+        "carModel": "Volvo ES90 Electric Ultra",
+        "difficulty": 4,
+        "make": "Volvo",
+        "queryModel": "ES90",
+        "summaryModel": "ES90",
+        "year": 2026
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1502715",
+          "depreciation": 33860,
+          "link": "https://www.sgcarmart.com/used-cars/info/volvo-es90-electric-ultra-1502715/?dl=2038",
+          "price": 339999,
+          "registrationDate": "07-May-2026"
+        },
+        "poolCount": 1,
+        "sample": [
+          {
+            "aid": "1502715",
+            "depreciation": 33860,
+            "price": 339999,
+            "registrationDate": "07-May-2026"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Medium",
+        "elapsedMs": 6325,
+        "lowestCoreAsk": 120500,
+        "medianDepreciation": 17510,
+        "status": 200,
+        "topCoreIds": [
+          "1497992",
+          "1500860",
+          "1495610"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Tesla",
+        "model": "Model 3",
+        "year": 2021
+      },
+      "subject": {
+        "aid": 1502660,
+        "carModel": "Tesla Model 3 Electric Standard Range",
+        "difficulty": 4,
+        "make": "Tesla",
+        "queryModel": "Model 3",
+        "summaryModel": "Model",
+        "year": 2021
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1497992",
+          "depreciation": 17510,
+          "link": "https://www.sgcarmart.com/used-cars/info/tesla-model-3-electric-1497992/?dl=1000&utm_content=SLeligible",
+          "price": 120500,
+          "registrationDate": "10-Sep-2021"
+        },
+        "poolCount": 12,
+        "sample": [
+          {
+            "aid": "1497992",
+            "depreciation": 17510,
+            "price": 120500,
+            "registrationDate": "10-Sep-2021"
+          },
+          {
+            "aid": "1500860",
+            "depreciation": 17830,
+            "price": 116800,
+            "registrationDate": "15-Dec-2021"
+          },
+          {
+            "aid": "1495610",
+            "depreciation": 18130,
+            "price": 117388,
+            "registrationDate": "10-Nov-2021"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 3,
+        "confidence": "Medium",
+        "elapsedMs": 5860,
+        "lowestCoreAsk": 121800,
+        "medianDepreciation": 21750,
+        "status": 200,
+        "topCoreIds": [
+          "1502429",
+          "1479206",
+          "1482358"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Honda",
+        "model": "Odyssey",
+        "year": 2021
+      },
+      "subject": {
+        "aid": 1502746,
+        "carModel": "Honda Odyssey Hybrid 2.0A e-HEV Absolute",
+        "difficulty": 2,
+        "make": "Honda",
+        "queryModel": "Odyssey",
+        "summaryModel": "Odyssey",
+        "year": 2021
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1502429",
+          "depreciation": 21750,
+          "link": "https://www.sgcarmart.com/used-cars/info/honda-odyssey-24a-ex-s-1502429/?dl=4635",
+          "price": 121800,
+          "registrationDate": "11-Mar-2021"
+        },
+        "poolCount": 5,
+        "sample": [
+          {
+            "aid": "1502429",
+            "depreciation": 21750,
+            "price": 121800,
+            "registrationDate": "11-Mar-2021"
+          },
+          {
+            "aid": "1479206",
+            "depreciation": 21930,
+            "price": 122800,
+            "registrationDate": "15-Mar-2021"
+          },
+          {
+            "aid": "1482358",
+            "depreciation": 22400,
+            "price": 131800,
+            "registrationDate": "12-May-2021"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 2,
+        "confidence": "Low",
+        "elapsedMs": 8905,
+        "lowestCoreAsk": 53888,
+        "medianDepreciation": 20240,
+        "status": 200,
+        "topCoreIds": [
+          "1488122",
+          "1484043"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Lexus",
+        "model": "ES250",
+        "year": 2017
+      },
+      "subject": {
+        "aid": 1502729,
+        "carModel": "Lexus ES250 Luxury Sunroof",
+        "difficulty": 2,
+        "make": "Lexus",
+        "queryModel": "ES250",
+        "summaryModel": "ES250",
+        "year": 2017
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1488122",
+          "depreciation": 20240,
+          "link": "https://www.sgcarmart.com/used-cars/info/lexus-es250-executive-sunroof-1488122/?dl=2224&utm_content=SLeligible",
+          "price": 53888,
+          "registrationDate": "27-Dec-2017"
+        },
+        "poolCount": 8,
+        "sample": [
+          {
+            "aid": "1488122",
+            "depreciation": 20240,
+            "price": 53888,
+            "registrationDate": "27-Dec-2017"
+          },
+          {
+            "aid": "1502211",
+            "depreciation": 20380,
+            "price": 35800,
+            "registrationDate": "02-Feb-2017"
+          },
+          {
+            "aid": "1484043",
+            "depreciation": 20510,
+            "price": 53988,
+            "registrationDate": "21-Dec-2017"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 3,
+        "confidence": "Medium",
+        "elapsedMs": 6390,
+        "lowestCoreAsk": 62800,
+        "medianDepreciation": 19800,
+        "status": 200,
+        "topCoreIds": [
+          "1502692",
+          "1494422",
+          "1491255"
+        ]
+      },
+      "issues": [],
+      "notes": [
+        "visible_floor_missing_from_core"
+      ],
+      "query": {
+        "make": "Toyota",
+        "model": "Noah",
+        "year": 2018
+      },
+      "subject": {
+        "aid": 1502692,
+        "carModel": "Toyota Noah Hybrid 1.8A X",
+        "difficulty": 2,
+        "make": "Toyota",
+        "queryModel": "Noah",
+        "summaryModel": "Noah",
+        "year": 2018
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1502250",
+          "depreciation": 19800,
+          "link": "https://www.sgcarmart.com/used-cars/info/toyota-noah-hybrid-18a-1502250/?dl=4622",
+          "price": 56800,
+          "registrationDate": "26-Jul-2018"
+        },
+        "poolCount": 4,
+        "sample": [
+          {
+            "aid": "1502250",
+            "depreciation": 19800,
+            "price": 56800,
+            "registrationDate": "26-Jul-2018"
+          },
+          {
+            "aid": "1502692",
+            "depreciation": 22240,
+            "price": 62800,
+            "registrationDate": "14-Aug-2018"
+          },
+          {
+            "aid": "1494422",
+            "depreciation": 22470,
+            "price": 61800,
+            "registrationDate": "27-Jun-2018"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Low",
+        "elapsedMs": 7221,
+        "lowestCoreAsk": 127777,
+        "medianDepreciation": 18720,
+        "status": 200,
+        "topCoreIds": [
+          "1469853",
+          "1500279",
+          "1473941"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "MINI",
+        "model": "Cooper",
+        "year": 2022
+      },
+      "subject": {
+        "aid": 1502732,
+        "carModel": "MINI Cooper S Countryman 2.0A",
+        "difficulty": 2,
+        "make": "MINI",
+        "queryModel": "Cooper",
+        "summaryModel": "Cooper",
+        "year": 2022
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1469853",
+          "depreciation": 18720,
+          "link": "https://www.sgcarmart.com/used-cars/info/mini-cooper-electric-se-1469853/?dl=3648&utm_content=SLeligible",
+          "price": 127777,
+          "registrationDate": "28-Dec-2022"
+        },
+        "poolCount": 7,
+        "sample": [
+          {
+            "aid": "1469853",
+            "depreciation": 18720,
+            "price": 127777,
+            "registrationDate": "28-Dec-2022"
+          },
+          {
+            "aid": "1500279",
+            "depreciation": 19390,
+            "price": 119888,
+            "registrationDate": "21-Jun-2022"
+          },
+          {
+            "aid": "1473941",
+            "depreciation": 20660,
+            "price": 148800,
+            "registrationDate": "12-Jul-2022"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 2,
+        "confidence": "Low",
+        "elapsedMs": 8166,
+        "lowestCoreAsk": 75800,
+        "medianDepreciation": 20880,
+        "status": 200,
+        "topCoreIds": [
+          "1495817",
+          "1502672"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Toyota",
+        "model": "Rav4",
+        "year": 2019
+      },
+      "subject": {
+        "aid": 1502672,
+        "carModel": "Toyota Rav4 2.0A Premium",
+        "difficulty": 2,
+        "make": "Toyota",
+        "queryModel": "Rav4",
+        "summaryModel": "Rav4",
+        "year": 2019
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1495817",
+          "depreciation": 20880,
+          "link": "https://www.sgcarmart.com/used-cars/info/toyota-rav4-20a-premium-1495817/?dl=3283",
+          "price": 75800,
+          "registrationDate": "18-Mar-2019"
+        },
+        "poolCount": 3,
+        "sample": [
+          {
+            "aid": "1495817",
+            "depreciation": 20880,
+            "price": 75800,
+            "registrationDate": "18-Mar-2019"
+          },
+          {
+            "aid": "1502672",
+            "depreciation": 21710,
+            "price": 78800,
+            "registrationDate": "29-Mar-2019"
+          },
+          {
+            "aid": "1482059",
+            "depreciation": 22640,
+            "price": 94800,
+            "registrationDate": "30-Oct-2019"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Low",
+        "elapsedMs": 6548,
+        "lowestCoreAsk": 108800,
+        "medianDepreciation": 19020,
+        "status": 200,
+        "topCoreIds": [
+          "1465705",
+          "1480554",
+          "1481266"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Skoda",
+        "model": "Kodiaq",
+        "year": 2021
+      },
+      "subject": {
+        "aid": 1465705,
+        "carModel": "Skoda Kodiaq 1.4A TSI Ambition Plus 7-Seater",
+        "difficulty": 2,
+        "make": "Skoda",
+        "queryModel": "Kodiaq",
+        "summaryModel": "Kodiaq",
+        "year": 2021
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1465705",
+          "depreciation": 19020,
+          "link": "https://www.sgcarmart.com/used-cars/info/skoda-kodiaq-14a-tsi-1465705/?dl=4537&utm_content=SLeligible",
+          "price": 108800,
+          "registrationDate": "07-May-2021"
+        },
+        "poolCount": 5,
+        "sample": [
+          {
+            "aid": "1465705",
+            "depreciation": 19020,
+            "price": 108800,
+            "registrationDate": "07-May-2021"
+          },
+          {
+            "aid": "1480554",
+            "depreciation": 19900,
+            "price": 107800,
+            "registrationDate": "29-Jan-2021"
+          },
+          {
+            "aid": "1481266",
+            "depreciation": 19990,
+            "price": 110000,
+            "registrationDate": "25-Feb-2021"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 3,
+        "confidence": "Medium",
+        "elapsedMs": 5909,
+        "lowestCoreAsk": 99800,
+        "medianDepreciation": 18810,
+        "status": 200,
+        "topCoreIds": [
+          "1474453",
+          "1502361",
+          "1485011"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Volkswagen",
+        "model": "Tiguan",
+        "year": 2020
+      },
+      "subject": {
+        "aid": 1502361,
+        "carModel": "Volkswagen Tiguan 1.4A TSI Highline",
+        "difficulty": 2,
+        "make": "Volkswagen",
+        "queryModel": "Tiguan",
+        "summaryModel": "Tiguan",
+        "year": 2020
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1474453",
+          "depreciation": 18810,
+          "link": "https://www.sgcarmart.com/used-cars/info/volkswagen-tiguan-14a-tsi-1474453/?dl=3283&utm_content=SLeligible",
+          "price": 99800,
+          "registrationDate": "26-Aug-2020"
+        },
+        "poolCount": 3,
+        "sample": [
+          {
+            "aid": "1474453",
+            "depreciation": 18810,
+            "price": 99800,
+            "registrationDate": "26-Aug-2020"
+          },
+          {
+            "aid": "1502361",
+            "depreciation": 18850,
+            "price": 101800,
+            "registrationDate": "20-Nov-2020"
+          },
+          {
+            "aid": "1485011",
+            "depreciation": 19670,
+            "price": 94000,
+            "registrationDate": "28-Feb-2020"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Medium",
+        "elapsedMs": 6045,
+        "lowestCoreAsk": 55800,
+        "medianDepreciation": 15150,
+        "status": 200,
+        "topCoreIds": [
+          "1486246",
+          "1479444",
+          "1490770"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Honda",
+        "model": "Civic",
+        "year": 2019
+      },
+      "subject": {
+        "aid": 1502677,
+        "carModel": "Honda Civic 1.6A VTi",
+        "difficulty": 2,
+        "make": "Honda",
+        "queryModel": "Civic",
+        "summaryModel": "Civic",
+        "year": 2019
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1486246",
+          "depreciation": 15150,
+          "link": "https://www.sgcarmart.com/used-cars/info/honda-civic-16a-vti-1486246/?dl=3865&utm_content=SLeligible",
+          "price": 55800,
+          "registrationDate": "27-May-2019"
+        },
+        "poolCount": 8,
+        "sample": [
+          {
+            "aid": "1486246",
+            "depreciation": 15150,
+            "price": 55800,
+            "registrationDate": "27-May-2019"
+          },
+          {
+            "aid": "1479444",
+            "depreciation": 15360,
+            "price": 58000,
+            "registrationDate": "02-Jul-2019"
+          },
+          {
+            "aid": "1490770",
+            "depreciation": 16800,
+            "price": 61800,
+            "registrationDate": "18-Jun-2019"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Low",
+        "elapsedMs": 6657,
+        "lowestCoreAsk": 59800,
+        "medianDepreciation": 15380,
+        "status": 200,
+        "topCoreIds": [
+          "1494475",
+          "1500041",
+          "1501277"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Audi",
+        "model": "A3",
+        "year": 2019
+      },
+      "subject": {
+        "aid": 1502736,
+        "carModel": "Audi A3 Sedan 1.0A TFSI S-tronic",
+        "difficulty": 2,
+        "make": "Audi",
+        "queryModel": "A3",
+        "summaryModel": "A3",
+        "year": 2019
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1494475",
+          "depreciation": 15380,
+          "link": "https://www.sgcarmart.com/used-cars/info/audi-a3-sportback-10a-1494475/?dl=3283",
+          "price": 59800,
+          "registrationDate": "18-Jul-2019"
+        },
+        "poolCount": 7,
+        "sample": [
+          {
+            "aid": "1494475",
+            "depreciation": 15380,
+            "price": 59800,
+            "registrationDate": "18-Jul-2019"
+          },
+          {
+            "aid": "1500041",
+            "depreciation": 15710,
+            "price": 60800,
+            "registrationDate": "17-Jul-2019"
+          },
+          {
+            "aid": "1501277",
+            "depreciation": 15880,
+            "price": 60800,
+            "registrationDate": "26-Jun-2019"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 4,
+        "confidence": "Medium",
+        "elapsedMs": 5938,
+        "lowestCoreAsk": 148800,
+        "medianDepreciation": 18570,
+        "status": 200,
+        "topCoreIds": [
+          "1502703",
+          "1500513",
+          "1498302"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Toyota",
+        "model": "Prius",
+        "year": 2023
+      },
+      "subject": {
+        "aid": 1502703,
+        "carModel": "Toyota Prius Hybrid 1.8A",
+        "difficulty": 2,
+        "make": "Toyota",
+        "queryModel": "Prius",
+        "summaryModel": "Prius",
+        "year": 2023
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1502703",
+          "depreciation": 18570,
+          "link": "https://www.sgcarmart.com/used-cars/info/toyota-prius-hybrid-18a-1502703/?dl=3546",
+          "price": 148800,
+          "registrationDate": "13-Dec-2023"
+        },
+        "poolCount": 4,
+        "sample": [
+          {
+            "aid": "1502703",
+            "depreciation": 18570,
+            "price": 148800,
+            "registrationDate": "13-Dec-2023"
+          },
+          {
+            "aid": "1500513",
+            "depreciation": 18970,
+            "price": 151800,
+            "registrationDate": "13-Dec-2023"
+          },
+          {
+            "aid": "1498302",
+            "depreciation": 19500,
+            "price": 149888,
+            "registrationDate": "05-Jul-2023"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 2,
+        "confidence": "Low",
+        "elapsedMs": 6054,
+        "lowestCoreAsk": 42822,
+        "medianDepreciation": 8810,
+        "status": 200,
+        "topCoreIds": [
+          "1483131",
+          "1484209"
+        ]
+      },
+      "issues": [],
+      "notes": [
+        "visible_floor_missing_from_core"
+      ],
+      "query": {
+        "make": "Maxus",
+        "model": "G10",
+        "year": 2021
+      },
+      "subject": {
+        "aid": 1448504,
+        "carModel": "Maxus G10 2.0A Flagship",
+        "difficulty": 2,
+        "make": "Maxus",
+        "queryModel": "G10",
+        "summaryModel": "G10",
+        "year": 2021
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1500830",
+          "depreciation": 8810,
+          "link": "https://www.sgcarmart.com/used-cars/info/maxus-g10-20a-1500830/?dl=2854",
+          "price": 33800,
+          "registrationDate": "20-Mar-2020"
+        },
+        "poolCount": 4,
+        "sample": [
+          {
+            "aid": "1500830",
+            "depreciation": 8810,
+            "price": 33800,
+            "registrationDate": "20-Mar-2020"
+          },
+          {
+            "aid": "1483131",
+            "depreciation": 9620,
+            "price": 42822,
+            "registrationDate": "30-Oct-2020"
+          },
+          {
+            "aid": "1484209",
+            "depreciation": 10170,
+            "price": 45800,
+            "registrationDate": "18-Nov-2020"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 1,
+        "confidence": "Insufficient data",
+        "elapsedMs": 6959,
+        "lowestCoreAsk": 49000,
+        "medianDepreciation": 18080,
+        "status": 200,
+        "topCoreIds": [
+          "1502514"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Lexus",
+        "model": "RX450h",
+        "year": 2009
+      },
+      "subject": {
+        "aid": 1502514,
+        "carModel": "Lexus RX450h Hybrid (COE till 01/2029)",
+        "difficulty": 2,
+        "make": "Lexus",
+        "queryModel": "RX450h",
+        "summaryModel": "RX450h",
+        "year": 2009
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1502514",
+          "depreciation": 18080,
+          "link": "https://www.sgcarmart.com/used-cars/info/lexus-rx450h-hybrid-coe-1502514/?dl=1000",
+          "price": 49000,
+          "registrationDate": "04-Jun-2009"
+        },
+        "poolCount": 1,
+        "sample": [
+          {
+            "aid": "1502514",
+            "depreciation": 18080,
+            "price": 49000,
+            "registrationDate": "04-Jun-2009"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Low",
+        "elapsedMs": 6131,
+        "lowestCoreAsk": 45888,
+        "medianDepreciation": 13690,
+        "status": 200,
+        "topCoreIds": [
+          "1502050",
+          "1502093",
+          "1481618"
+        ]
+      },
+      "issues": [],
+      "notes": [
+        "visible_floor_missing_from_core"
+      ],
+      "query": {
+        "make": "Mazda",
+        "model": "3",
+        "year": 2018
+      },
+      "subject": {
+        "aid": 1502682,
+        "carModel": "Mazda 3 HB 2.0A Sport Sunroof",
+        "difficulty": 2,
+        "make": "Mazda",
+        "queryModel": "3",
+        "summaryModel": "3",
+        "year": 2018
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1499124",
+          "depreciation": 13690,
+          "link": "https://www.sgcarmart.com/used-cars/info/mazda-3-15a-1499124/?dl=5024",
+          "price": 30888,
+          "registrationDate": "31-Jan-2018"
+        },
+        "poolCount": 7,
+        "sample": [
+          {
+            "aid": "1499124",
+            "depreciation": 13690,
+            "price": 30888,
+            "registrationDate": "31-Jan-2018"
+          },
+          {
+            "aid": "1502050",
+            "depreciation": 14130,
+            "price": 45888,
+            "registrationDate": "31-Dec-2018"
+          },
+          {
+            "aid": "1502093",
+            "depreciation": 15040,
+            "price": 38888,
+            "registrationDate": "23-May-2018"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 4,
+        "confidence": "Medium",
+        "elapsedMs": 7155,
+        "lowestCoreAsk": 72800,
+        "medianDepreciation": 16950,
+        "status": 200,
+        "topCoreIds": [
+          "1502685",
+          "1501604",
+          "1494086"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Toyota",
+        "model": "Sienta",
+        "year": 2020
+      },
+      "subject": {
+        "aid": 1494086,
+        "carModel": "Toyota Sienta 1.5A Elegance",
+        "difficulty": 2,
+        "make": "Toyota",
+        "queryModel": "Sienta",
+        "summaryModel": "Sienta",
+        "year": 2020
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1502685",
+          "depreciation": 16950,
+          "link": "https://www.sgcarmart.com/used-cars/info/toyota-sienta-hybrid-15a-1502685/?dl=1034",
+          "price": 72800,
+          "registrationDate": "09-Mar-2020"
+        },
+        "poolCount": 4,
+        "sample": [
+          {
+            "aid": "1502685",
+            "depreciation": 16950,
+            "price": 72800,
+            "registrationDate": "09-Mar-2020"
+          },
+          {
+            "aid": "1501604",
+            "depreciation": 17040,
+            "price": 72800,
+            "registrationDate": "26-Feb-2020"
+          },
+          {
+            "aid": "1494086",
+            "depreciation": 17160,
+            "price": 72800,
+            "registrationDate": "22-Jan-2020"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Low",
+        "elapsedMs": 6453,
+        "lowestCoreAsk": 35800,
+        "medianDepreciation": 15650,
+        "status": 200,
+        "topCoreIds": [
+          "1502448",
+          "1502272",
+          "1469586"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Honda",
+        "model": "Vezel",
+        "year": 2018
+      },
+      "subject": {
+        "aid": 1502619,
+        "carModel": "Honda Vezel Hybrid 1.5A X",
+        "difficulty": 2,
+        "make": "Honda",
+        "queryModel": "Vezel",
+        "summaryModel": "Vezel",
+        "year": 2018
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1502448",
+          "depreciation": 15650,
+          "link": "https://www.sgcarmart.com/used-cars/info/honda-vezel-15a-x-1502448/?dl=3616",
+          "price": 35800,
+          "registrationDate": "06-Apr-2018"
+        },
+        "poolCount": 6,
+        "sample": [
+          {
+            "aid": "1502448",
+            "depreciation": 15650,
+            "price": 35800,
+            "registrationDate": "06-Apr-2018"
+          },
+          {
+            "aid": "1502272",
+            "depreciation": 16040,
+            "price": 47800,
+            "registrationDate": "12-Dec-2018"
+          },
+          {
+            "aid": "1469586",
+            "depreciation": 16650,
+            "price": 40800,
+            "registrationDate": "23-Apr-2018"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 2,
+        "confidence": "Low",
+        "elapsedMs": 7081,
+        "lowestCoreAsk": 83688,
+        "medianDepreciation": 0,
+        "status": 200,
+        "topCoreIds": [
+          "1492046",
+          "1501412"
+        ]
+      },
+      "issues": [],
+      "notes": [
+        "visible_floor_missing_from_core"
+      ],
+      "query": {
+        "make": "Audi",
+        "model": "A4",
+        "year": 2015
+      },
+      "subject": {
+        "aid": 1502731,
+        "carModel": "Audi A4 1.8A TFSI MU Attraction (COE till 07/2035)",
+        "difficulty": 2,
+        "make": "Audi",
+        "queryModel": "A4",
+        "summaryModel": "A4",
+        "year": 2015
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1493855",
+          "depreciation": 14080,
+          "link": "https://www.sgcarmart.com/used-cars/info/audi-a4-14a-tfsi-1493855/?dl=3896&utm_content=SLeligible",
+          "price": 140888,
+          "registrationDate": "30-Dec-2016"
+        },
+        "poolCount": 8,
+        "sample": [
+          {
+            "aid": "1493855",
+            "depreciation": 14080,
+            "price": 140888,
+            "registrationDate": "30-Dec-2016"
+          },
+          {
+            "aid": "1484884",
+            "depreciation": 14380,
+            "price": 143888,
+            "registrationDate": "22-Dec-2016"
+          },
+          {
+            "aid": "1475841",
+            "depreciation": 14870,
+            "price": 63800,
+            "registrationDate": "21-Oct-2015"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Low",
+        "elapsedMs": 7194,
+        "lowestCoreAsk": 51300,
+        "medianDepreciation": 15710,
+        "status": 200,
+        "topCoreIds": [
+          "1498817",
+          "1487434",
+          "1497277"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Honda",
+        "model": "Vezel",
+        "year": 2019
+      },
+      "subject": {
+        "aid": 1492480,
+        "carModel": "Honda Vezel 1.5A X",
+        "difficulty": 2,
+        "make": "Honda",
+        "queryModel": "Vezel",
+        "summaryModel": "Vezel",
+        "year": 2019
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1498817",
+          "depreciation": 15710,
+          "link": "https://www.sgcarmart.com/used-cars/info/honda-vezel-15a-x-1498817/?dl=3283",
+          "price": 51300,
+          "registrationDate": "26-Feb-2019"
+        },
+        "poolCount": 5,
+        "sample": [
+          {
+            "aid": "1498817",
+            "depreciation": 15710,
+            "price": 51300,
+            "registrationDate": "26-Feb-2019"
+          },
+          {
+            "aid": "1487434",
+            "depreciation": 16010,
+            "price": 63500,
+            "registrationDate": "19-Nov-2019"
+          },
+          {
+            "aid": "1497277",
+            "depreciation": 16330,
+            "price": 56400,
+            "registrationDate": "25-Apr-2019"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 4,
+        "confidence": "Medium",
+        "elapsedMs": 6660,
+        "lowestCoreAsk": 92800,
+        "medianDepreciation": 16470,
+        "status": 200,
+        "topCoreIds": [
+          "1467333",
+          "1446968",
+          "1490867"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Kia",
+        "model": "Seltos",
+        "year": 2021
+      },
+      "subject": {
+        "aid": 1467333,
+        "carModel": "Kia Seltos 1.4A GT Line Sunroof",
+        "difficulty": 2,
+        "make": "Kia",
+        "queryModel": "Seltos",
+        "summaryModel": "Seltos",
+        "year": 2021
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1467333",
+          "depreciation": 16470,
+          "link": "https://www.sgcarmart.com/used-cars/info/kia-seltos-14a-gt-1467333/?dl=4537&utm_content=SLeligible",
+          "price": 92800,
+          "registrationDate": "19-Mar-2021"
+        },
+        "poolCount": 4,
+        "sample": [
+          {
+            "aid": "1467333",
+            "depreciation": 16470,
+            "price": 92800,
+            "registrationDate": "19-Mar-2021"
+          },
+          {
+            "aid": "1446968",
+            "depreciation": 16910,
+            "price": 89388,
+            "registrationDate": "13-Jan-2021"
+          },
+          {
+            "aid": "1490867",
+            "depreciation": 17010,
+            "price": 95300,
+            "registrationDate": "26-Feb-2021"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Medium",
+        "elapsedMs": 6151,
+        "lowestCoreAsk": 96800,
+        "medianDepreciation": 14970,
+        "status": 200,
+        "topCoreIds": [
+          "1494509",
+          "1493743",
+          "1499673"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Citroen",
+        "model": "C5",
+        "year": 2021
+      },
+      "subject": {
+        "aid": 1502741,
+        "carModel": "Citroen C5 Aircross 1.6A PureTech EAT8 Shine Plus Sunroof",
+        "difficulty": 2,
+        "make": "Citroen",
+        "queryModel": "C5",
+        "summaryModel": "C5",
+        "year": 2021
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1494509",
+          "depreciation": 14970,
+          "link": "https://www.sgcarmart.com/used-cars/info/citroen-c5-aircross-16a-1494509/?dl=4304",
+          "price": 96800,
+          "registrationDate": "17-Dec-2021"
+        },
+        "poolCount": 5,
+        "sample": [
+          {
+            "aid": "1494509",
+            "depreciation": 14970,
+            "price": 96800,
+            "registrationDate": "17-Dec-2021"
+          },
+          {
+            "aid": "1493743",
+            "depreciation": 15840,
+            "price": 91000,
+            "registrationDate": "01-Mar-2021"
+          },
+          {
+            "aid": "1499673",
+            "depreciation": 15970,
+            "price": 93822,
+            "registrationDate": "19-Apr-2021"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Medium",
+        "elapsedMs": 6283,
+        "lowestCoreAsk": 40800,
+        "medianDepreciation": 12890,
+        "status": 200,
+        "topCoreIds": [
+          "1498046",
+          "1493053",
+          "1472082"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Volvo",
+        "model": "V40",
+        "year": 2018
+      },
+      "subject": {
+        "aid": 1502721,
+        "carModel": "Volvo V40 T2 R-Design Sunroof",
+        "difficulty": 2,
+        "make": "Volvo",
+        "queryModel": "V40",
+        "summaryModel": "V40",
+        "year": 2018
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1498046",
+          "depreciation": 12890,
+          "link": "https://www.sgcarmart.com/used-cars/info/volvo-v40-t2-r-design-1498046/?dl=4998",
+          "price": 40800,
+          "registrationDate": "29-Jun-2018"
+        },
+        "poolCount": 8,
+        "sample": [
+          {
+            "aid": "1498046",
+            "depreciation": 12890,
+            "price": 40800,
+            "registrationDate": "29-Jun-2018"
+          },
+          {
+            "aid": "1493053",
+            "depreciation": 14470,
+            "price": 42800,
+            "registrationDate": "22-Jun-2018"
+          },
+          {
+            "aid": "1472082",
+            "depreciation": 14560,
+            "price": 38666,
+            "registrationDate": "08-Feb-2018"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Low",
+        "elapsedMs": 7198,
+        "lowestCoreAsk": 55800,
+        "medianDepreciation": 14930,
+        "status": 200,
+        "topCoreIds": [
+          "1476309",
+          "1482077",
+          "1500028"
+        ]
+      },
+      "issues": [],
+      "notes": [
+        "visible_floor_missing_from_core"
+      ],
+      "query": {
+        "make": "Hyundai",
+        "model": "Tucson",
+        "year": 2018
+      },
+      "subject": {
+        "aid": 1493704,
+        "carModel": "Hyundai Tucson 1.6A GLS T-GDi DCT Turbo",
+        "difficulty": 2,
+        "make": "Hyundai",
+        "queryModel": "Tucson",
+        "summaryModel": "Tucson",
+        "year": 2018
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1493704",
+          "depreciation": 14930,
+          "link": "https://www.sgcarmart.com/used-cars/info/hyundai-tucson-16a-gls-1493704/?dl=4955",
+          "price": 34000,
+          "registrationDate": "14-Feb-2018"
+        },
+        "poolCount": 7,
+        "sample": [
+          {
+            "aid": "1493704",
+            "depreciation": 14930,
+            "price": 34000,
+            "registrationDate": "14-Feb-2018"
+          },
+          {
+            "aid": "1476309",
+            "depreciation": 17060,
+            "price": 55800,
+            "registrationDate": "01-Dec-2018"
+          },
+          {
+            "aid": "1482077",
+            "depreciation": 17340,
+            "price": 41888,
+            "registrationDate": "26-Apr-2018"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 3,
+        "confidence": "Low",
+        "elapsedMs": 6479,
+        "lowestCoreAsk": 19888,
+        "medianDepreciation": 10430,
+        "status": 200,
+        "topCoreIds": [
+          "1501532",
+          "1502276",
+          "1493668"
+        ]
+      },
+      "issues": [],
+      "notes": [
+        "visible_floor_missing_from_core"
+      ],
+      "query": {
+        "make": "Hyundai",
+        "model": "Elantra",
+        "year": 2017
+      },
+      "subject": {
+        "aid": 1502679,
+        "carModel": "Hyundai Elantra 1.6A GLS",
+        "difficulty": 2,
+        "make": "Hyundai",
+        "queryModel": "Elantra",
+        "summaryModel": "Elantra",
+        "year": 2017
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1499780",
+          "depreciation": 10430,
+          "link": "https://www.sgcarmart.com/used-cars/info/hyundai-elantra-16a-gls-1499780/?dl=2080",
+          "price": 14800,
+          "registrationDate": "18-Feb-2017"
+        },
+        "poolCount": 9,
+        "sample": [
+          {
+            "aid": "1499780",
+            "depreciation": 10430,
+            "price": 14800,
+            "registrationDate": "18-Feb-2017"
+          },
+          {
+            "aid": "1502428",
+            "depreciation": 11040,
+            "price": 17000,
+            "registrationDate": "20-Apr-2017"
+          },
+          {
+            "aid": "1501532",
+            "depreciation": 12450,
+            "price": 19888,
+            "registrationDate": "14-Jun-2017"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 4,
+        "confidence": "Low",
+        "elapsedMs": 8623,
+        "lowestCoreAsk": 20800,
+        "medianDepreciation": 13450,
+        "status": 200,
+        "topCoreIds": [
+          "1494807",
+          "1502733",
+          "1479210"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Volkswagen",
+        "model": "Golf",
+        "year": 2017
+      },
+      "subject": {
+        "aid": 1502733,
+        "carModel": "Volkswagen Golf 1.4A TSI",
+        "difficulty": 2,
+        "make": "Volkswagen",
+        "queryModel": "Golf",
+        "summaryModel": "Golf",
+        "year": 2017
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1494807",
+          "depreciation": 13450,
+          "link": "https://www.sgcarmart.com/used-cars/info/volkswagen-golf-12a-tsi-1494807/?dl=2080",
+          "price": 20800,
+          "registrationDate": "15-Aug-2017"
+        },
+        "poolCount": 5,
+        "sample": [
+          {
+            "aid": "1494807",
+            "depreciation": 13450,
+            "price": 20800,
+            "registrationDate": "15-Aug-2017"
+          },
+          {
+            "aid": "1502733",
+            "depreciation": 14050,
+            "price": 19800,
+            "registrationDate": "31-May-2017"
+          },
+          {
+            "aid": "1479210",
+            "depreciation": 14130,
+            "price": 22800,
+            "registrationDate": "16-Aug-2017"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Low",
+        "elapsedMs": 9942,
+        "lowestCoreAsk": 40800,
+        "medianDepreciation": 13120,
+        "status": 200,
+        "topCoreIds": [
+          "1497266",
+          "1501366",
+          "1502709"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Nissan",
+        "model": "Qashqai",
+        "year": 2018
+      },
+      "subject": {
+        "aid": 1502709,
+        "carModel": "Nissan Qashqai 1.2A DIG-T",
+        "difficulty": 2,
+        "make": "Nissan",
+        "queryModel": "Qashqai",
+        "summaryModel": "Qashqai",
+        "year": 2018
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1497266",
+          "depreciation": 13120,
+          "link": "https://www.sgcarmart.com/used-cars/info/nissan-qashqai-12a-dig-t-1497266/?dl=1368",
+          "price": 40800,
+          "registrationDate": "14-Sep-2018"
+        },
+        "poolCount": 7,
+        "sample": [
+          {
+            "aid": "1497266",
+            "depreciation": 13120,
+            "price": 40800,
+            "registrationDate": "14-Sep-2018"
+          },
+          {
+            "aid": "1501366",
+            "depreciation": 13650,
+            "price": 34888,
+            "registrationDate": "12-Mar-2018"
+          },
+          {
+            "aid": "1502709",
+            "depreciation": 13680,
+            "price": 38500,
+            "registrationDate": "09-Jun-2018"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Low",
+        "elapsedMs": 10273,
+        "lowestCoreAsk": 44800,
+        "medianDepreciation": 13250,
+        "status": 200,
+        "topCoreIds": [
+          "1500314",
+          "1483522",
+          "1502745"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Nissan",
+        "model": "Sylphy",
+        "year": 2019
+      },
+      "subject": {
+        "aid": 1502745,
+        "carModel": "Nissan Sylphy 1.6A",
+        "difficulty": 2,
+        "make": "Nissan",
+        "queryModel": "Sylphy",
+        "summaryModel": "Sylphy",
+        "year": 2019
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1500314",
+          "depreciation": 13250,
+          "link": "https://www.sgcarmart.com/used-cars/info/nissan-sylphy-16a-1500314/?dl=1135",
+          "price": 44800,
+          "registrationDate": "16-Feb-2019"
+        },
+        "poolCount": 11,
+        "sample": [
+          {
+            "aid": "1500314",
+            "depreciation": 13250,
+            "price": 44800,
+            "registrationDate": "16-Feb-2019"
+          },
+          {
+            "aid": "1483522",
+            "depreciation": 13420,
+            "price": 55777,
+            "registrationDate": "29-Nov-2019"
+          },
+          {
+            "aid": "1502745",
+            "depreciation": 13570,
+            "price": 55800,
+            "registrationDate": "15-Nov-2019"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Medium",
+        "elapsedMs": 15382,
+        "lowestCoreAsk": 29800,
+        "medianDepreciation": 12580,
+        "status": 200,
+        "topCoreIds": [
+          "1501160",
+          "1458140",
+          "1480042"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Volvo",
+        "model": "S60",
+        "year": 2017
+      },
+      "subject": {
+        "aid": 1502030,
+        "carModel": "Volvo S60 T2",
+        "difficulty": 2,
+        "make": "Volvo",
+        "queryModel": "S60",
+        "summaryModel": "S60",
+        "year": 2017
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1501160",
+          "depreciation": 12580,
+          "link": "https://www.sgcarmart.com/used-cars/info/volvo-s60-t2-1501160/?dl=4579",
+          "price": 29800,
+          "registrationDate": "06-Nov-2017"
+        },
+        "poolCount": 11,
+        "sample": [
+          {
+            "aid": "1501160",
+            "depreciation": 12580,
+            "price": 29800,
+            "registrationDate": "06-Nov-2017"
+          },
+          {
+            "aid": "1458140",
+            "depreciation": 12970,
+            "price": 32000,
+            "registrationDate": "22-Dec-2017"
+          },
+          {
+            "aid": "1480042",
+            "depreciation": 13330,
+            "price": 31777,
+            "registrationDate": "30-Nov-2017"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 4,
+        "confidence": "Low",
+        "elapsedMs": 6711,
+        "lowestCoreAsk": 27800,
+        "medianDepreciation": 12140,
+        "status": 200,
+        "topCoreIds": [
+          "1497868",
+          "1482522",
+          "1502425"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Lexus",
+        "model": "IS250",
+        "year": 2007
+      },
+      "subject": {
+        "aid": 1502739,
+        "carModel": "Lexus IS250 (COE till 07/2027)",
+        "difficulty": 2,
+        "make": "Lexus",
+        "queryModel": "IS250",
+        "summaryModel": "IS250",
+        "year": 2007
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1497868",
+          "depreciation": 12140,
+          "link": "https://www.sgcarmart.com/used-cars/info/lexus-is250-coe-till-1497868/?dl=1000",
+          "price": 27800,
+          "registrationDate": "17-Oct-2008"
+        },
+        "poolCount": 6,
+        "sample": [
+          {
+            "aid": "1497868",
+            "depreciation": 12140,
+            "price": 27800,
+            "registrationDate": "17-Oct-2008"
+          },
+          {
+            "aid": "1502739",
+            "depreciation": 13250,
+            "price": 15900,
+            "registrationDate": "31-Jul-2007"
+          },
+          {
+            "aid": "1482522",
+            "depreciation": 13780,
+            "price": 33800,
+            "registrationDate": "30-Oct-2008"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 2,
+        "confidence": "Low",
+        "elapsedMs": 7327,
+        "lowestCoreAsk": 16800,
+        "medianDepreciation": 11870,
+        "status": 200,
+        "topCoreIds": [
+          "1492309",
+          "1502397"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Peugeot",
+        "model": "2008",
+        "year": 2017
+      },
+      "subject": {
+        "aid": 1502397,
+        "carModel": "Peugeot 2008 Active Puretech 1.2A Sunroof",
+        "difficulty": 2,
+        "make": "Peugeot",
+        "queryModel": "2008",
+        "summaryModel": "2008",
+        "year": 2017
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1492309",
+          "depreciation": 11870,
+          "link": "https://www.sgcarmart.com/used-cars/info/peugeot-2008-active-puretech-1492309/?dl=4939",
+          "price": 16800,
+          "registrationDate": "15-Jun-2017"
+        },
+        "poolCount": 3,
+        "sample": [
+          {
+            "aid": "1492309",
+            "depreciation": 11870,
+            "price": 16800,
+            "registrationDate": "15-Jun-2017"
+          },
+          {
+            "aid": "1466136",
+            "depreciation": 12980,
+            "price": 13800,
+            "registrationDate": "17-Feb-2017"
+          },
+          {
+            "aid": "1502397",
+            "depreciation": 13010,
+            "price": 24800,
+            "registrationDate": "28-Dec-2017"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 4,
+        "confidence": "Low",
+        "elapsedMs": 6921,
+        "lowestCoreAsk": 51500,
+        "medianDepreciation": 12460,
+        "status": 200,
+        "topCoreIds": [
+          "1491983",
+          "1497491",
+          "1502695"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Hyundai",
+        "model": "Accent",
+        "year": 2020
+      },
+      "subject": {
+        "aid": 1502695,
+        "carModel": "Hyundai Accent 1.4A",
+        "difficulty": 2,
+        "make": "Hyundai",
+        "queryModel": "Accent",
+        "summaryModel": "Accent",
+        "year": 2020
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1491983",
+          "depreciation": 12460,
+          "link": "https://www.sgcarmart.com/used-cars/info/hyundai-accent-14a-1491983/?dl=4449&utm_content=SLeligible",
+          "price": 51500,
+          "registrationDate": "25-Feb-2020"
+        },
+        "poolCount": 4,
+        "sample": [
+          {
+            "aid": "1491983",
+            "depreciation": 12460,
+            "price": 51500,
+            "registrationDate": "25-Feb-2020"
+          },
+          {
+            "aid": "1497491",
+            "depreciation": 12540,
+            "price": 56888,
+            "registrationDate": "18-Jul-2020"
+          },
+          {
+            "aid": "1502695",
+            "depreciation": 12900,
+            "price": 53800,
+            "registrationDate": "11-Mar-2020"
+          }
+        ]
+      }
+    }
+  ],
+  "generatedAt": "2026-05-18T11:30:48.368Z",
+  "nonsenseResults": [
+    {
+      "defaultLeak": false,
+      "payload": {
+        "error": "Couldn’t recognise that make. Try Audi, Mazda, Land Rover."
+      },
+      "query": {
+        "make": "Asdf",
+        "model": "Qwer",
+        "year": 2020
+      },
+      "status": 422
+    },
+    {
+      "defaultLeak": false,
+      "payload": {
+        "error": "Couldn’t recognise that model. Try A180, C43, C200."
+      },
+      "query": {
+        "make": "Mercedes-Benz",
+        "model": "Zzzzz",
+        "year": 2020
+      },
+      "status": 422
+    },
+    {
+      "defaultLeak": true,
+      "payload": {
+        "query": {
+          "make": "Toyota",
+          "model": "Alphard",
+          "year": 2021,
+          "variant": "",
+          "sellerType": "all",
+          "maxMileageKm": 120000,
+          "maxOwners": 3,
+          "includeNearExpiry": false
+        },
+        "matchedDataset": "Toyota Alphard 2.5 SC",
+        "asOf": "2026-05-18T11:30:47.677Z",
+        "source": {
+          "id": "apify_actor",
+          "label": "Custom SGCarMart actor via Apify",
+          "isLive": true,
+          "rawListingCount": 20,
+          "detail": "Live SGCarMart scrape for Toyota Alphard via custom Apify actor across 1 result page and 6 hydrated listing details. SGCarMart reported about 46 total matches for this search.",
+          "warning": "This path runs a live external scrape, so the first refresh can take a few seconds."
+        },
+        "recommendation": {
+          "low": 157500,
+          "high": 159000,
+          "confidence": "High",
+          "summary": "Tight comparable set with enough depth to support a confident same-day buy decision.",
+          "flags": [
+            "5 clean comparables made the final pool.",
+            "Market velocity is fast, so negotiation room is tighter than usual.",
+            "The exact registration-year lowest-depreciation listing is setting the benchmark here."
+          ],
+          "medianAskingPrice": 164800,
+          "medianDepreciation": 25590,
+          "spreadPct": 6.492718446601941,
+          "cleanComparableCount": 5,
+          "anomaly": null
+        },
+        "comparables": {
+          "core": [
+            {
+              "id": "1492637",
+              "listingUrl": "https://www.sgcarmart.com/used-cars/info/toyota-alphard-25a-s-1492637/?dl=3283",
+              "make": "Toyota",
+              "model": "Alphard",
+              "year": 2021,
+              "variant": "2.5A S C-Package Moonroof",
+              "sellerType": "dealer",
+              "tag": "premium",
+              "askingPrice": 164800,
+              "displayDepreciation": 25590,
+              "mileageKm": 48000,
+              "owners": 1,
+              "coeMonthsRemaining": 62,
+              "parfValue": 78651,
+              "daysLive": 1,
+              "dealerName": "Platinum Motoring",
+              "listedAt": "2026-05-18T00:00:00.000Z",
+              "annualDepreciation": 25590,
+              "priceDeviationPct": -1.1990407673860912,
+              "exclusionReason": null
+            },
+            {
+              "id": "1494966",
+              "listingUrl": "https://www.sgcarmart.com/used-cars/info/toyota-alphard-25a-s-1494966/?dl=2175",
+              "make": "Toyota",
+              "model": "Alphard",
+              "year": 2021,
+              "variant": "2.5A S C-Package Moonroof",
+              "sellerType": "dealer",
+              "tag": "organic",
+              "askingPrice": 160800,
+              "displayDepreciation": 25960,
+              "mileageKm": 83000,
+              "owners": 1,
+              "coeMonthsRemaining": 58,
+              "parfValue": 74697,
+              "daysLive": 1,
+              "dealerName": "Roadlink Auto Pte Ltd",
+              "listedAt": "2026-05-17T00:00:00.000Z",
+              "annualDepreciation": 25960,
+              "priceDeviationPct": -3.597122302158273,
+              "exclusionReason": null
+            },
+            {
+              "id": "1481893",
+              "listingUrl": "https://www.sgcarmart.com/used-cars/info/toyota-alphard-25a-s-1481893/?dl=4313",
+              "make": "Toyota",
+              "model": "Alphard",
+              "year": 2021,
+              "variant": "2.5A S C-Package Moonroof",
+              "sellerType": "dealer",
+              "tag": "premium",
+              "askingPrice": 168800,
+              "displayDepreciation": 26000,
+              "mileageKm": 64326,
+              "owners": 2,
+              "coeMonthsRemaining": 63,
+              "parfValue": 79814,
+              "daysLive": 2,
+              "dealerName": "1 Accurate Pte Ltd",
+              "listedAt": "2026-05-16T00:00:00.000Z",
+              "annualDepreciation": 26000,
+              "priceDeviationPct": 1.1990407673860912,
+              "exclusionReason": null
+            },
+            {
+              "id": "1463221",
+              "listingUrl": "https://www.sgcarmart.com/used-cars/info/toyota-alphard-hybrid-25a-1463221/?dl=4055",
+              "make": "Toyota",
+              "model": "Alphard",
+              "year": 2021,
+              "variant": "Hybrid 2.5A X",
+              "sellerType": "dealer",
+              "tag": "organic",
+              "askingPrice": 171500,
+              "displayDepreciation": 26650,
+              "mileageKm": null,
+              "owners": 1,
+              "coeMonthsRemaining": 64,
+              "parfValue": 77023,
+              "daysLive": 6,
+              "dealerName": "Best Motors Pte Ltd",
+              "listedAt": "2026-05-12T00:00:00.000Z",
+              "annualDepreciation": 26650,
+              "priceDeviationPct": 2.817745803357314,
+              "exclusionReason": null
+            },
+            {
+              "id": "1495683",
+              "listingUrl": "https://www.sgcarmart.com/used-cars/info/toyota-alphard-25a-s-1495683/?dl=2485",
+              "make": "Toyota",
+              "model": "Alphard",
+              "year": 2021,
+              "variant": "2.5A S C-Package Moonroof",
+              "sellerType": "dealer",
+              "tag": "premium",
+              "askingPrice": 164800,
+              "displayDepreciation": 27380,
+              "mileageKm": 43800,
+              "owners": 2,
+              "coeMonthsRemaining": 57,
+              "parfValue": 70924,
+              "daysLive": 3,
+              "dealerName": "Grande Auto Credit",
+              "listedAt": "2026-05-15T00:00:00.000Z",
+              "annualDepreciation": 27380,
+              "priceDeviationPct": -1.1990407673860912,
+              "exclusionReason": null
+            }
+          ],
+          "excluded": []
+        },
+        "signals": {
+          "velocity": "Fast",
+          "averageDaysLive": 2.6,
+          "coeFlag": "Stable. Core comparables have enough COE runway for a normal buy decision.",
+          "trend7dPct": -2.866043613707165,
+          "trend30dPct": -7.202380952380952,
+          "sevenDaySeries": [
+            32100,
+            31950,
+            31780,
+            31640,
+            31490,
+            31320,
+            31180
+          ],
+          "thirtyDaySeries": [
+            33600,
+            33150,
+            32880,
+            32440,
+            32100,
+            31680,
+            31180
+          ]
+        },
+        "historical": {
+          "units": 3,
+          "medianPurchasePrice": 160500,
+          "averageMargin": 11200,
+          "averageHoldingDays": 22,
+          "strongestSpec": "2.5 SC Moonroof"
+        },
+        "variants": [
+          {
+            "variant": "2.5A S C-Package Moonroof",
+            "count": 4,
+            "medianDepreciation": 25980
+          },
+          {
+            "variant": "Hybrid 2.5A X",
+            "count": 1,
+            "medianDepreciation": 26650
+          },
+          {
+            "variant": "Hybrid 2.5A Elegance",
+            "count": 1,
+            "medianDepreciation": 27780
+          }
+        ],
+        "notes": [
+          "Normal and Premium listings remain in the benchmark. Star and Spotlight ads are removed before any benchmark is calculated.",
+          "Top comparables are ranked by annual depreciation after star-ad, spotlight-ad, COE, and price-deviation filters are applied.",
+          "This path runs a live external scrape, so the first refresh can take a few seconds.",
+          "Search adjusted to Toyota Alphard.",
+          "Custom Apify worker hydrated 6 listing detail pages before dashboard filtering."
+        ]
+      },
+      "query": {
+        "make": "Toytoa",
+        "model": "Alphqrd",
+        "year": 2021
+      },
+      "status": 200
+    },
+    {
+      "defaultLeak": false,
+      "payload": {
+        "error": "“Range” is too broad. Try Range Rover Evoque, Range Rover Sport, Range Rover Velar."
+      },
+      "query": {
+        "make": "Land Rover",
+        "model": "Range",
+        "year": 2020
+      },
+      "status": 422
+    },
+    {
+      "defaultLeak": false,
+      "payload": {
+        "error": "“Model” is too broad. Try Model 3, Model Y."
+      },
+      "query": {
+        "make": "Tesla",
+        "model": "Model",
+        "year": 2023
+      },
+      "status": 422
+    }
+  ],
+  "seedPages": 5,
+  "subjectCount": 50,
+  "typoResults": []
+}

@@ -1,0 +1,95 @@
+{
+  "title": "Platinum Motoring SGCarMart Live Scraper input",
+  "description": "Runs the custom SGCarMart scraper for a single pricing query and returns normalized listing rows for the dashboard.",
+  "type": "object",
+  "schemaVersion": 1,
+  "required": [
+    "make",
+    "model"
+  ],
+  "properties": {
+    "make": {
+      "title": "Make",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Vehicle make, for example Toyota."
+    },
+    "model": {
+      "title": "Model",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Vehicle model family, for example Alphard or Mazda 3."
+    },
+    "variant": {
+      "title": "Variant",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Optional trim or variant text."
+    },
+    "year": {
+      "title": "Registration year",
+      "type": "integer",
+      "editor": "number",
+      "description": "Target registration year.",
+      "minimum": 1980
+    },
+    "sellerType": {
+      "title": "Seller type",
+      "type": "string",
+      "editor": "select",
+      "description": "Whether to include dealer listings, private listings, or both.",
+      "enum": [
+        "all",
+        "dealer",
+        "private"
+      ],
+      "default": "all"
+    },
+    "maxMileageKm": {
+      "title": "Max mileage (km)",
+      "type": "integer",
+      "editor": "number",
+      "description": "Upper mileage threshold used later by the pricing dashboard.",
+      "default": 150000
+    },
+    "maxOwners": {
+      "title": "Max owners",
+      "type": "integer",
+      "editor": "number",
+      "description": "Upper owner-count threshold used later by the pricing dashboard.",
+      "default": 2
+    },
+    "includeNearExpiry": {
+      "title": "Include near-expiry COE",
+      "type": "boolean",
+      "editor": "checkbox",
+      "description": "Keep listings even when COE runway is short.",
+      "default": false
+    },
+    "maxPages": {
+      "title": "Max result pages",
+      "type": "integer",
+      "editor": "number",
+      "description": "Maximum SGCarMart search-result pages to fetch for this run.",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 5
+    },
+    "maxDetails": {
+      "title": "Max listing details",
+      "type": "integer",
+      "editor": "number",
+      "description": "Maximum shortlisted listing detail pages to hydrate.",
+      "default": 200,
+      "minimum": 6,
+      "maximum": 200
+    },
+    "proxyCountryCode": {
+      "title": "Residential proxy country",
+      "type": "string",
+      "editor": "textfield",
+      "default": "SG",
+      "description": "Two-letter country code for Apify residential proxy."
+    }
+  }
+}

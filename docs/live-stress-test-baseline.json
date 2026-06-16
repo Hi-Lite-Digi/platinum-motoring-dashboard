@@ -1,0 +1,4653 @@
+{
+  "apiUrl": "https://codex-deploy-live-20260511.vercel.app/api/pricing",
+  "baselineSummary": {
+    "issueCounts": {
+      "benchmark_above_visible_floor": 4,
+      "no_results_despite_truth": 1
+    },
+    "meanElapsedMs": 6582,
+    "total": 50,
+    "withIssues": 5
+  },
+  "baseline": [
+    {
+      "dashboard": {
+        "cleanComparableCount": 3,
+        "confidence": "Medium",
+        "elapsedMs": 7755,
+        "lowestCoreAsk": 239800,
+        "medianDepreciation": 38280,
+        "status": 200,
+        "topCoreIds": [
+          "1502678",
+          "1495745",
+          "1464249"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Land Rover",
+        "model": "Range Rover Sport",
+        "year": 2020
+      },
+      "subject": {
+        "aid": 1502678,
+        "carModel": "Land Rover Range Rover Sport Mild Hybrid 3.0A",
+        "difficulty": 11,
+        "make": "Land Rover",
+        "queryModel": "Range Rover Sport",
+        "summaryModel": "Range",
+        "year": 2020
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1502678",
+          "depreciation": 38280,
+          "link": "https://www.sgcarmart.com/used-cars/info/land-rover-range-rover-sport-1502678/?dl=2239",
+          "price": 239800,
+          "registrationDate": "26-Nov-2020"
+        },
+        "poolCount": 3,
+        "sample": [
+          {
+            "aid": "1502678",
+            "depreciation": 38280,
+            "price": 239800,
+            "registrationDate": "26-Nov-2020"
+          },
+          {
+            "aid": "1495745",
+            "depreciation": 39130,
+            "price": 212800,
+            "registrationDate": "04-Feb-2020"
+          },
+          {
+            "aid": "1464249",
+            "depreciation": 39310,
+            "price": 235000,
+            "registrationDate": "22-Jul-2020"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 4,
+        "confidence": "Medium",
+        "elapsedMs": 7152,
+        "lowestCoreAsk": 187600,
+        "medianDepreciation": 32130,
+        "status": 200,
+        "topCoreIds": [
+          "1370114",
+          "1496781",
+          "1492208"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Mercedes-Benz",
+        "model": "E53",
+        "year": 2020
+      },
+      "subject": {
+        "aid": 1496781,
+        "carModel": "Mercedes-Benz E-Class E53 Coupe Mild Hybrid AMG 4MATIC Premium Plus",
+        "difficulty": 9,
+        "make": "Mercedes-Benz",
+        "queryModel": "E53",
+        "summaryModel": "E53",
+        "year": 2020
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1370114",
+          "depreciation": 32130,
+          "link": "https://www.sgcarmart.com/used-cars/info/mercedes-benz-e-class-e53-mild-1370114/?dl=3175&utm_content=SLeligible",
+          "price": 187600,
+          "registrationDate": "16-Jan-2020"
+        },
+        "poolCount": 7,
+        "sample": [
+          {
+            "aid": "1370114",
+            "depreciation": 32130,
+            "price": 187600,
+            "registrationDate": "16-Jan-2020"
+          },
+          {
+            "aid": "1496781",
+            "depreciation": 32640,
+            "price": 198800,
+            "registrationDate": "06-Mar-2020"
+          },
+          {
+            "aid": "1492208",
+            "depreciation": 34110,
+            "price": 185000,
+            "registrationDate": "25-Oct-2019"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "High",
+        "elapsedMs": 15811,
+        "lowestCoreAsk": 199800,
+        "medianDepreciation": 21870,
+        "status": 200,
+        "topCoreIds": [
+          "1501838",
+          "1487079",
+          "1486582"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Mercedes-Benz",
+        "model": "GLB180",
+        "year": 2024
+      },
+      "subject": {
+        "aid": 1486582,
+        "carModel": "Mercedes-Benz GLB-Class GLB180 Mild Hybrid Progressive",
+        "difficulty": 8,
+        "make": "Mercedes-Benz",
+        "queryModel": "GLB180",
+        "summaryModel": "GLB180",
+        "year": 2024
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1501838",
+          "depreciation": 21870,
+          "link": "https://www.sgcarmart.com/used-cars/info/mercedes-benz-glb-class-glb180-mild-1501838/?dl=3742",
+          "price": 199800,
+          "registrationDate": "17-May-2024"
+        },
+        "poolCount": 9,
+        "sample": [
+          {
+            "aid": "1501838",
+            "depreciation": 21870,
+            "price": 199800,
+            "registrationDate": "17-May-2024"
+          },
+          {
+            "aid": "1487079",
+            "depreciation": 22090,
+            "price": 209800,
+            "registrationDate": "30-Sep-2024"
+          },
+          {
+            "aid": "1486582",
+            "depreciation": 22120,
+            "price": 209800,
+            "registrationDate": "26-Sep-2024"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 1,
+        "confidence": "Insufficient data",
+        "elapsedMs": 8685,
+        "lowestCoreAsk": 88997,
+        "medianDepreciation": 33830,
+        "status": 200,
+        "topCoreIds": [
+          "1485009"
+        ]
+      },
+      "issues": [
+        "benchmark_above_visible_floor"
+      ],
+      "notes": [
+        "visible_floor_missing_from_core"
+      ],
+      "query": {
+        "make": "Mercedes-Benz",
+        "model": "GLC43",
+        "year": 2017
+      },
+      "subject": {
+        "aid": 1495998,
+        "carModel": "Mercedes-Benz GLC-Class GLC43 AMG 4MATIC (New 10-yr COE)",
+        "difficulty": 8,
+        "make": "Mercedes-Benz",
+        "queryModel": "GLC43",
+        "summaryModel": "GLC43",
+        "year": 2017
+      },
+      "truth": {
+        "floorTag": "premium",
+        "lowest": {
+          "aid": "1500727",
+          "depreciation": 19860,
+          "link": "https://www.sgcarmart.com/used-cars/info/mercedes-benz-glc-class-glc43-amg-1500727/?dl=4254&utm_content=SLeligible",
+          "price": 198800,
+          "registrationDate": "17-Jan-2017"
+        },
+        "poolCount": 6,
+        "sample": [
+          {
+            "aid": "1500727",
+            "depreciation": 19860,
+            "price": 198800,
+            "registrationDate": "17-Jan-2017"
+          },
+          {
+            "aid": "1495998",
+            "depreciation": 21780,
+            "price": 218000,
+            "registrationDate": "15-Mar-2017"
+          },
+          {
+            "aid": "1450916",
+            "depreciation": 26060,
+            "price": 82777,
+            "registrationDate": "16-Oct-2017"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 0,
+        "confidence": "Insufficient data",
+        "elapsedMs": 286,
+        "lowestCoreAsk": null,
+        "medianDepreciation": 0,
+        "status": 200,
+        "topCoreIds": []
+      },
+      "issues": [
+        "no_results_despite_truth"
+      ],
+      "notes": [],
+      "query": {
+        "make": "Nissan",
+        "model": "GTR",
+        "year": 2008
+      },
+      "subject": {
+        "aid": 1487161,
+        "carModel": "Nissan GTR 3.8A (COE till 08/2028)",
+        "difficulty": 7,
+        "make": "Nissan",
+        "queryModel": "GTR",
+        "summaryModel": "GTR",
+        "year": 2008
+      },
+      "truth": {
+        "floorTag": "premium",
+        "lowest": {
+          "aid": "1486696",
+          "depreciation": 36850,
+          "link": "https://www.sgcarmart.com/used-cars/info/nissan-gtr-38a-new-1486696/?dl=3730",
+          "price": 368800,
+          "registrationDate": "30-Jul-2008"
+        },
+        "poolCount": 16,
+        "sample": [
+          {
+            "aid": "1486696",
+            "depreciation": 36850,
+            "price": 368800,
+            "registrationDate": "30-Jul-2008"
+          },
+          {
+            "aid": "1501592",
+            "depreciation": 36850,
+            "price": 368800,
+            "registrationDate": "16-Feb-2008"
+          },
+          {
+            "aid": "1492486",
+            "depreciation": 69980,
+            "price": 152800,
+            "registrationDate": "23-Jul-2008"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 4,
+        "confidence": "Medium",
+        "elapsedMs": 6754,
+        "lowestCoreAsk": 393800,
+        "medianDepreciation": 40870,
+        "status": 200,
+        "topCoreIds": [
+          "1455447",
+          "1502686",
+          "1463865"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "BMW",
+        "model": "X6",
+        "year": 2024
+      },
+      "subject": {
+        "aid": 1502686,
+        "carModel": "BMW X6 Mild Hybrid xDrive40i M-Sport",
+        "difficulty": 7,
+        "make": "BMW",
+        "queryModel": "X6",
+        "summaryModel": "X6",
+        "year": 2024
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1455447",
+          "depreciation": 40870,
+          "link": "https://www.sgcarmart.com/used-cars/info/bmw-x6-mild-hybrid-1455447/?dl=3043&utm_content=SLeligible",
+          "price": 393800,
+          "registrationDate": "17-Jul-2024"
+        },
+        "poolCount": 4,
+        "sample": [
+          {
+            "aid": "1455447",
+            "depreciation": 40870,
+            "price": 393800,
+            "registrationDate": "17-Jul-2024"
+          },
+          {
+            "aid": "1502686",
+            "depreciation": 41610,
+            "price": 399800,
+            "registrationDate": "17-Jul-2024"
+          },
+          {
+            "aid": "1463865",
+            "depreciation": 41730,
+            "price": 393800,
+            "registrationDate": "17-May-2024"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Low",
+        "elapsedMs": 275,
+        "lowestCoreAsk": 178800,
+        "medianDepreciation": 34130,
+        "status": 200,
+        "topCoreIds": [
+          "1497915",
+          "1480500",
+          "1430436"
+        ]
+      },
+      "issues": [],
+      "notes": [
+        "visible_floor_missing_from_core"
+      ],
+      "query": {
+        "make": "Porsche",
+        "model": "Macan",
+        "year": 2020
+      },
+      "subject": {
+        "aid": 1489402,
+        "carModel": "Porsche Macan S 3.0A PDK",
+        "difficulty": 7,
+        "make": "Porsche",
+        "queryModel": "Macan",
+        "summaryModel": "Macan",
+        "year": 2020
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1496971",
+          "depreciation": 34130,
+          "link": "https://www.sgcarmart.com/used-cars/info/porsche-macan-20a-pdk-1496971/?dl=4659",
+          "price": 169999,
+          "registrationDate": "30-Jan-2020"
+        },
+        "poolCount": 8,
+        "sample": [
+          {
+            "aid": "1496971",
+            "depreciation": 34130,
+            "price": 169999,
+            "registrationDate": "30-Jan-2020"
+          },
+          {
+            "aid": "1497915",
+            "depreciation": 36040,
+            "price": 178800,
+            "registrationDate": "28-Feb-2020"
+          },
+          {
+            "aid": "1480500",
+            "depreciation": 36070,
+            "price": 196500,
+            "registrationDate": "29-Jul-2020"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Low",
+        "elapsedMs": 276,
+        "lowestCoreAsk": 138800,
+        "medianDepreciation": 25230,
+        "status": 200,
+        "topCoreIds": [
+          "1482349",
+          "1494731",
+          "1482346"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Mercedes-Benz",
+        "model": "GLC300",
+        "year": 2020
+      },
+      "subject": {
+        "aid": 1497631,
+        "carModel": "Mercedes-Benz GLC-Class GLC300 Coupe 4MATIC",
+        "difficulty": 7,
+        "make": "Mercedes-Benz",
+        "queryModel": "GLC300",
+        "summaryModel": "GLC300",
+        "year": 2020
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1482349",
+          "depreciation": 25230,
+          "link": "https://www.sgcarmart.com/used-cars/info/mercedes-benz-glc-class-glc300-mild-1482349/?dl=4775&utm_content=SLeligible",
+          "price": 138800,
+          "registrationDate": "14-Sep-2020"
+        },
+        "poolCount": 12,
+        "sample": [
+          {
+            "aid": "1482349",
+            "depreciation": 25230,
+            "price": 138800,
+            "registrationDate": "14-Sep-2020"
+          },
+          {
+            "aid": "1494731",
+            "depreciation": 26660,
+            "price": 145500,
+            "registrationDate": "06-Nov-2020"
+          },
+          {
+            "aid": "1495478",
+            "depreciation": 27690,
+            "price": 166800,
+            "registrationDate": "10-Dec-2020"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 1,
+        "confidence": "Insufficient data",
+        "elapsedMs": 292,
+        "lowestCoreAsk": 950888,
+        "medianDepreciation": 190970,
+        "status": 200,
+        "topCoreIds": [
+          "1502691"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Rolls-Royce",
+        "model": "Cullinan",
+        "year": 2019
+      },
+      "subject": {
+        "aid": 1502691,
+        "carModel": "Rolls-Royce Cullinan 6.75A",
+        "difficulty": 6,
+        "make": "Rolls-Royce",
+        "queryModel": "Cullinan",
+        "summaryModel": "Cullinan",
+        "year": 2019
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1502691",
+          "depreciation": 190970,
+          "link": "https://www.sgcarmart.com/used-cars/info/rolls-royce-cullinan-675a-1502691/?dl=3003",
+          "price": 950888,
+          "registrationDate": "06-Jun-2019"
+        },
+        "poolCount": 1,
+        "sample": [
+          {
+            "aid": "1502691",
+            "depreciation": 190970,
+            "price": 950888,
+            "registrationDate": "06-Jun-2019"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 2,
+        "confidence": "Low",
+        "elapsedMs": 6860,
+        "lowestCoreAsk": 320995,
+        "medianDepreciation": 61960,
+        "status": 200,
+        "topCoreIds": [
+          "1306061",
+          "1469559"
+        ]
+      },
+      "issues": [],
+      "notes": [
+        "visible_floor_missing_from_core"
+      ],
+      "query": {
+        "make": "Rolls-Royce",
+        "model": "Ghost",
+        "year": 2011
+      },
+      "subject": {
+        "aid": 1469559,
+        "carModel": "Rolls-Royce Ghost (COE till 02/2031)",
+        "difficulty": 6,
+        "make": "Rolls-Royce",
+        "queryModel": "Ghost",
+        "summaryModel": "Ghost",
+        "year": 2011
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1486104",
+          "depreciation": 58810,
+          "link": "https://www.sgcarmart.com/used-cars/info/rolls-royce-ghost-coe-till-1486104/?dl=3802&utm_content=SLeligible",
+          "price": 368000,
+          "registrationDate": "11-Oct-2012"
+        },
+        "poolCount": 4,
+        "sample": [
+          {
+            "aid": "1486104",
+            "depreciation": 58810,
+            "price": 368000,
+            "registrationDate": "11-Oct-2012"
+          },
+          {
+            "aid": "1306061",
+            "depreciation": 61960,
+            "price": 320995,
+            "registrationDate": "23-Jul-2011"
+          },
+          {
+            "aid": "1469559",
+            "depreciation": 66610,
+            "price": 318800,
+            "registrationDate": "21-Jul-2011"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 4,
+        "confidence": "Medium",
+        "elapsedMs": 10146,
+        "lowestCoreAsk": 91777,
+        "medianDepreciation": 32740,
+        "status": 200,
+        "topCoreIds": [
+          "1496326",
+          "1502666",
+          "1501350"
+        ]
+      },
+      "issues": [
+        "benchmark_above_visible_floor"
+      ],
+      "notes": [
+        "visible_floor_missing_from_core"
+      ],
+      "query": {
+        "make": "Porsche",
+        "model": "Macan",
+        "year": 2017
+      },
+      "subject": {
+        "aid": 1502666,
+        "carModel": "Porsche Macan 2.0A PDK",
+        "difficulty": 6,
+        "make": "Porsche",
+        "queryModel": "Macan",
+        "summaryModel": "Macan",
+        "year": 2017
+      },
+      "truth": {
+        "floorTag": "organic",
+        "lowest": {
+          "aid": "1494490",
+          "depreciation": 21480,
+          "link": "https://www.sgcarmart.com/used-cars/info/porsche-macan-20a-pdk-1494490/?dl=1000&utm_content=SLeligible",
+          "price": 215000,
+          "registrationDate": "18-Jan-2017"
+        },
+        "poolCount": 9,
+        "sample": [
+          {
+            "aid": "1494490",
+            "depreciation": 21480,
+            "price": 215000,
+            "registrationDate": "18-Jan-2017"
+          },
+          {
+            "aid": "1356318",
+            "depreciation": 21670,
+            "price": 216888,
+            "registrationDate": "20-Oct-2017"
+          },
+          {
+            "aid": "1496326",
+            "depreciation": 32740,
+            "price": 91777,
+            "registrationDate": "20-Nov-2017"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 3,
+        "confidence": "Medium",
+        "elapsedMs": 261,
+        "lowestCoreAsk": 273888,
+        "medianDepreciation": 24040,
+        "status": 200,
+        "topCoreIds": [
+          "1495365",
+          "1502162",
+          "1488294"
+        ]
+      },
+      "issues": [],
+      "notes": [
+        "visible_floor_missing_from_core"
+      ],
+      "query": {
+        "make": "BMW",
+        "model": "520i",
+        "year": 2024
+      },
+      "subject": {
+        "aid": 1502673,
+        "carModel": "BMW 5 Series 520i Mild Hybrid M-Sport",
+        "difficulty": 6,
+        "make": "BMW",
+        "queryModel": "520i",
+        "summaryModel": "520i",
+        "year": 2024
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1475490",
+          "depreciation": 24040,
+          "link": "https://www.sgcarmart.com/used-cars/info/bmw-5-series-520i-1475490/?dl=3359&utm_content=SLeligible",
+          "price": 228000,
+          "registrationDate": "29-Jan-2024"
+        },
+        "poolCount": 7,
+        "sample": [
+          {
+            "aid": "1475490",
+            "depreciation": 24040,
+            "price": 228000,
+            "registrationDate": "29-Jan-2024"
+          },
+          {
+            "aid": "1495365",
+            "depreciation": 28100,
+            "price": 273888,
+            "registrationDate": "06-Sep-2024"
+          },
+          {
+            "aid": "1502162",
+            "depreciation": 28320,
+            "price": 259800,
+            "registrationDate": "29-Feb-2024"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 3,
+        "confidence": "Medium",
+        "elapsedMs": 6473,
+        "lowestCoreAsk": 229800,
+        "medianDepreciation": 26930,
+        "status": 200,
+        "topCoreIds": [
+          "1502658",
+          "1480191",
+          "1498304"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "BMW",
+        "model": "X3",
+        "year": 2023
+      },
+      "subject": {
+        "aid": 1502658,
+        "carModel": "BMW X3 Mild Hybrid xDrive20i M-Sport",
+        "difficulty": 6,
+        "make": "BMW",
+        "queryModel": "X3",
+        "summaryModel": "X3",
+        "year": 2023
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1502658",
+          "depreciation": 26930,
+          "link": "https://www.sgcarmart.com/used-cars/info/bmw-x3-mild-hybrid-1502658/?dl=2757",
+          "price": 229800,
+          "registrationDate": "14-Sep-2023"
+        },
+        "poolCount": 4,
+        "sample": [
+          {
+            "aid": "1502658",
+            "depreciation": 26930,
+            "price": 229800,
+            "registrationDate": "14-Sep-2023"
+          },
+          {
+            "aid": "1480191",
+            "depreciation": 26960,
+            "price": 223800,
+            "registrationDate": "16-Jun-2023"
+          },
+          {
+            "aid": "1498304",
+            "depreciation": 27590,
+            "price": 213800,
+            "registrationDate": "25-Jan-2023"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Medium",
+        "elapsedMs": 268,
+        "lowestCoreAsk": 186888,
+        "medianDepreciation": 23260,
+        "status": 200,
+        "topCoreIds": [
+          "1498551",
+          "1481590",
+          "1496054"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "BMW",
+        "model": "i4",
+        "year": 2023
+      },
+      "subject": {
+        "aid": 1501496,
+        "carModel": "BMW i4 Gran Coupe Electric eDrive35",
+        "difficulty": 6,
+        "make": "BMW",
+        "queryModel": "i4",
+        "summaryModel": "i4",
+        "year": 2023
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1498551",
+          "depreciation": 23260,
+          "link": "https://www.sgcarmart.com/used-cars/info/bmw-i4-gran-coupe-1498551/?dl=3570",
+          "price": 186888,
+          "registrationDate": "31-Jul-2023"
+        },
+        "poolCount": 5,
+        "sample": [
+          {
+            "aid": "1498551",
+            "depreciation": 23260,
+            "price": 186888,
+            "registrationDate": "31-Jul-2023"
+          },
+          {
+            "aid": "1481590",
+            "depreciation": 23440,
+            "price": 197888,
+            "registrationDate": "29-Dec-2023"
+          },
+          {
+            "aid": "1496054",
+            "depreciation": 23660,
+            "price": 195800,
+            "registrationDate": "31-Oct-2023"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "High",
+        "elapsedMs": 6070,
+        "lowestCoreAsk": 167800,
+        "medianDepreciation": 19590,
+        "status": 200,
+        "topCoreIds": [
+          "1495451",
+          "1495636",
+          "1502642"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Mazda",
+        "model": "CX-5",
+        "year": 2024
+      },
+      "subject": {
+        "aid": 1502642,
+        "carModel": "Mazda CX-5 Mild Hybrid 2.0A Luxury",
+        "difficulty": 5,
+        "make": "Mazda",
+        "queryModel": "CX-5",
+        "summaryModel": "CX-5",
+        "year": 2024
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1495451",
+          "depreciation": 19590,
+          "link": "https://www.sgcarmart.com/used-cars/info/mazda-cx-5-mild-hybrid-1495451/?dl=2011",
+          "price": 167800,
+          "registrationDate": "03-Jun-2024"
+        },
+        "poolCount": 5,
+        "sample": [
+          {
+            "aid": "1495451",
+            "depreciation": 19590,
+            "price": 167800,
+            "registrationDate": "03-Jun-2024"
+          },
+          {
+            "aid": "1495636",
+            "depreciation": 19840,
+            "price": 171888,
+            "registrationDate": "16-Jul-2024"
+          },
+          {
+            "aid": "1502642",
+            "depreciation": 20140,
+            "price": 169800,
+            "registrationDate": "16-Apr-2024"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Low",
+        "elapsedMs": 6829,
+        "lowestCoreAsk": 65800,
+        "medianDepreciation": 17100,
+        "status": 200,
+        "topCoreIds": [
+          "1493301",
+          "1499431",
+          "1478255"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Volkswagen",
+        "model": "Beetle",
+        "year": 2018
+      },
+      "subject": {
+        "aid": 1502713,
+        "carModel": "Volkswagen Beetle Cabriolet 1.2A TSI",
+        "difficulty": 5,
+        "make": "Volkswagen",
+        "queryModel": "Beetle",
+        "summaryModel": "Beetle",
+        "year": 2018
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1493301",
+          "depreciation": 17100,
+          "link": "https://www.sgcarmart.com/used-cars/info/volkswagen-beetle-cabriolet-12a-1493301/?dl=4869&utm_content=SLeligible",
+          "price": 65800,
+          "registrationDate": "21-Jun-2019"
+        },
+        "poolCount": 9,
+        "sample": [
+          {
+            "aid": "1493301",
+            "depreciation": 17100,
+            "price": 65800,
+            "registrationDate": "21-Jun-2019"
+          },
+          {
+            "aid": "1499431",
+            "depreciation": 17210,
+            "price": 57888,
+            "registrationDate": "26-Feb-2019"
+          },
+          {
+            "aid": "1478255",
+            "depreciation": 17230,
+            "price": 72555,
+            "registrationDate": "31-Oct-2019"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Low",
+        "elapsedMs": 6524,
+        "lowestCoreAsk": 182305,
+        "medianDepreciation": 18330,
+        "status": 200,
+        "topCoreIds": [
+          "1441639",
+          "1502705",
+          "1486023"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Subaru",
+        "model": "Forester",
+        "year": 2025
+      },
+      "subject": {
+        "aid": 1502705,
+        "carModel": "Subaru Forester e-BOXER Mild Hybrid 2.0i-S EyeSight GT Edition Sunroof",
+        "difficulty": 5,
+        "make": "Subaru",
+        "queryModel": "Forester",
+        "summaryModel": "Forester",
+        "year": 2025
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1441639",
+          "depreciation": 18330,
+          "link": "https://www.sgcarmart.com/used-cars/info/subaru-forester-e-boxer-mild-1441639/?dl=3163&utm_content=SLeligible",
+          "price": 182305,
+          "registrationDate": "26-Sep-2025"
+        },
+        "poolCount": 7,
+        "sample": [
+          {
+            "aid": "1441639",
+            "depreciation": 18330,
+            "price": 182305,
+            "registrationDate": "26-Sep-2025"
+          },
+          {
+            "aid": "1502705",
+            "depreciation": 18350,
+            "price": 169800,
+            "registrationDate": "24-Jan-2025"
+          },
+          {
+            "aid": "1486023",
+            "depreciation": 18460,
+            "price": 167888,
+            "registrationDate": "28-Nov-2024"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 4,
+        "confidence": "Low",
+        "elapsedMs": 6317,
+        "lowestCoreAsk": 129666,
+        "medianDepreciation": 15330,
+        "status": 200,
+        "topCoreIds": [
+          "1500478",
+          "1488271",
+          "1482854"
+        ]
+      },
+      "issues": [],
+      "notes": [
+        "visible_floor_missing_from_core"
+      ],
+      "query": {
+        "make": "Mazda",
+        "model": "3",
+        "year": 2024
+      },
+      "subject": {
+        "aid": 1501304,
+        "carModel": "Mazda 3 HB Mild Hybrid 1.5A Astina",
+        "difficulty": 5,
+        "make": "Mazda",
+        "queryModel": "3",
+        "summaryModel": "3",
+        "year": 2024
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1495802",
+          "depreciation": 15090,
+          "link": "https://www.sgcarmart.com/used-cars/info/mazda-3-mild-hybrid-1495802/?dl=3846",
+          "price": 126800,
+          "registrationDate": "27-Mar-2024"
+        },
+        "poolCount": 6,
+        "sample": [
+          {
+            "aid": "1495802",
+            "depreciation": 15090,
+            "price": 126800,
+            "registrationDate": "27-Mar-2024"
+          },
+          {
+            "aid": "1500478",
+            "depreciation": 15330,
+            "price": 129666,
+            "registrationDate": "23-Apr-2024"
+          },
+          {
+            "aid": "1488271",
+            "depreciation": 15390,
+            "price": 130888,
+            "registrationDate": "14-May-2024"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Low",
+        "elapsedMs": 5878,
+        "lowestCoreAsk": 82800,
+        "medianDepreciation": 15170,
+        "status": 200,
+        "topCoreIds": [
+          "1493602",
+          "1463827",
+          "1478010"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Porsche",
+        "model": "Panamera",
+        "year": 2012
+      },
+      "subject": {
+        "aid": 1499267,
+        "carModel": "Porsche Panamera 3.6A PDK (COE till 11/2032)",
+        "difficulty": 5,
+        "make": "Porsche",
+        "queryModel": "Panamera",
+        "summaryModel": "Panamera",
+        "year": 2012
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1493602",
+          "depreciation": 15170,
+          "link": "https://www.sgcarmart.com/used-cars/info/porsche-panamera-36a-pdk-1493602/?dl=3758&utm_content=SLeligible",
+          "price": 82800,
+          "registrationDate": "02-May-2012"
+        },
+        "poolCount": 6,
+        "sample": [
+          {
+            "aid": "1493602",
+            "depreciation": 15170,
+            "price": 82800,
+            "registrationDate": "02-May-2012"
+          },
+          {
+            "aid": "1463827",
+            "depreciation": 15480,
+            "price": 84488,
+            "registrationDate": "27-Apr-2012"
+          },
+          {
+            "aid": "1478010",
+            "depreciation": 16570,
+            "price": 95900,
+            "registrationDate": "02-Jul-2012"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 2,
+        "confidence": "Low",
+        "elapsedMs": 5775,
+        "lowestCoreAsk": 95800,
+        "medianDepreciation": 16350,
+        "status": 200,
+        "topCoreIds": [
+          "1502680",
+          "1492304"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "SEAT",
+        "model": "Leon",
+        "year": 2021
+      },
+      "subject": {
+        "aid": 1502680,
+        "carModel": "SEAT Leon Mild Hybrid 1.5A TSI FR",
+        "difficulty": 5,
+        "make": "SEAT",
+        "queryModel": "Leon",
+        "summaryModel": "Leon",
+        "year": 2021
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1502680",
+          "depreciation": 16350,
+          "link": "https://www.sgcarmart.com/used-cars/info/seat-leon-mild-hybrid-1502680/?dl=3665",
+          "price": 95800,
+          "registrationDate": "23-Nov-2021"
+        },
+        "poolCount": 3,
+        "sample": [
+          {
+            "aid": "1502680",
+            "depreciation": 16350,
+            "price": 95800,
+            "registrationDate": "23-Nov-2021"
+          },
+          {
+            "aid": "1492304",
+            "depreciation": 16360,
+            "price": 98000,
+            "registrationDate": "27-Dec-2021"
+          },
+          {
+            "aid": "1435757",
+            "depreciation": 25970,
+            "price": 180900,
+            "registrationDate": "21-May-2022"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Medium",
+        "elapsedMs": 9160,
+        "lowestCoreAsk": 115500,
+        "medianDepreciation": 15020,
+        "status": 200,
+        "topCoreIds": [
+          "1502688",
+          "1482450",
+          "1502687"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Mazda",
+        "model": "3",
+        "year": 2023
+      },
+      "subject": {
+        "aid": 1502687,
+        "carModel": "Mazda 3 Mild Hybrid 1.5A Classic",
+        "difficulty": 5,
+        "make": "Mazda",
+        "queryModel": "3",
+        "summaryModel": "3",
+        "year": 2023
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1502688",
+          "depreciation": 15020,
+          "link": "https://www.sgcarmart.com/used-cars/info/mazda-3-mild-hybrid-1502688/?dl=2456",
+          "price": 115500,
+          "registrationDate": "24-Nov-2023"
+        },
+        "poolCount": 8,
+        "sample": [
+          {
+            "aid": "1502688",
+            "depreciation": 15020,
+            "price": 115500,
+            "registrationDate": "24-Nov-2023"
+          },
+          {
+            "aid": "1482450",
+            "depreciation": 15170,
+            "price": 112500,
+            "registrationDate": "16-Aug-2023"
+          },
+          {
+            "aid": "1502687",
+            "depreciation": 15170,
+            "price": 116500,
+            "registrationDate": "21-Nov-2023"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 1,
+        "confidence": "Insufficient data",
+        "elapsedMs": 8578,
+        "lowestCoreAsk": 339999,
+        "medianDepreciation": 33860,
+        "status": 200,
+        "topCoreIds": [
+          "1502715"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Volvo",
+        "model": "ES90",
+        "year": 2026
+      },
+      "subject": {
+        "aid": 1502715,
+        "carModel": "Volvo ES90 Electric Ultra",
+        "difficulty": 4,
+        "make": "Volvo",
+        "queryModel": "ES90",
+        "summaryModel": "ES90",
+        "year": 2026
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1502715",
+          "depreciation": 33860,
+          "link": "https://www.sgcarmart.com/used-cars/info/volvo-es90-electric-ultra-1502715/?dl=2038",
+          "price": 339999,
+          "registrationDate": "07-May-2026"
+        },
+        "poolCount": 1,
+        "sample": [
+          {
+            "aid": "1502715",
+            "depreciation": 33860,
+            "price": 339999,
+            "registrationDate": "07-May-2026"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 4,
+        "confidence": "Medium",
+        "elapsedMs": 9441,
+        "lowestCoreAsk": 120500,
+        "medianDepreciation": 17510,
+        "status": 200,
+        "topCoreIds": [
+          "1497992",
+          "1444098",
+          "1500340"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Tesla",
+        "model": "Model 3",
+        "year": 2021
+      },
+      "subject": {
+        "aid": 1502660,
+        "carModel": "Tesla Model 3 Electric Standard Range",
+        "difficulty": 4,
+        "make": "Tesla",
+        "queryModel": "Model 3",
+        "summaryModel": "Model",
+        "year": 2021
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1497992",
+          "depreciation": 17510,
+          "link": "https://www.sgcarmart.com/used-cars/info/tesla-model-3-electric-1497992/?dl=1000&utm_content=SLeligible",
+          "price": 120500,
+          "registrationDate": "10-Sep-2021"
+        },
+        "poolCount": 12,
+        "sample": [
+          {
+            "aid": "1497992",
+            "depreciation": 17510,
+            "price": 120500,
+            "registrationDate": "10-Sep-2021"
+          },
+          {
+            "aid": "1500860",
+            "depreciation": 17830,
+            "price": 116800,
+            "registrationDate": "15-Dec-2021"
+          },
+          {
+            "aid": "1495610",
+            "depreciation": 18130,
+            "price": 117388,
+            "registrationDate": "10-Nov-2021"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 2,
+        "confidence": "Low",
+        "elapsedMs": 10652,
+        "lowestCoreAsk": 75800,
+        "medianDepreciation": 20880,
+        "status": 200,
+        "topCoreIds": [
+          "1495817",
+          "1502672"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Toyota",
+        "model": "Rav4",
+        "year": 2019
+      },
+      "subject": {
+        "aid": 1502672,
+        "carModel": "Toyota Rav4 2.0A Premium",
+        "difficulty": 2,
+        "make": "Toyota",
+        "queryModel": "Rav4",
+        "summaryModel": "Rav4",
+        "year": 2019
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1495817",
+          "depreciation": 20880,
+          "link": "https://www.sgcarmart.com/used-cars/info/toyota-rav4-20a-premium-1495817/?dl=3283",
+          "price": 75800,
+          "registrationDate": "18-Mar-2019"
+        },
+        "poolCount": 3,
+        "sample": [
+          {
+            "aid": "1495817",
+            "depreciation": 20880,
+            "price": 75800,
+            "registrationDate": "18-Mar-2019"
+          },
+          {
+            "aid": "1502672",
+            "depreciation": 21710,
+            "price": 78800,
+            "registrationDate": "29-Mar-2019"
+          },
+          {
+            "aid": "1482059",
+            "depreciation": 22640,
+            "price": 94800,
+            "registrationDate": "30-Oct-2019"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 4,
+        "confidence": "Medium",
+        "elapsedMs": 9442,
+        "lowestCoreAsk": 166888,
+        "medianDepreciation": 20510,
+        "status": 200,
+        "topCoreIds": [
+          "1479229",
+          "1496824",
+          "1499191"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Tesla",
+        "model": "Model Y",
+        "year": 2023
+      },
+      "subject": {
+        "aid": 1502662,
+        "carModel": "Tesla Model Y Electric RWD",
+        "difficulty": 2,
+        "make": "Tesla",
+        "queryModel": "Model Y",
+        "summaryModel": "Model",
+        "year": 2023
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1479229",
+          "depreciation": 20510,
+          "link": "https://www.sgcarmart.com/used-cars/info/tesla-model-y-electric-1479229/?dl=3271&utm_content=SLeligible",
+          "price": 166888,
+          "registrationDate": "15-May-2023"
+        },
+        "poolCount": 4,
+        "sample": [
+          {
+            "aid": "1479229",
+            "depreciation": 20510,
+            "price": 166888,
+            "registrationDate": "15-May-2023"
+          },
+          {
+            "aid": "1496824",
+            "depreciation": 20970,
+            "price": 168500,
+            "registrationDate": "09-May-2023"
+          },
+          {
+            "aid": "1499191",
+            "depreciation": 20980,
+            "price": 167000,
+            "registrationDate": "04-May-2023"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Low",
+        "elapsedMs": 6296,
+        "lowestCoreAsk": 108800,
+        "medianDepreciation": 19020,
+        "status": 200,
+        "topCoreIds": [
+          "1465705",
+          "1480554",
+          "1481266"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Skoda",
+        "model": "Kodiaq",
+        "year": 2021
+      },
+      "subject": {
+        "aid": 1465705,
+        "carModel": "Skoda Kodiaq 1.4A TSI Ambition Plus 7-Seater",
+        "difficulty": 2,
+        "make": "Skoda",
+        "queryModel": "Kodiaq",
+        "summaryModel": "Kodiaq",
+        "year": 2021
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1465705",
+          "depreciation": 19020,
+          "link": "https://www.sgcarmart.com/used-cars/info/skoda-kodiaq-14a-tsi-1465705/?dl=4537&utm_content=SLeligible",
+          "price": 108800,
+          "registrationDate": "07-May-2021"
+        },
+        "poolCount": 5,
+        "sample": [
+          {
+            "aid": "1465705",
+            "depreciation": 19020,
+            "price": 108800,
+            "registrationDate": "07-May-2021"
+          },
+          {
+            "aid": "1480554",
+            "depreciation": 19900,
+            "price": 107800,
+            "registrationDate": "29-Jan-2021"
+          },
+          {
+            "aid": "1481266",
+            "depreciation": 19990,
+            "price": 110000,
+            "registrationDate": "25-Feb-2021"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 3,
+        "confidence": "Medium",
+        "elapsedMs": 5734,
+        "lowestCoreAsk": 99800,
+        "medianDepreciation": 18810,
+        "status": 200,
+        "topCoreIds": [
+          "1474453",
+          "1502361",
+          "1485011"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Volkswagen",
+        "model": "Tiguan",
+        "year": 2020
+      },
+      "subject": {
+        "aid": 1502361,
+        "carModel": "Volkswagen Tiguan 1.4A TSI Highline",
+        "difficulty": 2,
+        "make": "Volkswagen",
+        "queryModel": "Tiguan",
+        "summaryModel": "Tiguan",
+        "year": 2020
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1474453",
+          "depreciation": 18810,
+          "link": "https://www.sgcarmart.com/used-cars/info/volkswagen-tiguan-14a-tsi-1474453/?dl=3283&utm_content=SLeligible",
+          "price": 99800,
+          "registrationDate": "26-Aug-2020"
+        },
+        "poolCount": 3,
+        "sample": [
+          {
+            "aid": "1474453",
+            "depreciation": 18810,
+            "price": 99800,
+            "registrationDate": "26-Aug-2020"
+          },
+          {
+            "aid": "1502361",
+            "depreciation": 18850,
+            "price": 101800,
+            "registrationDate": "20-Nov-2020"
+          },
+          {
+            "aid": "1485011",
+            "depreciation": 19670,
+            "price": 94000,
+            "registrationDate": "28-Feb-2020"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Medium",
+        "elapsedMs": 5900,
+        "lowestCoreAsk": 55800,
+        "medianDepreciation": 15150,
+        "status": 200,
+        "topCoreIds": [
+          "1486246",
+          "1479444",
+          "1489170"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Honda",
+        "model": "Civic",
+        "year": 2019
+      },
+      "subject": {
+        "aid": 1502677,
+        "carModel": "Honda Civic 1.6A VTi",
+        "difficulty": 2,
+        "make": "Honda",
+        "queryModel": "Civic",
+        "summaryModel": "Civic",
+        "year": 2019
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1486246",
+          "depreciation": 15150,
+          "link": "https://www.sgcarmart.com/used-cars/info/honda-civic-16a-vti-1486246/?dl=3865&utm_content=SLeligible",
+          "price": 55800,
+          "registrationDate": "27-May-2019"
+        },
+        "poolCount": 8,
+        "sample": [
+          {
+            "aid": "1486246",
+            "depreciation": 15150,
+            "price": 55800,
+            "registrationDate": "27-May-2019"
+          },
+          {
+            "aid": "1479444",
+            "depreciation": 15360,
+            "price": 58000,
+            "registrationDate": "02-Jul-2019"
+          },
+          {
+            "aid": "1490770",
+            "depreciation": 16800,
+            "price": 61800,
+            "registrationDate": "18-Jun-2019"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 4,
+        "confidence": "Medium",
+        "elapsedMs": 20989,
+        "lowestCoreAsk": 148800,
+        "medianDepreciation": 18570,
+        "status": 200,
+        "topCoreIds": [
+          "1502703",
+          "1500513",
+          "1498302"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Toyota",
+        "model": "Prius",
+        "year": 2023
+      },
+      "subject": {
+        "aid": 1502703,
+        "carModel": "Toyota Prius Hybrid 1.8A",
+        "difficulty": 2,
+        "make": "Toyota",
+        "queryModel": "Prius",
+        "summaryModel": "Prius",
+        "year": 2023
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1502703",
+          "depreciation": 18570,
+          "link": "https://www.sgcarmart.com/used-cars/info/toyota-prius-hybrid-18a-1502703/?dl=3546",
+          "price": 148800,
+          "registrationDate": "13-Dec-2023"
+        },
+        "poolCount": 4,
+        "sample": [
+          {
+            "aid": "1502703",
+            "depreciation": 18570,
+            "price": 148800,
+            "registrationDate": "13-Dec-2023"
+          },
+          {
+            "aid": "1500513",
+            "depreciation": 18970,
+            "price": 151800,
+            "registrationDate": "13-Dec-2023"
+          },
+          {
+            "aid": "1498302",
+            "depreciation": 19500,
+            "price": 149888,
+            "registrationDate": "05-Jul-2023"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 2,
+        "confidence": "Low",
+        "elapsedMs": 5740,
+        "lowestCoreAsk": 42822,
+        "medianDepreciation": 9620,
+        "status": 200,
+        "topCoreIds": [
+          "1483131",
+          "1484209"
+        ]
+      },
+      "issues": [],
+      "notes": [
+        "visible_floor_missing_from_core"
+      ],
+      "query": {
+        "make": "Maxus",
+        "model": "G10",
+        "year": 2021
+      },
+      "subject": {
+        "aid": 1448504,
+        "carModel": "Maxus G10 2.0A Flagship",
+        "difficulty": 2,
+        "make": "Maxus",
+        "queryModel": "G10",
+        "summaryModel": "G10",
+        "year": 2021
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1500830",
+          "depreciation": 8810,
+          "link": "https://www.sgcarmart.com/used-cars/info/maxus-g10-20a-1500830/?dl=2854",
+          "price": 33800,
+          "registrationDate": "20-Mar-2020"
+        },
+        "poolCount": 4,
+        "sample": [
+          {
+            "aid": "1500830",
+            "depreciation": 8810,
+            "price": 33800,
+            "registrationDate": "20-Mar-2020"
+          },
+          {
+            "aid": "1483131",
+            "depreciation": 9620,
+            "price": 42822,
+            "registrationDate": "30-Oct-2020"
+          },
+          {
+            "aid": "1484209",
+            "depreciation": 10170,
+            "price": 45800,
+            "registrationDate": "18-Nov-2020"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Low",
+        "elapsedMs": 7170,
+        "lowestCoreAsk": 45888,
+        "medianDepreciation": 14130,
+        "status": 200,
+        "topCoreIds": [
+          "1502050",
+          "1502093",
+          "1481618"
+        ]
+      },
+      "issues": [],
+      "notes": [
+        "visible_floor_missing_from_core"
+      ],
+      "query": {
+        "make": "Mazda",
+        "model": "3",
+        "year": 2018
+      },
+      "subject": {
+        "aid": 1502682,
+        "carModel": "Mazda 3 HB 2.0A Sport Sunroof",
+        "difficulty": 2,
+        "make": "Mazda",
+        "queryModel": "3",
+        "summaryModel": "3",
+        "year": 2018
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1499124",
+          "depreciation": 13690,
+          "link": "https://www.sgcarmart.com/used-cars/info/mazda-3-15a-1499124/?dl=5024",
+          "price": 30888,
+          "registrationDate": "31-Jan-2018"
+        },
+        "poolCount": 7,
+        "sample": [
+          {
+            "aid": "1499124",
+            "depreciation": 13690,
+            "price": 30888,
+            "registrationDate": "31-Jan-2018"
+          },
+          {
+            "aid": "1502050",
+            "depreciation": 14130,
+            "price": 45888,
+            "registrationDate": "31-Dec-2018"
+          },
+          {
+            "aid": "1502093",
+            "depreciation": 15040,
+            "price": 38888,
+            "registrationDate": "23-May-2018"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 3,
+        "confidence": "Medium",
+        "elapsedMs": 5515,
+        "lowestCoreAsk": 72800,
+        "medianDepreciation": 17040,
+        "status": 200,
+        "topCoreIds": [
+          "1501604",
+          "1494086",
+          "1501518"
+        ]
+      },
+      "issues": [],
+      "notes": [
+        "visible_floor_missing_from_core"
+      ],
+      "query": {
+        "make": "Toyota",
+        "model": "Sienta",
+        "year": 2020
+      },
+      "subject": {
+        "aid": 1494086,
+        "carModel": "Toyota Sienta 1.5A Elegance",
+        "difficulty": 2,
+        "make": "Toyota",
+        "queryModel": "Sienta",
+        "summaryModel": "Sienta",
+        "year": 2020
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1502685",
+          "depreciation": 16950,
+          "link": "https://www.sgcarmart.com/used-cars/info/toyota-sienta-hybrid-15a-1502685/?dl=1034",
+          "price": 72800,
+          "registrationDate": "09-Mar-2020"
+        },
+        "poolCount": 4,
+        "sample": [
+          {
+            "aid": "1502685",
+            "depreciation": 16950,
+            "price": 72800,
+            "registrationDate": "09-Mar-2020"
+          },
+          {
+            "aid": "1501604",
+            "depreciation": 17040,
+            "price": 72800,
+            "registrationDate": "26-Feb-2020"
+          },
+          {
+            "aid": "1494086",
+            "depreciation": 17160,
+            "price": 72800,
+            "registrationDate": "22-Jan-2020"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 4,
+        "confidence": "Low",
+        "elapsedMs": 271,
+        "lowestCoreAsk": 35800,
+        "medianDepreciation": 15650,
+        "status": 200,
+        "topCoreIds": [
+          "1502448",
+          "1469586",
+          "1492413"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Honda",
+        "model": "Vezel",
+        "year": 2018
+      },
+      "subject": {
+        "aid": 1502619,
+        "carModel": "Honda Vezel Hybrid 1.5A X",
+        "difficulty": 2,
+        "make": "Honda",
+        "queryModel": "Vezel",
+        "summaryModel": "Vezel",
+        "year": 2018
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1502448",
+          "depreciation": 15650,
+          "link": "https://www.sgcarmart.com/used-cars/info/honda-vezel-15a-x-1502448/?dl=3616",
+          "price": 35800,
+          "registrationDate": "06-Apr-2018"
+        },
+        "poolCount": 6,
+        "sample": [
+          {
+            "aid": "1502448",
+            "depreciation": 15650,
+            "price": 35800,
+            "registrationDate": "06-Apr-2018"
+          },
+          {
+            "aid": "1502272",
+            "depreciation": 16040,
+            "price": 47800,
+            "registrationDate": "12-Dec-2018"
+          },
+          {
+            "aid": "1469586",
+            "depreciation": 16650,
+            "price": 40800,
+            "registrationDate": "23-Apr-2018"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Low",
+        "elapsedMs": 10043,
+        "lowestCoreAsk": 51300,
+        "medianDepreciation": 15710,
+        "status": 200,
+        "topCoreIds": [
+          "1498817",
+          "1487434",
+          "1497277"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Honda",
+        "model": "Vezel",
+        "year": 2019
+      },
+      "subject": {
+        "aid": 1492480,
+        "carModel": "Honda Vezel 1.5A X",
+        "difficulty": 2,
+        "make": "Honda",
+        "queryModel": "Vezel",
+        "summaryModel": "Vezel",
+        "year": 2019
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1498817",
+          "depreciation": 15710,
+          "link": "https://www.sgcarmart.com/used-cars/info/honda-vezel-15a-x-1498817/?dl=3283",
+          "price": 51300,
+          "registrationDate": "26-Feb-2019"
+        },
+        "poolCount": 5,
+        "sample": [
+          {
+            "aid": "1498817",
+            "depreciation": 15710,
+            "price": 51300,
+            "registrationDate": "26-Feb-2019"
+          },
+          {
+            "aid": "1487434",
+            "depreciation": 16010,
+            "price": 63500,
+            "registrationDate": "19-Nov-2019"
+          },
+          {
+            "aid": "1497277",
+            "depreciation": 16330,
+            "price": 56400,
+            "registrationDate": "25-Apr-2019"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 4,
+        "confidence": "Medium",
+        "elapsedMs": 6062,
+        "lowestCoreAsk": 92800,
+        "medianDepreciation": 16470,
+        "status": 200,
+        "topCoreIds": [
+          "1467333",
+          "1446968",
+          "1490867"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Kia",
+        "model": "Seltos",
+        "year": 2021
+      },
+      "subject": {
+        "aid": 1467333,
+        "carModel": "Kia Seltos 1.4A GT Line Sunroof",
+        "difficulty": 2,
+        "make": "Kia",
+        "queryModel": "Seltos",
+        "summaryModel": "Seltos",
+        "year": 2021
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1467333",
+          "depreciation": 16470,
+          "link": "https://www.sgcarmart.com/used-cars/info/kia-seltos-14a-gt-1467333/?dl=4537&utm_content=SLeligible",
+          "price": 92800,
+          "registrationDate": "19-Mar-2021"
+        },
+        "poolCount": 4,
+        "sample": [
+          {
+            "aid": "1467333",
+            "depreciation": 16470,
+            "price": 92800,
+            "registrationDate": "19-Mar-2021"
+          },
+          {
+            "aid": "1446968",
+            "depreciation": 16910,
+            "price": 89388,
+            "registrationDate": "13-Jan-2021"
+          },
+          {
+            "aid": "1490867",
+            "depreciation": 17010,
+            "price": 95300,
+            "registrationDate": "26-Feb-2021"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 3,
+        "confidence": "Medium",
+        "elapsedMs": 8140,
+        "lowestCoreAsk": 54800,
+        "medianDepreciation": 15890,
+        "status": 200,
+        "topCoreIds": [
+          "1498454",
+          "1502712",
+          "1474268"
+        ]
+      },
+      "issues": [],
+      "notes": [
+        "visible_floor_missing_from_core"
+      ],
+      "query": {
+        "make": "Toyota",
+        "model": "Vellfire",
+        "year": 2009
+      },
+      "subject": {
+        "aid": 1502712,
+        "carModel": "Toyota Vellfire 2.4A V Moonroof (COE till 04/2029)",
+        "difficulty": 2,
+        "make": "Toyota",
+        "queryModel": "Vellfire",
+        "summaryModel": "Vellfire",
+        "year": 2009
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1492814",
+          "depreciation": 14690,
+          "link": "https://www.sgcarmart.com/used-cars/info/toyota-vellfire-35a-z-1492814/?dl=2958",
+          "price": 39800,
+          "registrationDate": "25-May-2009"
+        },
+        "poolCount": 5,
+        "sample": [
+          {
+            "aid": "1492814",
+            "depreciation": 14690,
+            "price": 39800,
+            "registrationDate": "25-May-2009"
+          },
+          {
+            "aid": "1498454",
+            "depreciation": 15890,
+            "price": 54800,
+            "registrationDate": "29-Oct-2009"
+          },
+          {
+            "aid": "1502712",
+            "depreciation": 16180,
+            "price": 47800,
+            "registrationDate": "18-May-2009"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Medium",
+        "elapsedMs": 6549,
+        "lowestCoreAsk": 40800,
+        "medianDepreciation": 12890,
+        "status": 200,
+        "topCoreIds": [
+          "1498046",
+          "1493053",
+          "1472082"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Volvo",
+        "model": "V40",
+        "year": 2018
+      },
+      "subject": {
+        "aid": 1502721,
+        "carModel": "Volvo V40 T2 R-Design Sunroof",
+        "difficulty": 2,
+        "make": "Volvo",
+        "queryModel": "V40",
+        "summaryModel": "V40",
+        "year": 2018
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1498046",
+          "depreciation": 12890,
+          "link": "https://www.sgcarmart.com/used-cars/info/volvo-v40-t2-r-design-1498046/?dl=4998",
+          "price": 40800,
+          "registrationDate": "29-Jun-2018"
+        },
+        "poolCount": 8,
+        "sample": [
+          {
+            "aid": "1498046",
+            "depreciation": 12890,
+            "price": 40800,
+            "registrationDate": "29-Jun-2018"
+          },
+          {
+            "aid": "1493053",
+            "depreciation": 14470,
+            "price": 42800,
+            "registrationDate": "22-Jun-2018"
+          },
+          {
+            "aid": "1472082",
+            "depreciation": 14560,
+            "price": 38666,
+            "registrationDate": "08-Feb-2018"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Low",
+        "elapsedMs": 6335,
+        "lowestCoreAsk": 25777,
+        "medianDepreciation": 15120,
+        "status": 200,
+        "topCoreIds": [
+          "1492947",
+          "1502723",
+          "1500129"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Honda",
+        "model": "HR-V",
+        "year": 2017
+      },
+      "subject": {
+        "aid": 1502723,
+        "carModel": "Honda HR-V 1.5A LX",
+        "difficulty": 2,
+        "make": "Honda",
+        "queryModel": "HR-V",
+        "summaryModel": "HR-V",
+        "year": 2017
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1492947",
+          "depreciation": 15120,
+          "link": "https://www.sgcarmart.com/used-cars/info/honda-hr-v-15a-lx-1492947/?dl=2689",
+          "price": 25777,
+          "registrationDate": "27-Jun-2017"
+        },
+        "poolCount": 6,
+        "sample": [
+          {
+            "aid": "1492947",
+            "depreciation": 15120,
+            "price": 25777,
+            "registrationDate": "27-Jun-2017"
+          },
+          {
+            "aid": "1502723",
+            "depreciation": 15310,
+            "price": 30500,
+            "registrationDate": "25-Oct-2017"
+          },
+          {
+            "aid": "1502009",
+            "depreciation": 15490,
+            "price": 21997,
+            "registrationDate": "14-Mar-2017"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 2,
+        "confidence": "Low",
+        "elapsedMs": 5882,
+        "lowestCoreAsk": 139000,
+        "medianDepreciation": 14690,
+        "status": 200,
+        "topCoreIds": [
+          "1447421",
+          "1435474"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Porsche",
+        "model": "Boxster",
+        "year": 2006
+      },
+      "subject": {
+        "aid": 1486277,
+        "carModel": "Porsche Boxster 2.7A Tip (New 10-yr COE)",
+        "difficulty": 2,
+        "make": "Porsche",
+        "queryModel": "Boxster",
+        "summaryModel": "Boxster",
+        "year": 2006
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1447421",
+          "depreciation": 14690,
+          "link": "https://www.sgcarmart.com/used-cars/info/porsche-boxster-27a-coe-1447421/?dl=4014",
+          "price": 139000,
+          "registrationDate": "25-Nov-2005"
+        },
+        "poolCount": 7,
+        "sample": [
+          {
+            "aid": "1447421",
+            "depreciation": 14690,
+            "price": 139000,
+            "registrationDate": "25-Nov-2005"
+          },
+          {
+            "aid": "1486277",
+            "depreciation": 14970,
+            "price": 149800,
+            "registrationDate": "05-Apr-2006"
+          },
+          {
+            "aid": "1435474",
+            "depreciation": 16140,
+            "price": 150000,
+            "registrationDate": "20-Oct-2005"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 4,
+        "confidence": "Low",
+        "elapsedMs": 7300,
+        "lowestCoreAsk": 42000,
+        "medianDepreciation": 14890,
+        "status": 200,
+        "topCoreIds": [
+          "1502099",
+          "1502232",
+          "1498676"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Subaru",
+        "model": "Forester",
+        "year": 2018
+      },
+      "subject": {
+        "aid": 1487357,
+        "carModel": "Subaru Forester 2.0i-L Sunroof",
+        "difficulty": 2,
+        "make": "Subaru",
+        "queryModel": "Forester",
+        "summaryModel": "Forester",
+        "year": 2018
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1502099",
+          "depreciation": 14890,
+          "link": "https://www.sgcarmart.com/used-cars/info/subaru-forester-20i-l-sunroof-1502099/?dl=3607",
+          "price": 42000,
+          "registrationDate": "27-Sep-2018"
+        },
+        "poolCount": 7,
+        "sample": [
+          {
+            "aid": "1502099",
+            "depreciation": 14890,
+            "price": 42000,
+            "registrationDate": "27-Sep-2018"
+          },
+          {
+            "aid": "1487357",
+            "depreciation": 14970,
+            "price": 39800,
+            "registrationDate": "31-Jul-2018"
+          },
+          {
+            "aid": "1502232",
+            "depreciation": 15010,
+            "price": 34888,
+            "registrationDate": "31-Mar-2018"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 4,
+        "confidence": "Low",
+        "elapsedMs": 266,
+        "lowestCoreAsk": 41888,
+        "medianDepreciation": 17340,
+        "status": 200,
+        "topCoreIds": [
+          "1482077",
+          "1500028",
+          "1482069"
+        ]
+      },
+      "issues": [],
+      "notes": [
+        "visible_floor_missing_from_core"
+      ],
+      "query": {
+        "make": "Hyundai",
+        "model": "Tucson",
+        "year": 2018
+      },
+      "subject": {
+        "aid": 1493704,
+        "carModel": "Hyundai Tucson 1.6A GLS T-GDi DCT Turbo",
+        "difficulty": 2,
+        "make": "Hyundai",
+        "queryModel": "Tucson",
+        "summaryModel": "Tucson",
+        "year": 2018
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1493704",
+          "depreciation": 14930,
+          "link": "https://www.sgcarmart.com/used-cars/info/hyundai-tucson-16a-gls-1493704/?dl=4955",
+          "price": 34000,
+          "registrationDate": "14-Feb-2018"
+        },
+        "poolCount": 7,
+        "sample": [
+          {
+            "aid": "1493704",
+            "depreciation": 14930,
+            "price": 34000,
+            "registrationDate": "14-Feb-2018"
+          },
+          {
+            "aid": "1476309",
+            "depreciation": 17060,
+            "price": 55800,
+            "registrationDate": "01-Dec-2018"
+          },
+          {
+            "aid": "1482077",
+            "depreciation": 17340,
+            "price": 41888,
+            "registrationDate": "26-Apr-2018"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 2,
+        "confidence": "Low",
+        "elapsedMs": 7002,
+        "lowestCoreAsk": 19888,
+        "medianDepreciation": 12450,
+        "status": 200,
+        "topCoreIds": [
+          "1501532",
+          "1502276"
+        ]
+      },
+      "issues": [
+        "benchmark_above_visible_floor"
+      ],
+      "notes": [
+        "visible_floor_missing_from_core"
+      ],
+      "query": {
+        "make": "Hyundai",
+        "model": "Elantra",
+        "year": 2017
+      },
+      "subject": {
+        "aid": 1502679,
+        "carModel": "Hyundai Elantra 1.6A GLS",
+        "difficulty": 2,
+        "make": "Hyundai",
+        "queryModel": "Elantra",
+        "summaryModel": "Elantra",
+        "year": 2017
+      },
+      "truth": {
+        "floorTag": "organic",
+        "lowest": {
+          "aid": "1499780",
+          "depreciation": 10430,
+          "link": "https://www.sgcarmart.com/used-cars/info/hyundai-elantra-16a-gls-1499780/?dl=2080",
+          "price": 14800,
+          "registrationDate": "18-Feb-2017"
+        },
+        "poolCount": 9,
+        "sample": [
+          {
+            "aid": "1499780",
+            "depreciation": 10430,
+            "price": 14800,
+            "registrationDate": "18-Feb-2017"
+          },
+          {
+            "aid": "1502428",
+            "depreciation": 11040,
+            "price": 17000,
+            "registrationDate": "20-Apr-2017"
+          },
+          {
+            "aid": "1501532",
+            "depreciation": 12450,
+            "price": 19888,
+            "registrationDate": "14-Jun-2017"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 2,
+        "confidence": "Low",
+        "elapsedMs": 6735,
+        "lowestCoreAsk": 64000,
+        "medianDepreciation": 15250,
+        "status": 200,
+        "topCoreIds": [
+          "1493943",
+          "1197334"
+        ]
+      },
+      "issues": [
+        "benchmark_above_visible_floor"
+      ],
+      "notes": [
+        "visible_floor_missing_from_core"
+      ],
+      "query": {
+        "make": "Lexus",
+        "model": "IS250",
+        "year": 2010
+      },
+      "subject": {
+        "aid": 1502653,
+        "carModel": "Lexus IS250 (COE till 08/2030)",
+        "difficulty": 2,
+        "make": "Lexus",
+        "queryModel": "IS250",
+        "summaryModel": "IS250",
+        "year": 2010
+      },
+      "truth": {
+        "floorTag": "organic",
+        "lowest": {
+          "aid": "1496547",
+          "depreciation": 12560,
+          "link": "https://www.sgcarmart.com/used-cars/info/lexus-is250-coe-till-1496547/?dl=3649&utm_content=SLeligible",
+          "price": 53900,
+          "registrationDate": "21-Sep-2010"
+        },
+        "poolCount": 6,
+        "sample": [
+          {
+            "aid": "1496547",
+            "depreciation": 12560,
+            "price": 53900,
+            "registrationDate": "21-Sep-2010"
+          },
+          {
+            "aid": "1502653",
+            "depreciation": 14170,
+            "price": 60800,
+            "registrationDate": "27-Sep-2010"
+          },
+          {
+            "aid": "1434935",
+            "depreciation": 14740,
+            "price": 44800,
+            "registrationDate": "18-Jan-2010"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Low",
+        "elapsedMs": 6506,
+        "lowestCoreAsk": 40800,
+        "medianDepreciation": 13120,
+        "status": 200,
+        "topCoreIds": [
+          "1497266",
+          "1501366",
+          "1502709"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Nissan",
+        "model": "Qashqai",
+        "year": 2018
+      },
+      "subject": {
+        "aid": 1502709,
+        "carModel": "Nissan Qashqai 1.2A DIG-T",
+        "difficulty": 2,
+        "make": "Nissan",
+        "queryModel": "Qashqai",
+        "summaryModel": "Qashqai",
+        "year": 2018
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1497266",
+          "depreciation": 13120,
+          "link": "https://www.sgcarmart.com/used-cars/info/nissan-qashqai-12a-dig-t-1497266/?dl=1368",
+          "price": 40800,
+          "registrationDate": "14-Sep-2018"
+        },
+        "poolCount": 7,
+        "sample": [
+          {
+            "aid": "1497266",
+            "depreciation": 13120,
+            "price": 40800,
+            "registrationDate": "14-Sep-2018"
+          },
+          {
+            "aid": "1501366",
+            "depreciation": 13650,
+            "price": 34888,
+            "registrationDate": "12-Mar-2018"
+          },
+          {
+            "aid": "1502709",
+            "depreciation": 13680,
+            "price": 38500,
+            "registrationDate": "09-Jun-2018"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 4,
+        "confidence": "Medium",
+        "elapsedMs": 7213,
+        "lowestCoreAsk": 28500,
+        "medianDepreciation": 11920,
+        "status": 200,
+        "topCoreIds": [
+          "1497414",
+          "1502665",
+          "1501850"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Mitsubishi",
+        "model": "Attrage",
+        "year": 2018
+      },
+      "subject": {
+        "aid": 1502665,
+        "carModel": "Mitsubishi Attrage 1.2A",
+        "difficulty": 2,
+        "make": "Mitsubishi",
+        "queryModel": "Attrage",
+        "summaryModel": "Attrage",
+        "year": 2018
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1497414",
+          "depreciation": 11920,
+          "link": "https://www.sgcarmart.com/used-cars/info/mitsubishi-attrage-12a-sports-1497414/?dl=3951",
+          "price": 28500,
+          "registrationDate": "23-Jul-2018"
+        },
+        "poolCount": 4,
+        "sample": [
+          {
+            "aid": "1497414",
+            "depreciation": 11920,
+            "price": 28500,
+            "registrationDate": "23-Jul-2018"
+          },
+          {
+            "aid": "1502665",
+            "depreciation": 13470,
+            "price": 28600,
+            "registrationDate": "25-Apr-2018"
+          },
+          {
+            "aid": "1501850",
+            "depreciation": 13570,
+            "price": 26658,
+            "registrationDate": "28-Feb-2018"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Medium",
+        "elapsedMs": 13056,
+        "lowestCoreAsk": 29800,
+        "medianDepreciation": 12580,
+        "status": 200,
+        "topCoreIds": [
+          "1501160",
+          "1458140",
+          "1480042"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Volvo",
+        "model": "S60",
+        "year": 2017
+      },
+      "subject": {
+        "aid": 1502030,
+        "carModel": "Volvo S60 T2",
+        "difficulty": 2,
+        "make": "Volvo",
+        "queryModel": "S60",
+        "summaryModel": "S60",
+        "year": 2017
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1501160",
+          "depreciation": 12580,
+          "link": "https://www.sgcarmart.com/used-cars/info/volvo-s60-t2-1501160/?dl=4579",
+          "price": 29800,
+          "registrationDate": "06-Nov-2017"
+        },
+        "poolCount": 11,
+        "sample": [
+          {
+            "aid": "1501160",
+            "depreciation": 12580,
+            "price": 29800,
+            "registrationDate": "06-Nov-2017"
+          },
+          {
+            "aid": "1458140",
+            "depreciation": 12970,
+            "price": 32000,
+            "registrationDate": "22-Dec-2017"
+          },
+          {
+            "aid": "1480042",
+            "depreciation": 13330,
+            "price": 31777,
+            "registrationDate": "30-Nov-2017"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 3,
+        "confidence": "Low",
+        "elapsedMs": 6647,
+        "lowestCoreAsk": 22881,
+        "medianDepreciation": 12030,
+        "status": 200,
+        "topCoreIds": [
+          "1491122",
+          "1497696",
+          "1499561"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Volvo",
+        "model": "V40",
+        "year": 2017
+      },
+      "subject": {
+        "aid": 1502669,
+        "carModel": "Volvo V40 T2 R-Design Sunroof",
+        "difficulty": 2,
+        "make": "Volvo",
+        "queryModel": "V40",
+        "summaryModel": "V40",
+        "year": 2017
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1491122",
+          "depreciation": 12030,
+          "link": "https://www.sgcarmart.com/used-cars/info/volvo-v40-t2-1491122/?dl=3163",
+          "price": 22881,
+          "registrationDate": "15-Jun-2017"
+        },
+        "poolCount": 10,
+        "sample": [
+          {
+            "aid": "1491122",
+            "depreciation": 12030,
+            "price": 22881,
+            "registrationDate": "15-Jun-2017"
+          },
+          {
+            "aid": "1497696",
+            "depreciation": 12050,
+            "price": 26777,
+            "registrationDate": "10-Oct-2017"
+          },
+          {
+            "aid": "1499561",
+            "depreciation": 12410,
+            "price": 23800,
+            "registrationDate": "30-Jun-2017"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 2,
+        "confidence": "Low",
+        "elapsedMs": 5818,
+        "lowestCoreAsk": 40800,
+        "medianDepreciation": 12400,
+        "status": 200,
+        "topCoreIds": [
+          "1502720",
+          "1495847"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Suzuki",
+        "model": "Swift",
+        "year": 2009
+      },
+      "subject": {
+        "aid": 1502720,
+        "carModel": "Suzuki Swift Sport 1.6A (COE till 08/2029)",
+        "difficulty": 2,
+        "make": "Suzuki",
+        "queryModel": "Swift",
+        "summaryModel": "Swift",
+        "year": 2009
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1502720",
+          "depreciation": 12400,
+          "link": "https://www.sgcarmart.com/used-cars/info/suzuki-swift-sport-16a-1502720/?dl=4939",
+          "price": 40800,
+          "registrationDate": "27-Oct-2009"
+        },
+        "poolCount": 4,
+        "sample": [
+          {
+            "aid": "1502720",
+            "depreciation": 12400,
+            "price": 40800,
+            "registrationDate": "27-Oct-2009"
+          },
+          {
+            "aid": "1421057",
+            "depreciation": 12710,
+            "price": 36500,
+            "registrationDate": "27-Apr-2009"
+          },
+          {
+            "aid": "1487495",
+            "depreciation": 13210,
+            "price": 35800,
+            "registrationDate": "17-Feb-2009"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Low",
+        "elapsedMs": 6162,
+        "lowestCoreAsk": 62000,
+        "medianDepreciation": 12130,
+        "status": 200,
+        "topCoreIds": [
+          "1498785",
+          "1487538",
+          "1491053"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Mitsubishi",
+        "model": "Attrage",
+        "year": 2021
+      },
+      "subject": {
+        "aid": 1498785,
+        "carModel": "Mitsubishi Attrage 1.2A",
+        "difficulty": 2,
+        "make": "Mitsubishi",
+        "queryModel": "Attrage",
+        "summaryModel": "Attrage",
+        "year": 2021
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1498785",
+          "depreciation": 12130,
+          "link": "https://www.sgcarmart.com/used-cars/info/mitsubishi-attrage-12a-1498785/?dl=4168",
+          "price": 62000,
+          "registrationDate": "14-Apr-2021"
+        },
+        "poolCount": 6,
+        "sample": [
+          {
+            "aid": "1498785",
+            "depreciation": 12130,
+            "price": 62000,
+            "registrationDate": "14-Apr-2021"
+          },
+          {
+            "aid": "1487538",
+            "depreciation": 12460,
+            "price": 71000,
+            "registrationDate": "15-Nov-2021"
+          },
+          {
+            "aid": "1491053",
+            "depreciation": 12660,
+            "price": 68800,
+            "registrationDate": "13-Aug-2021"
+          }
+        ]
+      }
+    },
+    {
+      "dashboard": {
+        "cleanComparableCount": 5,
+        "confidence": "Low",
+        "elapsedMs": 5788,
+        "lowestCoreAsk": 24000,
+        "medianDepreciation": 11550,
+        "status": 200,
+        "topCoreIds": [
+          "1502719",
+          "1502029",
+          "1487077"
+        ]
+      },
+      "issues": [],
+      "notes": [],
+      "query": {
+        "make": "Kia",
+        "model": "Cerato",
+        "year": 2017
+      },
+      "subject": {
+        "aid": 1502719,
+        "carModel": "Kia Cerato K3 1.6A",
+        "difficulty": 2,
+        "make": "Kia",
+        "queryModel": "Cerato",
+        "summaryModel": "Cerato",
+        "year": 2017
+      },
+      "truth": {
+        "floorTag": null,
+        "lowest": {
+          "aid": "1502719",
+          "depreciation": 11550,
+          "link": "https://www.sgcarmart.com/used-cars/info/kia-cerato-k3-16a-1502719/?dl=4801",
+          "price": 24000,
+          "registrationDate": "28-Nov-2017"
+        },
+        "poolCount": 9,
+        "sample": [
+          {
+            "aid": "1502719",
+            "depreciation": 11550,
+            "price": 24000,
+            "registrationDate": "28-Nov-2017"
+          },
+          {
+            "aid": "1502029",
+            "depreciation": 12670,
+            "price": 24900,
+            "registrationDate": "17-Nov-2017"
+          },
+          {
+            "aid": "1487077",
+            "depreciation": 12880,
+            "price": 26998,
+            "registrationDate": "27-Dec-2017"
+          }
+        ]
+      }
+    }
+  ],
+  "generatedAt": "2026-05-18T10:41:41.045Z",
+  "nonsenseResults": [
+    {
+      "defaultLeak": false,
+      "payload": {
+        "query": {
+          "make": "Asdf",
+          "model": "Qwer",
+          "year": 2020,
+          "variant": "",
+          "sellerType": "all",
+          "maxMileageKm": 120000,
+          "maxOwners": 3,
+          "includeNearExpiry": false
+        },
+        "matchedDataset": "Asdf Qwer",
+        "asOf": "2026-05-18T10:41:15.906Z",
+        "source": {
+          "id": "apify_actor",
+          "label": "Custom SGCarMart actor via Apify",
+          "isLive": true,
+          "rawListingCount": 0,
+          "detail": "Live SGCarMart scrape for Asdf Qwer via custom Apify actor across 1 result page and 0 hydrated listing details. No live SGCarMart listings matched this make and model during this refresh.",
+          "warning": "This path runs a live external scrape, so the first refresh can take a few seconds."
+        },
+        "recommendation": {
+          "low": 0,
+          "high": 0,
+          "confidence": "Insufficient data",
+          "summary": "No clean live comparables were available for this query.",
+          "flags": [
+            "0 raw listings were pulled from the current source."
+          ],
+          "medianAskingPrice": 0,
+          "medianDepreciation": 0,
+          "spreadPct": 0,
+          "cleanComparableCount": 0,
+          "anomaly": null
+        },
+        "comparables": {
+          "core": [],
+          "excluded": []
+        },
+        "signals": {
+          "velocity": "Balanced",
+          "averageDaysLive": 0,
+          "coeFlag": "No clean comparables were returned, so COE sensitivity could not be scored.",
+          "trend7dPct": 0,
+          "trend30dPct": 0,
+          "sevenDaySeries": [],
+          "thirtyDaySeries": []
+        },
+        "historical": {
+          "units": 0,
+          "medianPurchasePrice": 0,
+          "averageMargin": 0,
+          "averageHoldingDays": 0,
+          "strongestSpec": "No historical data"
+        },
+        "variants": [],
+        "notes": [
+          "Normal and Premium listings remain in the benchmark. Star and Spotlight ads are removed before any benchmark is calculated.",
+          "Top comparables are ranked by annual depreciation after star-ad, spotlight-ad, COE, and price-deviation filters are applied.",
+          "This path runs a live external scrape, so the first refresh can take a few seconds.",
+          "Confidence is soft here. Fredrick should verify variant fit and inspect the excluded rows before pricing aggressively.",
+          "Custom Apify worker hydrated 0 listing detail pages before dashboard filtering."
+        ]
+      },
+      "query": {
+        "make": "Asdf",
+        "model": "Qwer",
+        "year": 2020
+      },
+      "status": 200
+    },
+    {
+      "defaultLeak": false,
+      "payload": {
+        "query": {
+          "make": "Mercedes-Benz",
+          "model": "Zzzzz",
+          "year": 2020,
+          "variant": "",
+          "sellerType": "all",
+          "maxMileageKm": 120000,
+          "maxOwners": 3,
+          "includeNearExpiry": false
+        },
+        "matchedDataset": "Mercedes-Benz Zzzzz",
+        "asOf": "2026-05-18T10:41:21.467Z",
+        "source": {
+          "id": "apify_actor",
+          "label": "Custom SGCarMart actor via Apify",
+          "isLive": true,
+          "rawListingCount": 0,
+          "detail": "Live SGCarMart scrape for Mercedes-Benz Zzzzz via custom Apify actor across 1 result page and 0 hydrated listing details. No live SGCarMart listings matched this make and model during this refresh.",
+          "warning": "This path runs a live external scrape, so the first refresh can take a few seconds."
+        },
+        "recommendation": {
+          "low": 0,
+          "high": 0,
+          "confidence": "Insufficient data",
+          "summary": "No clean live comparables were available for this query.",
+          "flags": [
+            "0 raw listings were pulled from the current source."
+          ],
+          "medianAskingPrice": 0,
+          "medianDepreciation": 0,
+          "spreadPct": 0,
+          "cleanComparableCount": 0,
+          "anomaly": null
+        },
+        "comparables": {
+          "core": [],
+          "excluded": []
+        },
+        "signals": {
+          "velocity": "Balanced",
+          "averageDaysLive": 0,
+          "coeFlag": "No clean comparables were returned, so COE sensitivity could not be scored.",
+          "trend7dPct": 0,
+          "trend30dPct": 0,
+          "sevenDaySeries": [],
+          "thirtyDaySeries": []
+        },
+        "historical": {
+          "units": 0,
+          "medianPurchasePrice": 0,
+          "averageMargin": 0,
+          "averageHoldingDays": 0,
+          "strongestSpec": "No historical data"
+        },
+        "variants": [],
+        "notes": [
+          "Normal and Premium listings remain in the benchmark. Star and Spotlight ads are removed before any benchmark is calculated.",
+          "Top comparables are ranked by annual depreciation after star-ad, spotlight-ad, COE, and price-deviation filters are applied.",
+          "This path runs a live external scrape, so the first refresh can take a few seconds.",
+          "Confidence is soft here. Fredrick should verify variant fit and inspect the excluded rows before pricing aggressively.",
+          "Custom Apify worker hydrated 0 listing detail pages before dashboard filtering."
+        ]
+      },
+      "query": {
+        "make": "Mercedes-Benz",
+        "model": "Zzzzz",
+        "year": 2020
+      },
+      "status": 200
+    },
+    {
+      "defaultLeak": false,
+      "payload": {
+        "query": {
+          "make": "Toytoa",
+          "model": "Alphqrd",
+          "year": 2021,
+          "variant": "",
+          "sellerType": "all",
+          "maxMileageKm": 120000,
+          "maxOwners": 3,
+          "includeNearExpiry": false
+        },
+        "matchedDataset": "Toytoa Alphqrd",
+        "asOf": "2026-05-18T10:41:26.633Z",
+        "source": {
+          "id": "apify_actor",
+          "label": "Custom SGCarMart actor via Apify",
+          "isLive": true,
+          "rawListingCount": 0,
+          "detail": "Live SGCarMart scrape for Toytoa Alphqrd via custom Apify actor across 1 result page and 0 hydrated listing details. No live SGCarMart listings matched this make and model during this refresh.",
+          "warning": "This path runs a live external scrape, so the first refresh can take a few seconds."
+        },
+        "recommendation": {
+          "low": 0,
+          "high": 0,
+          "confidence": "Insufficient data",
+          "summary": "No clean live comparables were available for this query.",
+          "flags": [
+            "0 raw listings were pulled from the current source."
+          ],
+          "medianAskingPrice": 0,
+          "medianDepreciation": 0,
+          "spreadPct": 0,
+          "cleanComparableCount": 0,
+          "anomaly": null
+        },
+        "comparables": {
+          "core": [],
+          "excluded": []
+        },
+        "signals": {
+          "velocity": "Balanced",
+          "averageDaysLive": 0,
+          "coeFlag": "No clean comparables were returned, so COE sensitivity could not be scored.",
+          "trend7dPct": 0,
+          "trend30dPct": 0,
+          "sevenDaySeries": [],
+          "thirtyDaySeries": []
+        },
+        "historical": {
+          "units": 0,
+          "medianPurchasePrice": 0,
+          "averageMargin": 0,
+          "averageHoldingDays": 0,
+          "strongestSpec": "No historical data"
+        },
+        "variants": [],
+        "notes": [
+          "Normal and Premium listings remain in the benchmark. Star and Spotlight ads are removed before any benchmark is calculated.",
+          "Top comparables are ranked by annual depreciation after star-ad, spotlight-ad, COE, and price-deviation filters are applied.",
+          "This path runs a live external scrape, so the first refresh can take a few seconds.",
+          "Confidence is soft here. Fredrick should verify variant fit and inspect the excluded rows before pricing aggressively.",
+          "Custom Apify worker hydrated 0 listing detail pages before dashboard filtering."
+        ]
+      },
+      "query": {
+        "make": "Toytoa",
+        "model": "Alphqrd",
+        "year": 2021
+      },
+      "status": 200
+    },
+    {
+      "defaultLeak": false,
+      "payload": {
+        "query": {
+          "make": "Land Rover",
+          "model": "Range",
+          "year": 2020,
+          "variant": "",
+          "sellerType": "all",
+          "maxMileageKm": 120000,
+          "maxOwners": 3,
+          "includeNearExpiry": false
+        },
+        "matchedDataset": "Land Rover Range",
+        "asOf": "2026-05-18T10:41:33.663Z",
+        "source": {
+          "id": "apify_actor",
+          "label": "Custom SGCarMart actor via Apify",
+          "isLive": true,
+          "rawListingCount": 20,
+          "detail": "Live SGCarMart scrape for Land Rover Range via custom Apify actor across 1 result page and 6 hydrated listing details. SGCarMart reported about 24 total matches for this search.",
+          "warning": "This path runs a live external scrape, so the first refresh can take a few seconds."
+        },
+        "recommendation": {
+          "low": 110000,
+          "high": 112500,
+          "confidence": "Medium",
+          "summary": "Usable benchmark, but the spread is wide enough that Fredrick should inspect trim and seller context.",
+          "flags": [
+            "3 clean comparables made the final pool.",
+            "Market velocity is balanced, so a normal negotiation buffer still exists.",
+            "A visible listing that is both cheaper and lower-depreciation is setting the floor here."
+          ],
+          "medianAskingPrice": 116800,
+          "medianDepreciation": 21780,
+          "spreadPct": 8.585227272727272,
+          "cleanComparableCount": 3,
+          "anomaly": "Lowest depreciation result was ignored because the gap versus #2 was unusually wide (1,880 per year)."
+        },
+        "comparables": {
+          "core": [
+            {
+              "id": "1500319",
+              "listingUrl": "https://www.sgcarmart.com/used-cars/info/land-rover-range-rover-evoque-1500319/?dl=2633",
+              "make": "Land Rover",
+              "model": "Range",
+              "year": 2020,
+              "variant": "Rover Evoque Mild Hybrid 2.0A R-Dynamic SE Sunroof",
+              "sellerType": "dealer",
+              "tag": "organic",
+              "askingPrice": 131800,
+              "displayDepreciation": 23660,
+              "mileageKm": 59420,
+              "owners": 2,
+              "coeMonthsRemaining": 53,
+              "parfValue": 54917,
+              "daysLive": 6,
+              "dealerName": "AA Trust Automotive",
+              "listedAt": "2026-05-17T00:00:00.000Z",
+              "annualDepreciation": 23660,
+              "priceDeviationPct": -3.301540719002201,
+              "exclusionReason": null
+            },
+            {
+              "id": "1498862",
+              "listingUrl": "https://www.sgcarmart.com/used-cars/info/land-rover-range-rover-velar-1498862/?dl=4606",
+              "make": "Land Rover",
+              "model": "Range",
+              "year": 2020,
+              "variant": "Rover Velar 2.0A Si4 R-Dynamic",
+              "sellerType": "dealer",
+              "tag": "organic",
+              "askingPrice": 143888,
+              "displayDepreciation": 25170,
+              "mileageKm": 89000,
+              "owners": 1,
+              "coeMonthsRemaining": 46,
+              "parfValue": 72516,
+              "daysLive": 10,
+              "dealerName": "Asiankars Pte Ltd",
+              "listedAt": "2026-05-12T00:00:00.000Z",
+              "annualDepreciation": 25170,
+              "priceDeviationPct": 5.567131327953045,
+              "exclusionReason": null
+            },
+            {
+              "id": "1495967",
+              "listingUrl": "https://www.sgcarmart.com/used-cars/info/land-rover-range-rover-velar-1495967/?dl=4622",
+              "make": "Land Rover",
+              "model": "Range",
+              "year": 2020,
+              "variant": "Rover Velar 2.0A Si4 R-Dynamic",
+              "sellerType": "dealer",
+              "tag": "premium",
+              "askingPrice": 140800,
+              "displayDepreciation": 25340,
+              "mileageKm": 72633,
+              "owners": 2,
+              "coeMonthsRemaining": 44,
+              "parfValue": 75872,
+              "daysLive": 22,
+              "dealerName": "V Automotive Pte Ltd",
+              "listedAt": "2026-04-26T00:00:00.000Z",
+              "annualDepreciation": 25340,
+              "priceDeviationPct": 3.301540719002201,
+              "exclusionReason": null
+            }
+          ],
+          "excluded": []
+        },
+        "signals": {
+          "velocity": "Balanced",
+          "averageDaysLive": 12.666666666666666,
+          "coeFlag": "Stable. Core comparables have enough COE runway for a normal buy decision.",
+          "trend7dPct": 0,
+          "trend30dPct": 0,
+          "sevenDaySeries": [],
+          "thirtyDaySeries": []
+        },
+        "historical": {
+          "units": 0,
+          "medianPurchasePrice": 0,
+          "averageMargin": 0,
+          "averageHoldingDays": 0,
+          "strongestSpec": "No historical data"
+        },
+        "variants": [
+          {
+            "variant": "Rover Evoque Mild Hybrid 2.0A R-Dynamic SE Sunroof",
+            "count": 2,
+            "medianDepreciation": 22720
+          },
+          {
+            "variant": "Rover Velar 2.0A Si4 R-Dynamic",
+            "count": 2,
+            "medianDepreciation": 25255
+          }
+        ],
+        "notes": [
+          "Normal and Premium listings remain in the benchmark. Star and Spotlight ads are removed before any benchmark is calculated.",
+          "Top comparables are ranked by annual depreciation after star-ad, spotlight-ad, COE, and price-deviation filters are applied.",
+          "This path runs a live external scrape, so the first refresh can take a few seconds.",
+          "Lowest depreciation result was ignored because the gap versus #2 was unusually wide (1,880 per year).",
+          "Custom Apify worker hydrated 6 listing detail pages before dashboard filtering."
+        ]
+      },
+      "query": {
+        "make": "Land Rover",
+        "model": "Range",
+        "year": 2020
+      },
+      "status": 200
+    },
+    {
+      "defaultLeak": false,
+      "payload": {
+        "query": {
+          "make": "Tesla",
+          "model": "Model",
+          "year": 2023,
+          "variant": "",
+          "sellerType": "all",
+          "maxMileageKm": 120000,
+          "maxOwners": 3,
+          "includeNearExpiry": false
+        },
+        "matchedDataset": "Tesla Model",
+        "asOf": "2026-05-18T10:41:41.003Z",
+        "source": {
+          "id": "apify_actor",
+          "label": "Custom SGCarMart actor via Apify",
+          "isLive": true,
+          "rawListingCount": 20,
+          "detail": "Live SGCarMart scrape for Tesla Model via custom Apify actor across 1 result page and 6 hydrated listing details. SGCarMart reported about 53 total matches for this search.",
+          "warning": "This path runs a live external scrape, so the first refresh can take a few seconds."
+        },
+        "recommendation": {
+          "low": 152500,
+          "high": 155000,
+          "confidence": "Medium",
+          "summary": "Usable benchmark, but the spread is wide enough that Fredrick should inspect trim and seller context.",
+          "flags": [
+            "5 clean comparables made the final pool.",
+            "Market velocity is fast, so negotiation room is tighter than usual.",
+            "Lowest-depreciation listing is setting the benchmark here."
+          ],
+          "medianAskingPrice": 160800,
+          "medianDepreciation": 19000,
+          "spreadPct": 9.7636815920398,
+          "cleanComparableCount": 5,
+          "anomaly": null
+        },
+        "comparables": {
+          "core": [
+            {
+              "id": "1502560",
+              "listingUrl": "https://www.sgcarmart.com/used-cars/info/tesla-model-3-electric-1502560/?dl=3126",
+              "make": "Tesla",
+              "model": "Model",
+              "year": 2023,
+              "variant": "3 Electric Performance",
+              "sellerType": "dealer",
+              "tag": "organic",
+              "askingPrice": 160800,
+              "displayDepreciation": 19000,
+              "mileageKm": 34300,
+              "owners": 2,
+              "coeMonthsRemaining": 84,
+              "parfValue": 122843,
+              "daysLive": 1,
+              "dealerName": "Parsons Automobile Pte Ltd",
+              "listedAt": "2026-05-18T00:00:00.000Z",
+              "annualDepreciation": 19000,
+              "priceDeviationPct": -1.8578647982226997,
+              "exclusionReason": null
+            },
+            {
+              "id": "1494226",
+              "listingUrl": "https://www.sgcarmart.com/used-cars/info/tesla-model-3-electric-1494226/?dl=1368",
+              "make": "Tesla",
+              "model": "Model",
+              "year": 2023,
+              "variant": "3 Electric RWD",
+              "sellerType": "dealer",
+              "tag": "premium",
+              "askingPrice": 152800,
+              "displayDepreciation": 19700,
+              "mileageKm": 61900,
+              "owners": 1,
+              "coeMonthsRemaining": 85,
+              "parfValue": 105129,
+              "daysLive": 2,
+              "dealerName": "Vin's Automotive Group Pte Ltd",
+              "listedAt": "2026-05-16T00:00:00.000Z",
+              "annualDepreciation": 19700,
+              "priceDeviationPct": -6.740558091843461,
+              "exclusionReason": null
+            },
+            {
+              "id": "1477062",
+              "listingUrl": "https://www.sgcarmart.com/used-cars/info/tesla-model-3-electric-1477062/?dl=3133",
+              "make": "Tesla",
+              "model": "Model",
+              "year": 2023,
+              "variant": "3 Electric RWD",
+              "sellerType": "dealer",
+              "tag": "premium",
+              "askingPrice": 152800,
+              "displayDepreciation": 19900,
+              "mileageKm": 51000,
+              "owners": 1,
+              "coeMonthsRemaining": 84,
+              "parfValue": 105268,
+              "daysLive": 3,
+              "dealerName": "Car Buyers Automotive Pte Ltd",
+              "listedAt": "2026-05-17T00:00:00.000Z",
+              "annualDepreciation": 19900,
+              "priceDeviationPct": -6.740558091843461,
+              "exclusionReason": null
+            },
+            {
+              "id": "1479229",
+              "listingUrl": "https://www.sgcarmart.com/used-cars/info/tesla-model-y-electric-1479229/?dl=3271",
+              "make": "Tesla",
+              "model": "Model",
+              "year": 2023,
+              "variant": "Y Electric",
+              "sellerType": "dealer",
+              "tag": "premium",
+              "askingPrice": 166888,
+              "displayDepreciation": 20510,
+              "mileageKm": 33000,
+              "owners": 1,
+              "coeMonthsRemaining": 84,
+              "parfValue": 122230,
+              "daysLive": 1,
+              "dealerName": "Precise Auto Trading Pte Ltd",
+              "listedAt": "2026-05-18T00:00:00.000Z",
+              "annualDepreciation": 20510,
+              "priceDeviationPct": 1.8578647982226997,
+              "exclusionReason": null
+            },
+            {
+              "id": "1496824",
+              "listingUrl": "https://www.sgcarmart.com/used-cars/info/tesla-model-y-electric-1496824/?dl=4025",
+              "make": "Tesla",
+              "model": "Model",
+              "year": 2023,
+              "variant": "Y Electric RWD",
+              "sellerType": "dealer",
+              "tag": "organic",
+              "askingPrice": 168500,
+              "displayDepreciation": 20970,
+              "mileageKm": 92000,
+              "owners": 1,
+              "coeMonthsRemaining": 84,
+              "parfValue": 117579,
+              "daysLive": 3,
+              "dealerName": "The Car Specialist Pte Ltd",
+              "listedAt": "2026-05-18T00:00:00.000Z",
+              "annualDepreciation": 20970,
+              "priceDeviationPct": 2.841727496887283,
+              "exclusionReason": null
+            }
+          ],
+          "excluded": []
+        },
+        "signals": {
+          "velocity": "Fast",
+          "averageDaysLive": 2,
+          "coeFlag": "Stable. Core comparables have enough COE runway for a normal buy decision.",
+          "trend7dPct": 0,
+          "trend30dPct": 0,
+          "sevenDaySeries": [],
+          "thirtyDaySeries": []
+        },
+        "historical": {
+          "units": 0,
+          "medianPurchasePrice": 0,
+          "averageMargin": 0,
+          "averageHoldingDays": 0,
+          "strongestSpec": "No historical data"
+        },
+        "variants": [
+          {
+            "variant": "3 Electric Performance",
+            "count": 1,
+            "medianDepreciation": 19000
+          },
+          {
+            "variant": "3 Electric RWD",
+            "count": 2,
+            "medianDepreciation": 19800
+          },
+          {
+            "variant": "Y Electric",
+            "count": 1,
+            "medianDepreciation": 20510
+          },
+          {
+            "variant": "Y Electric RWD",
+            "count": 2,
+            "medianDepreciation": 21095
+          }
+        ],
+        "notes": [
+          "Normal and Premium listings remain in the benchmark. Star and Spotlight ads are removed before any benchmark is calculated.",
+          "Top comparables are ranked by annual depreciation after star-ad, spotlight-ad, COE, and price-deviation filters are applied.",
+          "This path runs a live external scrape, so the first refresh can take a few seconds.",
+          "Custom Apify worker hydrated 6 listing detail pages before dashboard filtering."
+        ]
+      },
+      "query": {
+        "make": "Tesla",
+        "model": "Model",
+        "year": 2023
+      },
+      "status": 200
+    }
+  ],
+  "seedPages": 5,
+  "subjectCount": 50,
+  "typoResults": [
+    {
+      "canonicalQuery": {
+        "make": "Land Rover",
+        "model": "Range Rover Sport",
+        "year": 2020
+      },
+      "cleanError": false,
+      "defaultLeak": false,
+      "sameDestination": false,
+      "typoPayload": {
+        "query": {
+          "make": "LandR over",
+          "model": "Range Rvoer Sport",
+          "year": 2020,
+          "variant": "",
+          "sellerType": "all",
+          "maxMileageKm": 120000,
+          "maxOwners": 3,
+          "includeNearExpiry": false
+        },
+        "matchedDataset": "LandR over Range Rvoer Sport",
+        "asOf": "2026-05-18T10:39:47.114Z",
+        "source": {
+          "id": "apify_actor",
+          "label": "Custom SGCarMart actor via Apify",
+          "isLive": true,
+          "rawListingCount": 0,
+          "detail": "Live SGCarMart scrape for LandR over Range Rvoer Sport via custom Apify actor across 1 result page and 0 hydrated listing details. No live SGCarMart listings matched this make and model during this refresh.",
+          "warning": "This path runs a live external scrape, so the first refresh can take a few seconds."
+        },
+        "recommendation": {
+          "low": 0,
+          "high": 0,
+          "confidence": "Insufficient data",
+          "summary": "No clean live comparables were available for this query.",
+          "flags": [
+            "0 raw listings were pulled from the current source."
+          ],
+          "medianAskingPrice": 0,
+          "medianDepreciation": 0,
+          "spreadPct": 0,
+          "cleanComparableCount": 0,
+          "anomaly": null
+        },
+        "comparables": {
+          "core": [],
+          "excluded": []
+        },
+        "signals": {
+          "velocity": "Balanced",
+          "averageDaysLive": 0,
+          "coeFlag": "No clean comparables were returned, so COE sensitivity could not be scored.",
+          "trend7dPct": 0,
+          "trend30dPct": 0,
+          "sevenDaySeries": [],
+          "thirtyDaySeries": []
+        },
+        "historical": {
+          "units": 0,
+          "medianPurchasePrice": 0,
+          "averageMargin": 0,
+          "averageHoldingDays": 0,
+          "strongestSpec": "No historical data"
+        },
+        "variants": [],
+        "notes": [
+          "Normal and Premium listings remain in the benchmark. Star and Spotlight ads are removed before any benchmark is calculated.",
+          "Top comparables are ranked by annual depreciation after star-ad, spotlight-ad, COE, and price-deviation filters are applied.",
+          "This path runs a live external scrape, so the first refresh can take a few seconds.",
+          "Confidence is soft here. Fredrick should verify variant fit and inspect the excluded rows before pricing aggressively.",
+          "Custom Apify worker hydrated 0 listing detail pages before dashboard filtering."
+        ]
+      },
+      "typoQuery": {
+        "make": "LandR over",
+        "model": "Range Rvoer Sport",
+        "year": 2020
+      },
+      "typoStatus": 200
+    },
+    {
+      "canonicalQuery": {
+        "make": "Mercedes-Benz",
+        "model": "E53",
+        "year": 2020
+      },
+      "cleanError": false,
+      "defaultLeak": false,
+      "sameDestination": false,
+      "typoPayload": {
+        "query": {
+          "make": "Merceeds-Benz",
+          "model": "E53x",
+          "year": 2020,
+          "variant": "",
+          "sellerType": "all",
+          "maxMileageKm": 120000,
+          "maxOwners": 3,
+          "includeNearExpiry": false
+        },
+        "matchedDataset": "Merceeds-Benz E53x",
+        "asOf": "2026-05-18T10:39:51.892Z",
+        "source": {
+          "id": "apify_actor",
+          "label": "Custom SGCarMart actor via Apify",
+          "isLive": true,
+          "rawListingCount": 0,
+          "detail": "Live SGCarMart scrape for Merceeds-Benz E53x via custom Apify actor across 1 result page and 0 hydrated listing details. No live SGCarMart listings matched this make and model during this refresh.",
+          "warning": "This path runs a live external scrape, so the first refresh can take a few seconds."
+        },
+        "recommendation": {
+          "low": 0,
+          "high": 0,
+          "confidence": "Insufficient data",
+          "summary": "No clean live comparables were available for this query.",
+          "flags": [
+            "0 raw listings were pulled from the current source."
+          ],
+          "medianAskingPrice": 0,
+          "medianDepreciation": 0,
+          "spreadPct": 0,
+          "cleanComparableCount": 0,
+          "anomaly": null
+        },
+        "comparables": {
+          "core": [],
+          "excluded": []
+        },
+        "signals": {
+          "velocity": "Balanced",
+          "averageDaysLive": 0,
+          "coeFlag": "No clean comparables were returned, so COE sensitivity could not be scored.",
+          "trend7dPct": 0,
+          "trend30dPct": 0,
+          "sevenDaySeries": [],
+          "thirtyDaySeries": []
+        },
+        "historical": {
+          "units": 0,
+          "medianPurchasePrice": 0,
+          "averageMargin": 0,
+          "averageHoldingDays": 0,
+          "strongestSpec": "No historical data"
+        },
+        "variants": [],
+        "notes": [
+          "Normal and Premium listings remain in the benchmark. Star and Spotlight ads are removed before any benchmark is calculated.",
+          "Top comparables are ranked by annual depreciation after star-ad, spotlight-ad, COE, and price-deviation filters are applied.",
+          "This path runs a live external scrape, so the first refresh can take a few seconds.",
+          "Confidence is soft here. Fredrick should verify variant fit and inspect the excluded rows before pricing aggressively.",
+          "Custom Apify worker hydrated 0 listing detail pages before dashboard filtering."
+        ]
+      },
+      "typoQuery": {
+        "make": "Merceeds-Benz",
+        "model": "E53x",
+        "year": 2020
+      },
+      "typoStatus": 200
+    },
+    {
+      "canonicalQuery": {
+        "make": "Mercedes-Benz",
+        "model": "GLB180",
+        "year": 2024
+      },
+      "cleanError": false,
+      "defaultLeak": false,
+      "sameDestination": false,
+      "typoPayload": {
+        "query": {
+          "make": "Merceeds-Benz",
+          "model": "GL1B80",
+          "year": 2024,
+          "variant": "",
+          "sellerType": "all",
+          "maxMileageKm": 120000,
+          "maxOwners": 3,
+          "includeNearExpiry": false
+        },
+        "matchedDataset": "Merceeds-Benz GL1B80",
+        "asOf": "2026-05-18T10:39:58.730Z",
+        "source": {
+          "id": "apify_actor",
+          "label": "Custom SGCarMart actor via Apify",
+          "isLive": true,
+          "rawListingCount": 0,
+          "detail": "Live SGCarMart scrape for Merceeds-Benz GL1B80 via custom Apify actor across 1 result page and 0 hydrated listing details. No live SGCarMart listings matched this make and model during this refresh.",
+          "warning": "This path runs a live external scrape, so the first refresh can take a few seconds."
+        },
+        "recommendation": {
+          "low": 0,
+          "high": 0,
+          "confidence": "Insufficient data",
+          "summary": "No clean live comparables were available for this query.",
+          "flags": [
+            "0 raw listings were pulled from the current source."
+          ],
+          "medianAskingPrice": 0,
+          "medianDepreciation": 0,
+          "spreadPct": 0,
+          "cleanComparableCount": 0,
+          "anomaly": null
+        },
+        "comparables": {
+          "core": [],
+          "excluded": []
+        },
+        "signals": {
+          "velocity": "Balanced",
+          "averageDaysLive": 0,
+          "coeFlag": "No clean comparables were returned, so COE sensitivity could not be scored.",
+          "trend7dPct": 0,
+          "trend30dPct": 0,
+          "sevenDaySeries": [],
+          "thirtyDaySeries": []
+        },
+        "historical": {
+          "units": 0,
+          "medianPurchasePrice": 0,
+          "averageMargin": 0,
+          "averageHoldingDays": 0,
+          "strongestSpec": "No historical data"
+        },
+        "variants": [],
+        "notes": [
+          "Normal and Premium listings remain in the benchmark. Star and Spotlight ads are removed before any benchmark is calculated.",
+          "Top comparables are ranked by annual depreciation after star-ad, spotlight-ad, COE, and price-deviation filters are applied.",
+          "This path runs a live external scrape, so the first refresh can take a few seconds.",
+          "Confidence is soft here. Fredrick should verify variant fit and inspect the excluded rows before pricing aggressively.",
+          "Custom Apify worker hydrated 0 listing detail pages before dashboard filtering."
+        ]
+      },
+      "typoQuery": {
+        "make": "Merceeds-Benz",
+        "model": "GL1B80",
+        "year": 2024
+      },
+      "typoStatus": 200
+    },
+    {
+      "canonicalQuery": {
+        "make": "Mercedes-Benz",
+        "model": "GLC43",
+        "year": 2017
+      },
+      "cleanError": false,
+      "defaultLeak": false,
+      "sameDestination": false,
+      "typoPayload": {
+        "query": {
+          "make": "Merceeds-Benz",
+          "model": "GCL43",
+          "year": 2017,
+          "variant": "",
+          "sellerType": "all",
+          "maxMileageKm": 120000,
+          "maxOwners": 3,
+          "includeNearExpiry": false
+        },
+        "matchedDataset": "Merceeds-Benz GCL43",
+        "asOf": "2026-05-18T10:40:05.106Z",
+        "source": {
+          "id": "apify_actor",
+          "label": "Custom SGCarMart actor via Apify",
+          "isLive": true,
+          "rawListingCount": 0,
+          "detail": "Live SGCarMart scrape for Merceeds-Benz GCL43 via custom Apify actor across 1 result page and 0 hydrated listing details. No live SGCarMart listings matched this make and model during this refresh.",
+          "warning": "This path runs a live external scrape, so the first refresh can take a few seconds."
+        },
+        "recommendation": {
+          "low": 0,
+          "high": 0,
+          "confidence": "Insufficient data",
+          "summary": "No clean live comparables were available for this query.",
+          "flags": [
+            "0 raw listings were pulled from the current source."
+          ],
+          "medianAskingPrice": 0,
+          "medianDepreciation": 0,
+          "spreadPct": 0,
+          "cleanComparableCount": 0,
+          "anomaly": null
+        },
+        "comparables": {
+          "core": [],
+          "excluded": []
+        },
+        "signals": {
+          "velocity": "Balanced",
+          "averageDaysLive": 0,
+          "coeFlag": "No clean comparables were returned, so COE sensitivity could not be scored.",
+          "trend7dPct": 0,
+          "trend30dPct": 0,
+          "sevenDaySeries": [],
+          "thirtyDaySeries": []
+        },
+        "historical": {
+          "units": 0,
+          "medianPurchasePrice": 0,
+          "averageMargin": 0,
+          "averageHoldingDays": 0,
+          "strongestSpec": "No historical data"
+        },
+        "variants": [],
+        "notes": [
+          "Normal and Premium listings remain in the benchmark. Star and Spotlight ads are removed before any benchmark is calculated.",
+          "Top comparables are ranked by annual depreciation after star-ad, spotlight-ad, COE, and price-deviation filters are applied.",
+          "This path runs a live external scrape, so the first refresh can take a few seconds.",
+          "Confidence is soft here. Fredrick should verify variant fit and inspect the excluded rows before pricing aggressively.",
+          "Custom Apify worker hydrated 0 listing detail pages before dashboard filtering."
+        ]
+      },
+      "typoQuery": {
+        "make": "Merceeds-Benz",
+        "model": "GCL43",
+        "year": 2017
+      },
+      "typoStatus": 200
+    },
+    {
+      "canonicalQuery": {
+        "make": "Nissan",
+        "model": "GTR",
+        "year": 2008
+      },
+      "cleanError": false,
+      "defaultLeak": false,
+      "sameDestination": false,
+      "typoPayload": {
+        "query": {
+          "make": "Nissan",
+          "model": "GTRx",
+          "year": 2008,
+          "variant": "",
+          "sellerType": "all",
+          "maxMileageKm": 120000,
+          "maxOwners": 3,
+          "includeNearExpiry": false
+        },
+        "matchedDataset": "Nissan GTRx",
+        "asOf": "2026-05-18T10:40:15.784Z",
+        "source": {
+          "id": "apify_actor",
+          "label": "Custom SGCarMart actor via Apify",
+          "isLive": true,
+          "rawListingCount": 0,
+          "detail": "Live SGCarMart scrape for Nissan GTRx via custom Apify actor across 1 result page and 0 hydrated listing details. No live SGCarMart listings matched this make and model during this refresh.",
+          "warning": "This path runs a live external scrape, so the first refresh can take a few seconds."
+        },
+        "recommendation": {
+          "low": 0,
+          "high": 0,
+          "confidence": "Insufficient data",
+          "summary": "No clean live comparables were available for this query.",
+          "flags": [
+            "0 raw listings were pulled from the current source."
+          ],
+          "medianAskingPrice": 0,
+          "medianDepreciation": 0,
+          "spreadPct": 0,
+          "cleanComparableCount": 0,
+          "anomaly": null
+        },
+        "comparables": {
+          "core": [],
+          "excluded": []
+        },
+        "signals": {
+          "velocity": "Balanced",
+          "averageDaysLive": 0,
+          "coeFlag": "No clean comparables were returned, so COE sensitivity could not be scored.",
+          "trend7dPct": 0,
+          "trend30dPct": 0,
+          "sevenDaySeries": [],
+          "thirtyDaySeries": []
+        },
+        "historical": {
+          "units": 0,
+          "medianPurchasePrice": 0,
+          "averageMargin": 0,
+          "averageHoldingDays": 0,
+          "strongestSpec": "No historical data"
+        },
+        "variants": [],
+        "notes": [
+          "Normal and Premium listings remain in the benchmark. Star and Spotlight ads are removed before any benchmark is calculated.",
+          "Top comparables are ranked by annual depreciation after star-ad, spotlight-ad, COE, and price-deviation filters are applied.",
+          "This path runs a live external scrape, so the first refresh can take a few seconds.",
+          "Confidence is soft here. Fredrick should verify variant fit and inspect the excluded rows before pricing aggressively.",
+          "Custom Apify worker hydrated 0 listing detail pages before dashboard filtering."
+        ]
+      },
+      "typoQuery": {
+        "make": "Nissan",
+        "model": "GTRx",
+        "year": 2008
+      },
+      "typoStatus": 200
+    },
+    {
+      "canonicalQuery": {
+        "make": "BMW",
+        "model": "X6",
+        "year": 2024
+      },
+      "cleanError": false,
+      "defaultLeak": false,
+      "sameDestination": false,
+      "typoPayload": {
+        "query": {
+          "make": "BMWx",
+          "model": "X6x",
+          "year": 2024,
+          "variant": "",
+          "sellerType": "all",
+          "maxMileageKm": 120000,
+          "maxOwners": 3,
+          "includeNearExpiry": false
+        },
+        "matchedDataset": "BMWx X6x",
+        "asOf": "2026-05-18T10:40:20.659Z",
+        "source": {
+          "id": "apify_actor",
+          "label": "Custom SGCarMart actor via Apify",
+          "isLive": true,
+          "rawListingCount": 0,
+          "detail": "Live SGCarMart scrape for BMWx X6x via custom Apify actor across 1 result page and 0 hydrated listing details. No live SGCarMart listings matched this make and model during this refresh.",
+          "warning": "This path runs a live external scrape, so the first refresh can take a few seconds."
+        },
+        "recommendation": {
+          "low": 0,
+          "high": 0,
+          "confidence": "Insufficient data",
+          "summary": "No clean live comparables were available for this query.",
+          "flags": [
+            "0 raw listings were pulled from the current source."
+          ],
+          "medianAskingPrice": 0,
+          "medianDepreciation": 0,
+          "spreadPct": 0,
+          "cleanComparableCount": 0,
+          "anomaly": null
+        },
+        "comparables": {
+          "core": [],
+          "excluded": []
+        },
+        "signals": {
+          "velocity": "Balanced",
+          "averageDaysLive": 0,
+          "coeFlag": "No clean comparables were returned, so COE sensitivity could not be scored.",
+          "trend7dPct": 0,
+          "trend30dPct": 0,
+          "sevenDaySeries": [],
+          "thirtyDaySeries": []
+        },
+        "historical": {
+          "units": 0,
+          "medianPurchasePrice": 0,
+          "averageMargin": 0,
+          "averageHoldingDays": 0,
+          "strongestSpec": "No historical data"
+        },
+        "variants": [],
+        "notes": [
+          "Normal and Premium listings remain in the benchmark. Star and Spotlight ads are removed before any benchmark is calculated.",
+          "Top comparables are ranked by annual depreciation after star-ad, spotlight-ad, COE, and price-deviation filters are applied.",
+          "This path runs a live external scrape, so the first refresh can take a few seconds.",
+          "Confidence is soft here. Fredrick should verify variant fit and inspect the excluded rows before pricing aggressively.",
+          "Custom Apify worker hydrated 0 listing detail pages before dashboard filtering."
+        ]
+      },
+      "typoQuery": {
+        "make": "BMWx",
+        "model": "X6x",
+        "year": 2024
+      },
+      "typoStatus": 200
+    },
+    {
+      "canonicalQuery": {
+        "make": "Porsche",
+        "model": "Macan",
+        "year": 2020
+      },
+      "cleanError": false,
+      "defaultLeak": false,
+      "sameDestination": false,
+      "typoPayload": {
+        "query": {
+          "make": "Posrche",
+          "model": "Mcaan",
+          "year": 2020,
+          "variant": "",
+          "sellerType": "all",
+          "maxMileageKm": 120000,
+          "maxOwners": 3,
+          "includeNearExpiry": false
+        },
+        "matchedDataset": "Posrche Mcaan",
+        "asOf": "2026-05-18T10:40:27.758Z",
+        "source": {
+          "id": "apify_actor",
+          "label": "Custom SGCarMart actor via Apify",
+          "isLive": true,
+          "rawListingCount": 0,
+          "detail": "Live SGCarMart scrape for Posrche Mcaan via custom Apify actor across 1 result page and 0 hydrated listing details. No live SGCarMart listings matched this make and model during this refresh.",
+          "warning": "This path runs a live external scrape, so the first refresh can take a few seconds."
+        },
+        "recommendation": {
+          "low": 0,
+          "high": 0,
+          "confidence": "Insufficient data",
+          "summary": "No clean live comparables were available for this query.",
+          "flags": [
+            "0 raw listings were pulled from the current source."
+          ],
+          "medianAskingPrice": 0,
+          "medianDepreciation": 0,
+          "spreadPct": 0,
+          "cleanComparableCount": 0,
+          "anomaly": null
+        },
+        "comparables": {
+          "core": [],
+          "excluded": []
+        },
+        "signals": {
+          "velocity": "Balanced",
+          "averageDaysLive": 0,
+          "coeFlag": "No clean comparables were returned, so COE sensitivity could not be scored.",
+          "trend7dPct": 0,
+          "trend30dPct": 0,
+          "sevenDaySeries": [],
+          "thirtyDaySeries": []
+        },
+        "historical": {
+          "units": 0,
+          "medianPurchasePrice": 0,
+          "averageMargin": 0,
+          "averageHoldingDays": 0,
+          "strongestSpec": "No historical data"
+        },
+        "variants": [],
+        "notes": [
+          "Normal and Premium listings remain in the benchmark. Star and Spotlight ads are removed before any benchmark is calculated.",
+          "Top comparables are ranked by annual depreciation after star-ad, spotlight-ad, COE, and price-deviation filters are applied.",
+          "This path runs a live external scrape, so the first refresh can take a few seconds.",
+          "Confidence is soft here. Fredrick should verify variant fit and inspect the excluded rows before pricing aggressively.",
+          "Custom Apify worker hydrated 0 listing detail pages before dashboard filtering."
+        ]
+      },
+      "typoQuery": {
+        "make": "Posrche",
+        "model": "Mcaan",
+        "year": 2020
+      },
+      "typoStatus": 200
+    },
+    {
+      "canonicalQuery": {
+        "make": "Mercedes-Benz",
+        "model": "GLC300",
+        "year": 2020
+      },
+      "cleanError": false,
+      "defaultLeak": false,
+      "sameDestination": false,
+      "typoPayload": {
+        "query": {
+          "make": "Merceeds-Benz",
+          "model": "GL3C00",
+          "year": 2020,
+          "variant": "",
+          "sellerType": "all",
+          "maxMileageKm": 120000,
+          "maxOwners": 3,
+          "includeNearExpiry": false
+        },
+        "matchedDataset": "Merceeds-Benz GL3C00",
+        "asOf": "2026-05-18T10:40:32.124Z",
+        "source": {
+          "id": "apify_actor",
+          "label": "Custom SGCarMart actor via Apify",
+          "isLive": true,
+          "rawListingCount": 0,
+          "detail": "Live SGCarMart scrape for Merceeds-Benz GL3C00 via custom Apify actor across 1 result page and 0 hydrated listing details. No live SGCarMart listings matched this make and model during this refresh.",
+          "warning": "This path runs a live external scrape, so the first refresh can take a few seconds."
+        },
+        "recommendation": {
+          "low": 0,
+          "high": 0,
+          "confidence": "Insufficient data",
+          "summary": "No clean live comparables were available for this query.",
+          "flags": [
+            "0 raw listings were pulled from the current source."
+          ],
+          "medianAskingPrice": 0,
+          "medianDepreciation": 0,
+          "spreadPct": 0,
+          "cleanComparableCount": 0,
+          "anomaly": null
+        },
+        "comparables": {
+          "core": [],
+          "excluded": []
+        },
+        "signals": {
+          "velocity": "Balanced",
+          "averageDaysLive": 0,
+          "coeFlag": "No clean comparables were returned, so COE sensitivity could not be scored.",
+          "trend7dPct": 0,
+          "trend30dPct": 0,
+          "sevenDaySeries": [],
+          "thirtyDaySeries": []
+        },
+        "historical": {
+          "units": 0,
+          "medianPurchasePrice": 0,
+          "averageMargin": 0,
+          "averageHoldingDays": 0,
+          "strongestSpec": "No historical data"
+        },
+        "variants": [],
+        "notes": [
+          "Normal and Premium listings remain in the benchmark. Star and Spotlight ads are removed before any benchmark is calculated.",
+          "Top comparables are ranked by annual depreciation after star-ad, spotlight-ad, COE, and price-deviation filters are applied.",
+          "This path runs a live external scrape, so the first refresh can take a few seconds.",
+          "Confidence is soft here. Fredrick should verify variant fit and inspect the excluded rows before pricing aggressively.",
+          "Custom Apify worker hydrated 0 listing detail pages before dashboard filtering."
+        ]
+      },
+      "typoQuery": {
+        "make": "Merceeds-Benz",
+        "model": "GL3C00",
+        "year": 2020
+      },
+      "typoStatus": 200
+    },
+    {
+      "canonicalQuery": {
+        "make": "Rolls-Royce",
+        "model": "Cullinan",
+        "year": 2019
+      },
+      "cleanError": false,
+      "defaultLeak": false,
+      "sameDestination": false,
+      "typoPayload": {
+        "query": {
+          "make": "Roll-sRoyce",
+          "model": "Culilnan",
+          "year": 2019,
+          "variant": "",
+          "sellerType": "all",
+          "maxMileageKm": 120000,
+          "maxOwners": 3,
+          "includeNearExpiry": false
+        },
+        "matchedDataset": "Roll-sRoyce Culilnan",
+        "asOf": "2026-05-18T10:40:38.376Z",
+        "source": {
+          "id": "apify_actor",
+          "label": "Custom SGCarMart actor via Apify",
+          "isLive": true,
+          "rawListingCount": 0,
+          "detail": "Live SGCarMart scrape for Roll-sRoyce Culilnan via custom Apify actor across 1 result page and 0 hydrated listing details. No live SGCarMart listings matched this make and model during this refresh.",
+          "warning": "This path runs a live external scrape, so the first refresh can take a few seconds."
+        },
+        "recommendation": {
+          "low": 0,
+          "high": 0,
+          "confidence": "Insufficient data",
+          "summary": "No clean live comparables were available for this query.",
+          "flags": [
+            "0 raw listings were pulled from the current source."
+          ],
+          "medianAskingPrice": 0,
+          "medianDepreciation": 0,
+          "spreadPct": 0,
+          "cleanComparableCount": 0,
+          "anomaly": null
+        },
+        "comparables": {
+          "core": [],
+          "excluded": []
+        },
+        "signals": {
+          "velocity": "Balanced",
+          "averageDaysLive": 0,
+          "coeFlag": "No clean comparables were returned, so COE sensitivity could not be scored.",
+          "trend7dPct": 0,
+          "trend30dPct": 0,
+          "sevenDaySeries": [],
+          "thirtyDaySeries": []
+        },
+        "historical": {
+          "units": 0,
+          "medianPurchasePrice": 0,
+          "averageMargin": 0,
+          "averageHoldingDays": 0,
+          "strongestSpec": "No historical data"
+        },
+        "variants": [],
+        "notes": [
+          "Normal and Premium listings remain in the benchmark. Star and Spotlight ads are removed before any benchmark is calculated.",
+          "Top comparables are ranked by annual depreciation after star-ad, spotlight-ad, COE, and price-deviation filters are applied.",
+          "This path runs a live external scrape, so the first refresh can take a few seconds.",
+          "Confidence is soft here. Fredrick should verify variant fit and inspect the excluded rows before pricing aggressively.",
+          "Custom Apify worker hydrated 0 listing detail pages before dashboard filtering."
+        ]
+      },
+      "typoQuery": {
+        "make": "Roll-sRoyce",
+        "model": "Culilnan",
+        "year": 2019
+      },
+      "typoStatus": 200
+    },
+    {
+      "canonicalQuery": {
+        "make": "Rolls-Royce",
+        "model": "Ghost",
+        "year": 2011
+      },
+      "cleanError": false,
+      "defaultLeak": false,
+      "sameDestination": false,
+      "typoPayload": {
+        "query": {
+          "make": "Roll-sRoyce",
+          "model": "Gohst",
+          "year": 2011,
+          "variant": "",
+          "sellerType": "all",
+          "maxMileageKm": 120000,
+          "maxOwners": 3,
+          "includeNearExpiry": false
+        },
+        "matchedDataset": "Roll-sRoyce Gohst",
+        "asOf": "2026-05-18T10:40:43.350Z",
+        "source": {
+          "id": "apify_actor",
+          "label": "Custom SGCarMart actor via Apify",
+          "isLive": true,
+          "rawListingCount": 0,
+          "detail": "Live SGCarMart scrape for Roll-sRoyce Gohst via custom Apify actor across 1 result page and 0 hydrated listing details. No live SGCarMart listings matched this make and model during this refresh.",
+          "warning": "This path runs a live external scrape, so the first refresh can take a few seconds."
+        },
+        "recommendation": {
+          "low": 0,
+          "high": 0,
+          "confidence": "Insufficient data",
+          "summary": "No clean live comparables were available for this query.",
+          "flags": [
+            "0 raw listings were pulled from the current source."
+          ],
+          "medianAskingPrice": 0,
+          "medianDepreciation": 0,
+          "spreadPct": 0,
+          "cleanComparableCount": 0,
+          "anomaly": null
+        },
+        "comparables": {
+          "core": [],
+          "excluded": []
+        },
+        "signals": {
+          "velocity": "Balanced",
+          "averageDaysLive": 0,
+          "coeFlag": "No clean comparables were returned, so COE sensitivity could not be scored.",
+          "trend7dPct": 0,
+          "trend30dPct": 0,
+          "sevenDaySeries": [],
+          "thirtyDaySeries": []
+        },
+        "historical": {
+          "units": 0,
+          "medianPurchasePrice": 0,
+          "averageMargin": 0,
+          "averageHoldingDays": 0,
+          "strongestSpec": "No historical data"
+        },
+        "variants": [],
+        "notes": [
+          "Normal and Premium listings remain in the benchmark. Star and Spotlight ads are removed before any benchmark is calculated.",
+          "Top comparables are ranked by annual depreciation after star-ad, spotlight-ad, COE, and price-deviation filters are applied.",
+          "This path runs a live external scrape, so the first refresh can take a few seconds.",
+          "Confidence is soft here. Fredrick should verify variant fit and inspect the excluded rows before pricing aggressively.",
+          "Custom Apify worker hydrated 0 listing detail pages before dashboard filtering."
+        ]
+      },
+      "typoQuery": {
+        "make": "Roll-sRoyce",
+        "model": "Gohst",
+        "year": 2011
+      },
+      "typoStatus": 200
+    },
+    {
+      "canonicalQuery": {
+        "make": "Porsche",
+        "model": "Macan",
+        "year": 2017
+      },
+      "cleanError": false,
+      "defaultLeak": false,
+      "sameDestination": false,
+      "typoPayload": {
+        "query": {
+          "make": "Posrche",
+          "model": "Mcaan",
+          "year": 2017,
+          "variant": "",
+          "sellerType": "all",
+          "maxMileageKm": 120000,
+          "maxOwners": 3,
+          "includeNearExpiry": false
+        },
+        "matchedDataset": "Posrche Mcaan",
+        "asOf": "2026-05-18T10:41:02.852Z",
+        "source": {
+          "id": "apify_actor",
+          "label": "Custom SGCarMart actor via Apify",
+          "isLive": true,
+          "rawListingCount": 0,
+          "detail": "Live SGCarMart scrape for Posrche Mcaan via custom Apify actor across 1 result page and 0 hydrated listing details. No live SGCarMart listings matched this make and model during this refresh.",
+          "warning": "This path runs a live external scrape, so the first refresh can take a few seconds."
+        },
+        "recommendation": {
+          "low": 0,
+          "high": 0,
+          "confidence": "Insufficient data",
+          "summary": "No clean live comparables were available for this query.",
+          "flags": [
+            "0 raw listings were pulled from the current source."
+          ],
+          "medianAskingPrice": 0,
+          "medianDepreciation": 0,
+          "spreadPct": 0,
+          "cleanComparableCount": 0,
+          "anomaly": null
+        },
+        "comparables": {
+          "core": [],
+          "excluded": []
+        },
+        "signals": {
+          "velocity": "Balanced",
+          "averageDaysLive": 0,
+          "coeFlag": "No clean comparables were returned, so COE sensitivity could not be scored.",
+          "trend7dPct": 0,
+          "trend30dPct": 0,
+          "sevenDaySeries": [],
+          "thirtyDaySeries": []
+        },
+        "historical": {
+          "units": 0,
+          "medianPurchasePrice": 0,
+          "averageMargin": 0,
+          "averageHoldingDays": 0,
+          "strongestSpec": "No historical data"
+        },
+        "variants": [],
+        "notes": [
+          "Normal and Premium listings remain in the benchmark. Star and Spotlight ads are removed before any benchmark is calculated.",
+          "Top comparables are ranked by annual depreciation after star-ad, spotlight-ad, COE, and price-deviation filters are applied.",
+          "This path runs a live external scrape, so the first refresh can take a few seconds.",
+          "Confidence is soft here. Fredrick should verify variant fit and inspect the excluded rows before pricing aggressively.",
+          "Custom Apify worker hydrated 0 listing detail pages before dashboard filtering."
+        ]
+      },
+      "typoQuery": {
+        "make": "Posrche",
+        "model": "Mcaan",
+        "year": 2017
+      },
+      "typoStatus": 200
+    },
+    {
+      "canonicalQuery": {
+        "make": "BMW",
+        "model": "520i",
+        "year": 2024
+      },
+      "cleanError": false,
+      "defaultLeak": false,
+      "sameDestination": false,
+      "typoPayload": {
+        "query": {
+          "make": "BMWx",
+          "model": "502i",
+          "year": 2024,
+          "variant": "",
+          "sellerType": "all",
+          "maxMileageKm": 120000,
+          "maxOwners": 3,
+          "includeNearExpiry": false
+        },
+        "matchedDataset": "BMWx 502i",
+        "asOf": "2026-05-18T10:41:09.403Z",
+        "source": {
+          "id": "apify_actor",
+          "label": "Custom SGCarMart actor via Apify",
+          "isLive": true,
+          "rawListingCount": 0,
+          "detail": "Live SGCarMart scrape for BMWx 502i via custom Apify actor across 1 result page and 0 hydrated listing details. No live SGCarMart listings matched this make and model during this refresh.",
+          "warning": "This path runs a live external scrape, so the first refresh can take a few seconds."
+        },
+        "recommendation": {
+          "low": 0,
+          "high": 0,
+          "confidence": "Insufficient data",
+          "summary": "No clean live comparables were available for this query.",
+          "flags": [
+            "0 raw listings were pulled from the current source."
+          ],
+          "medianAskingPrice": 0,
+          "medianDepreciation": 0,
+          "spreadPct": 0,
+          "cleanComparableCount": 0,
+          "anomaly": null
+        },
+        "comparables": {
+          "core": [],
+          "excluded": []
+        },
+        "signals": {
+          "velocity": "Balanced",
+          "averageDaysLive": 0,
+          "coeFlag": "No clean comparables were returned, so COE sensitivity could not be scored.",
+          "trend7dPct": 0,
+          "trend30dPct": 0,
+          "sevenDaySeries": [],
+          "thirtyDaySeries": []
+        },
+        "historical": {
+          "units": 0,
+          "medianPurchasePrice": 0,
+          "averageMargin": 0,
+          "averageHoldingDays": 0,
+          "strongestSpec": "No historical data"
+        },
+        "variants": [],
+        "notes": [
+          "Normal and Premium listings remain in the benchmark. Star and Spotlight ads are removed before any benchmark is calculated.",
+          "Top comparables are ranked by annual depreciation after star-ad, spotlight-ad, COE, and price-deviation filters are applied.",
+          "This path runs a live external scrape, so the first refresh can take a few seconds.",
+          "Confidence is soft here. Fredrick should verify variant fit and inspect the excluded rows before pricing aggressively.",
+          "Custom Apify worker hydrated 0 listing detail pages before dashboard filtering."
+        ]
+      },
+      "typoQuery": {
+        "make": "BMWx",
+        "model": "502i",
+        "year": 2024
+      },
+      "typoStatus": 200
+    }
+  ]
+}

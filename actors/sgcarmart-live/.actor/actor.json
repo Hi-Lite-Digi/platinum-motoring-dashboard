@@ -1,0 +1,9 @@
+{
+  "actorSpecification": 1,
+  "name": "platinum-motoring-sgcarmart-live",
+  "title": "Platinum Motoring SGCarMart Live Scraper",
+  "version": "0.0",
+  "buildTag": "latest",
+  "input": "./input_schema.json",
+  "readme": "../ACTOR.md"
+}
